@@ -49,8 +49,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-5GXJPTNK');</script>
 <!-- End Google Tag Manager -->
-<title>Google Ads, Meta Ads & SEO-specialist | Kamran Arshad</title>
-<meta name="description" content="Google Ads, Meta Ads en lokale SEO, met conversietracking achter elke campagne. Voor bedrijven in Nederland en België. Gratis audit van 15 minuten.">
+<title>Google Ads &amp; Google Maps voor lokale bedrijven | Kamran Arshad</title>
+<meta name="description" content="Google Ads en Google Maps voor vakmensen en lokale dienstverleners in Nederland en België, gemeten in geboekte klussen, niet in klikken. Gratis audit van 15 minuten.">
 <link rel="canonical" href="https://marketingkamran.com/nl/">
 <link rel="alternate" hreflang="en" href="https://marketingkamran.com/">
 <link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/">
@@ -67,8 +67,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:site_name" content="Kamran Arshad">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:url" content="https://marketingkamran.com/nl/">
-<meta property="og:title" content="Uw advertenties, uw SEO en uw website, beheerd als één systeem.">
-<meta property="og:description" content="Google Ads-, Meta- en Snapchat-campagnes. Technische en lokale SEO. Google Bedrijfsprofiel. WordPress- en Shopify-websites. Alles gekoppeld aan tracking die laat zien wat echt omzet oplevert.">
+<meta property="og:title" content="Meer geboekte klussen via Google Ads en Google Maps.">
+<meta property="og:description" content="Google Ads, Google Bedrijfsprofiel en lokale SEO voor vakmensen en lokale dienstverleners, waarbij elke aanvraag wordt gevolgd tot aan de geboekte klus.">
 <meta property="og:image" content="https://marketingkamran.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -76,8 +76,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <!-- Twitter / X -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Uw advertenties, uw SEO en uw website, beheerd als één systeem.">
-<meta name="twitter:description" content="Google Ads-, Meta- en Snapchat-campagnes. Technische en lokale SEO. Google Bedrijfsprofiel. WordPress- en Shopify-websites, alles goed gemeten.">
+<meta name="twitter:title" content="Meer geboekte klussen via Google Ads en Google Maps.">
+<meta name="twitter:description" content="Google Ads, Google Bedrijfsprofiel en lokale SEO voor vakmensen en lokale dienstverleners, waarbij elke aanvraag wordt gevolgd tot aan de geboekte klus.">
 <meta name="twitter:image" content="https://marketingkamran.com/og-image.png">
 <meta name="twitter:image:alt" content="Kamran Arshad, Google Ads, Meta Ads, SEO and web development">
 
@@ -784,6 +784,66 @@ nav.site-nav {
   .cases-grid { grid-template-columns: 1fr; }
 }
 
+/* Case switcher: one business type at a time, with that client's words beside the work */
+.cs-ask { font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; }
+.cs-tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 30px; }
+.cs-tab {
+  display: inline-flex; align-items: center; gap: 10px;
+  font: 600 15px/1 var(--body, inherit); color: var(--ink);
+  background: var(--card); border: 1px solid var(--line); border-radius: 100px;
+  padding: 13px 20px 13px 14px; cursor: pointer;
+  transition: background var(--t), border-color var(--t), color var(--t), box-shadow var(--t), transform var(--t);
+}
+.cs-tab .ic { width: 30px; height: 30px; border-radius: 50%; background: var(--bg); display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.cs-tab:hover { border-color: var(--line-strong); transform: translateY(-1px); }
+.cs-tab[aria-selected="true"] { background: var(--navy); border-color: var(--navy); color: #fff; box-shadow: 0 14px 30px -14px rgba(11,33,67,.55); }
+.cs-tab[aria-selected="true"] .ic { background: rgba(255,255,255,.12); }
+.cs-tab:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.cases-grid.cs-mode { grid-template-columns: 1fr; }
+.cases-grid.cs-mode .case-card { display: none; }
+.cases-grid.cs-mode .case-card.on { display: grid; grid-template-columns: 1.15fr 1fr; opacity: 1; transform: none; animation: csIn .45s ease both; }
+.cases-grid.cs-mode .case-card.on:hover { transform: none; }
+.cases-grid.cs-mode .case-card.on > .carousel,
+.cases-grid.cs-mode .case-card.on > .case-visual-static,
+.cases-grid.cs-mode .case-card.on > .case-visual-placeholder { aspect-ratio: auto; height: 100%; min-height: 380px; }
+.cases-grid.cs-mode .case-card.on .case-body { padding: 34px 34px 28px; }
+@keyframes csIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.cs-panel { display: none; grid-template-columns: 1.15fr 1fr; gap: 28px; margin-top: 28px; }
+.cs-panel.on { display: grid; animation: csIn .45s .08s ease both; }
+.cs-quote { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 30px 32px; display: flex; flex-direction: column; gap: 18px; }
+.cs-quote .review-stars { align-self: flex-start; }
+.cs-quote blockquote { font-family: var(--display); font-size: 22px; line-height: 1.35; font-weight: 600; color: var(--ink); letter-spacing: -.01em; border-left: 3px solid var(--blue); padding-left: 18px; margin: 0; }
+.cs-quote .who { font-size: 14px; color: var(--muted); }
+.cs-quote .who b { color: var(--ink); font-weight: 600; }
+.cs-more { font-size: 14px; color: var(--muted); line-height: 1.7; border-top: 1px solid var(--line); padding-top: 16px; margin-top: auto; }
+.cs-more a { color: var(--blue); font-weight: 600; text-decoration: none; }
+.cs-more a:hover { text-decoration: underline; }
+.cs-cta { background: var(--navy); color: #fff; border-radius: var(--r); padding: 30px 32px; display: flex; flex-direction: column; gap: 14px; position: relative; overflow: hidden; }
+.cs-cta::before { content: ''; position: absolute; right: -60px; top: -60px; width: 200px; height: 200px; border-radius: 50%; background: radial-gradient(circle, rgba(77,155,245,.35), transparent 70%); }
+.cs-cta h3 { font-family: var(--display); font-size: 24px; line-height: 1.2; font-weight: 700; letter-spacing: -.015em; color: #fff; }
+.cs-cta p { font-size: 15px; color: #A9BDDB; line-height: 1.6; }
+.cs-cta button { align-self: flex-start; margin-top: auto; font: 700 15px/1 var(--body); color: #fff; background: var(--blue); border: none; border-radius: 10px; padding: 15px 22px; cursor: pointer; box-shadow: 0 12px 26px -12px rgba(26,115,232,.8); transition: transform var(--t), background var(--t); }
+.cs-cta button:hover { transform: translateY(-2px); background: var(--blue-deep); }
+.cs-all-wrap { text-align: center; margin-top: 30px; }
+.cs-all { font: 600 14.5px/1 var(--body); color: var(--ink); background: transparent; border: 1px solid var(--line-strong); border-radius: 100px; padding: 13px 22px; cursor: pointer; transition: background var(--t); }
+.cs-all:hover { background: var(--card); }
+@media (max-width: 880px) {
+  .cs-tabs { flex-wrap: nowrap; overflow-x: auto; margin: 0 -20px 24px; padding: 2px 20px 8px; scrollbar-width: none; }
+  .cs-tabs::-webkit-scrollbar { display: none; }
+  .cs-tab { flex: 0 0 auto; }
+  .cases-grid.cs-mode .case-card.on { grid-template-columns: 1fr; }
+  .cases-grid.cs-mode .case-card.on > .carousel,
+  .cases-grid.cs-mode .case-card.on > .case-visual-static,
+  .cases-grid.cs-mode .case-card.on > .case-visual-placeholder { aspect-ratio: 8/5; height: auto; min-height: 0; }
+  .cases-grid.cs-mode .case-card.on .case-body { padding: 26px 22px 22px; }
+  .cs-panel { grid-template-columns: 1fr; gap: 18px; }
+  .cs-quote, .cs-cta { padding: 24px 22px; }
+  .cs-quote blockquote { font-size: 19px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cases-grid.cs-mode .case-card.on, .cs-panel.on { animation: none; }
+}
+
 /* ---------- SERVICES ---------- */
 .svc-grid {
   display: grid;
@@ -827,6 +887,8 @@ nav.site-nav {
 .svc-card.featured .idx { color: #4D9BF5; }
 .svc-card.featured h3 { color: #fff; }
 .svc-card.featured p { color: #A9BDDB; }
+.svc-card.featured a { color: #8EC1FA; }
+.svc-card.featured a:hover { color: #fff; }
 .svc-card.featured::after {
   content: 'MOST BOOKED';
   position: absolute;
@@ -1219,6 +1281,23 @@ footer {
 .wa-float:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -10px rgba(12,166,120,.7); }
 @media (max-width: 560px) { .wa-float span { display: none; } .wa-float { padding: 14px; } }
 
+/* ---------- STICKY SCAN DOCK ---------- */
+.scan-dock { position: fixed; left: 50%; bottom: 20px; z-index: 91; width: min(600px, calc(100% - 32px)); transform: translate(-50%, 140%); opacity: 0; pointer-events: none; transition: transform .35s cubic-bezier(.2,.8,.2,1), opacity .25s; background: var(--navy); border: 1px solid rgba(255,255,255,.14); border-radius: 18px; padding: 10px 12px 10px 16px; box-shadow: 0 24px 60px -14px rgba(8,26,54,.6); display: flex; align-items: center; gap: 12px; }
+.scan-dock.show { transform: translate(-50%, 0); opacity: 1; pointer-events: auto; }
+.scan-dock .sd-lbl { color: #fff; font: 600 13px var(--body); line-height: 1.25; white-space: nowrap; }
+.scan-dock .sd-lbl small { display: block; color: #7E97BD; font: 500 11px var(--mono); letter-spacing: .04em; margin-top: 2px; }
+.scan-dock .scan-bar { flex: 1; min-width: 0; background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.16); padding: 4px 4px 4px 12px; }
+.scan-dock .scan-bar input { color: #fff; padding: 7px 2px; }
+.scan-dock .scan-bar input::placeholder { color: #7E97BD; }
+.scan-dock .scan-bar .lock { color: #7E97BD; }
+.scan-dock .scan-bar .btn { padding: 9px 14px; background: var(--blue); color: #fff; font-size: 14px; }
+.scan-dock .sd-x { background: none; border: 0; color: #7E97BD; font-size: 20px; line-height: 1; cursor: pointer; padding: 4px 2px; }
+.scan-dock .sd-x:hover { color: #fff; }
+.scan-dock form { flex: 1; display: flex; min-width: 0; }
+body.dock-on .wa-float { bottom: 92px; }
+@media (max-width: 700px) { .scan-dock .sd-lbl { display: none; } .scan-dock { bottom: 12px; padding: 8px 10px 8px 8px; } .scan-dock .scan-bar .lock { display: none; } }
+@media (prefers-reduced-motion: reduce) { .scan-dock { transition: none; } }
+
 /* ---------- MODAL ---------- */
 .modal-overlay {
   display: none;
@@ -1338,6 +1417,26 @@ footer {
   margin-top: 14px;
 }
 
+
+/* ---------- AUDIT FINDER (multi-step modal) ---------- */
+.af-progress { display:flex; gap:6px; margin:0 0 22px; }
+.af-progress i { flex:1; height:4px; border-radius:4px; background:var(--line); transition:background var(--t); }
+.af-progress i.on { background:var(--blue); }
+.af-q { font-family:var(--display); font-size:17px; font-weight:700; color:var(--ink); margin:0 0 12px; }
+.af-opts { display:grid; gap:10px; }
+.af-opt { display:flex; align-items:center; gap:12px; width:100%; text-align:left; padding:14px 16px; background:#fff; border:1.5px solid var(--line); border-radius:12px; font:600 14.5px/1.35 var(--body); color:var(--ink); cursor:pointer; transition:border-color var(--t), background var(--t), transform var(--t); }
+.af-opt:hover, .af-opt:focus-visible { border-color:var(--blue); background:var(--blue-tint); transform:translateY(-1px); outline:none; }
+.af-opt small { display:block; font-weight:400; font-size:12.5px; color:var(--muted); margin-top:2px; }
+.af-opt .ic { font-size:20px; flex:none; }
+.af-step[hidden] { display:none; }
+.af-plan { background:var(--blue-tint); border:1px solid #BBD8F8; border-radius:12px; padding:14px 16px; margin:0 0 18px; font-size:13.5px; line-height:1.55; color:var(--ink-soft); }
+.af-plan b { display:block; font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--blue-deep); margin-bottom:6px; }
+.af-plan ul { margin:0; padding-left:18px; }
+.af-back { background:none; border:none; color:var(--muted); font:500 13px var(--body); cursor:pointer; padding:0; margin:0 0 14px; }
+.af-back:hover { color:var(--blue); }
+.af-skip { display:block; margin:16px auto 0; background:none; border:none; color:var(--muted); font:500 13px var(--body); text-decoration:underline; cursor:pointer; }
+#audit-form.af-off { display:none; }
+
 /* ---------- CERT LIGHTBOX ---------- */
 .lightbox {
   display: none;
@@ -1446,6 +1545,75 @@ footer {
   .video-play .ring svg { width: 22px; height: 22px; }
   .video-play .lbl { bottom: 10px; font-size: 10px; }
 }
+
+/* ---------- SITE SCANNER ---------- */
+.hero-scan { margin-top: 22px; max-width: 520px; }
+.hero-scan .hs-lbl { display: block; color: var(--muted); margin-bottom: 8px; font-size: 11.5px; letter-spacing: .1em; }
+.hero-scan .hs-lbl b { color: var(--green); font-weight: 600; }
+.scan-bar { display: flex; align-items: center; gap: 6px; background: #fff; border: 1.5px solid var(--line-strong); border-radius: 14px; padding: 6px 6px 6px 14px; transition: border-color var(--t), box-shadow var(--t); }
+.scan-bar:focus-within { border-color: var(--blue); box-shadow: 0 0 0 4px var(--blue-tint); }
+.scan-bar .lock { font-family: var(--mono); font-size: 13px; color: var(--faint); white-space: nowrap; }
+.scan-bar input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: 500 16px var(--body); color: var(--ink); padding: 8px 2px; }
+.scan-bar .btn { padding: 11px 18px; border-radius: 10px; }
+.btn-ink { background: var(--ink); color: #fff; }
+.btn-ink:hover { background: var(--blue); transform: translateY(-1px); }
+.btn-ink[disabled] { opacity: .6; cursor: progress; transform: none; }
+
+.scan-section { padding: 96px 0 40px; }
+.scan-console { background: #fff; border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 30px 70px -40px rgba(11,33,67,.35); overflow: hidden; }
+.scan-top { background: var(--navy); padding: 18px 20px; display: flex; gap: 14px; align-items: center; }
+.scan-top .dots { display: flex; gap: 6px; }
+.scan-top .dots i { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,.18); display: block; }
+.scan-top .scan-bar { flex: 1; background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.14); }
+.scan-top .scan-bar:focus-within { border-color: #4D9BF5; box-shadow: 0 0 0 4px rgba(77,155,245,.18); }
+.scan-top .scan-bar input { color: #fff; }
+.scan-top .scan-bar input::placeholder { color: #7E97BD; }
+.scan-top .scan-bar .lock { color: #7E97BD; }
+.scan-top .scan-bar .btn { background: var(--blue); }
+.scan-body { padding: 30px; min-height: 230px; }
+.scan-empty { display: grid; grid-template-columns: 1.1fr .9fr; gap: 34px; align-items: center; }
+.scan-empty h3 { font-family: var(--display); font-size: 24px; letter-spacing: -.01em; margin-bottom: 10px; }
+.scan-empty p { color: var(--muted); font-size: 15.5px; }
+.scan-empty .try { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 14px; color: var(--muted); }
+.scan-chip { border: 1px solid var(--line-strong); background: var(--bg); color: var(--ink); border-radius: 999px; padding: 7px 14px; font: 500 13.5px var(--body); cursor: pointer; transition: border-color var(--t), background var(--t); }
+.scan-chip:hover { border-color: var(--blue); background: var(--blue-tint); }
+.scan-checks { list-style: none; font-family: var(--mono); font-size: 12.5px; line-height: 2.1; color: var(--ink-soft); background: var(--bg); border: 1px dashed var(--line-strong); border-radius: 14px; padding: 16px 20px; }
+.scan-checks li::before { content: '○ '; color: var(--faint); }
+.scan-loading { font-family: var(--mono); font-size: 13px; line-height: 2.1; color: var(--ink-soft); }
+.scan-loading div { opacity: 0; animation: scanIn .3s ease forwards; }
+.scan-loading .ok { color: var(--green); font-weight: 600; }
+@keyframes scanIn { to { opacity: 1; } }
+.scan-msg { padding: 18px 20px; border-radius: 12px; background: #FFF6E6; border: 1px solid #F3D59B; color: #6B4A06; font-size: 15px; }
+.scan-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 22px; }
+.scan-head .host { font-family: var(--display); font-size: 24px; font-weight: 700; letter-spacing: -.01em; word-break: break-all; }
+.scan-head .host small { display: block; font: 500 12px var(--mono); color: var(--faint); letter-spacing: .08em; text-transform: uppercase; }
+.scan-sum { display: flex; gap: 8px; flex-wrap: wrap; }
+.scan-sum span { font: 600 13px var(--body); padding: 7px 12px; border-radius: 999px; }
+.s-bad { background: #FDECEF; color: #B0283F; } .s-warn { background: #FFF3DC; color: #8A5A00; } .s-good { background: var(--green-tint); color: #08745A; }
+.scan-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.scan-col h4 { font: 600 11.5px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--faint); margin-bottom: 10px; }
+.scan-row { display: grid; grid-template-columns: 18px 1fr; gap: 8px; padding: 11px 0; border-top: 1px solid var(--line); }
+.scan-row .ic { font-weight: 700; font-size: 13px; line-height: 1.5; }
+.scan-row.good .ic { color: var(--green); } .scan-row.warn .ic { color: var(--amber); } .scan-row.bad .ic { color: #D6455D; } .scan-row.info .ic { color: var(--faint); }
+.scan-row b { display: block; font-size: 14.5px; font-weight: 600; line-height: 1.4; }
+.scan-row span { display: block; font-size: 13px; color: var(--muted); line-height: 1.5; margin-top: 2px; overflow-wrap: anywhere; }
+.scan-cta { margin-top: 26px; background: var(--navy); color: #fff; border-radius: 16px; padding: 24px 26px; display: grid; grid-template-columns: 1fr auto; gap: 18px 26px; align-items: center; }
+.scan-cta h4 { font-family: var(--display); font-size: 21px; letter-spacing: -.01em; margin-bottom: 6px; }
+.scan-cta p { color: #A8BCD9; font-size: 14.5px; }
+.scan-cta .acts { display: flex; gap: 10px; flex-wrap: wrap; }
+.scan-note { margin-top: 14px; font-size: 12.5px; color: var(--faint); text-align: center; }
+@media (max-width: 900px) {
+  .scan-grid { grid-template-columns: 1fr; }
+  .scan-empty { grid-template-columns: 1fr; }
+  .scan-cta { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .scan-section { padding-top: 64px; }
+  .scan-top { padding: 12px; } .scan-top .dots { display: none; }
+  .scan-body { padding: 20px 16px; }
+  .scan-bar .lock { display: none; }
+  .scan-bar .btn { padding: 11px 14px; }
+}
 </style>
 <noscript><style>.fade-up { opacity: 1; transform: none; }</style></noscript>
 
@@ -1455,7 +1623,7 @@ footer {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kamran Arshad",
-  "jobTitle": "Specialist in performance marketing, SEO en web",
+  "jobTitle": "Google Ads- & lokale SEO-consultant",
   "url": "https://marketingkamran.com/nl/",
   "email": "hello@marketingkamran.com",
   "address": {
@@ -1464,10 +1632,14 @@ footer {
     "addressCountry": "PK"
   },
   "sameAs": [
-    "https://linkedin.com/in/kamran-arshad24"
+    "https://www.linkedin.com/in/kamran-arshad24",
+    "https://github.com/kamranarshad24",
+    "https://dev.to/marketingkamran"
   ],
   "knowsAbout": [
     "Google Ads",
+    "Local Services Ads",
+    "Google Maps",
     "Meta Ads",
     "Snapchat Ads",
     "Search Engine Optimization",
@@ -1486,23 +1658,26 @@ footer {
     "Conversion Tracking",
     "Facebook Conversions API"
   ],
-  "description": "Specialist in performance marketing, SEO en web, gevestigd in Islamabad, Pakistan. Ik beheer campagnes op Google, Meta en Snapchat, verzorg technische en lokale SEO en het Google Bedrijfsprofiel, bouw WordPress- en Shopify-websites en richt de tracking achter dat alles in."
+  "description": "Google Ads- en lokale SEO-consultant uit Islamabad, Pakistan, die werkt met vakmensen en lokale dienstverleners. Ik beheer Google Ads, richt Google Bedrijfsprofielen in en onderhoud ze, bouw dienstpagina's en de tracking die laat zien welke aanvragen geboekte klussen werden. Ik beheer ook Meta- en Snapchat-advertenties en bouw WordPress- en Shopify-websites."
 }
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "name": "Kamran Arshad: Ads, SEO & web",
+  "name": "Marketing Kamran",
   "url": "https://marketingkamran.com/nl/",
   "email": "hello@marketingkamran.com",
-  "description": "Beheer van Google Ads, Meta Ads en Snapchat, technische en lokale SEO, optimalisatie van het Google Bedrijfsprofiel, WordPress- en Shopify-ontwikkeling en het inrichten van conversietracking (GTM, GA4, CAPI) voor kleine bedrijven.",
+  "description": "Google Ads, Google Bedrijfsprofiel, lokale SEO en conversietracking voor vakmensen en lokale dienstverleners, door Kamran Arshad. Ook Meta- en Snapchat-advertenties, en WordPress- en Shopify-websites.",
+  "founder": {
+    "@type": "Person",
+    "name": "Kamran Arshad"
+  },
   "areaServed": [
     "United Kingdom",
     "United States",
     "Canada",
-    "Australia",
-    "Pakistan"
+    "Australia"
   ],
   "address": {
     "@type": "PostalAddress",
@@ -1510,14 +1685,23 @@ footer {
     "addressCountry": "PK"
   },
   "sameAs": [
-    "https://www.linkedin.com/in/kamran-arshad24"
+    "https://www.linkedin.com/in/kamran-arshad24",
+    "https://clutch.co/profile/marketing-kamran",
+    "https://www.sortlist.com/agency/marketing-kamran",
+    "https://www.crunchbase.com/organization/marketing-kamran",
+    "https://agencyvista.com/agency/marketing-kamran/marketing-agency",
+    "https://www.freelancermap.com/profile/kamran-arshad",
+    "https://marketingkamran.substack.com/"
   ],
   "serviceType": [
+    "Google Ads-beheer",
+    "Beheer van Google Bedrijfsprofiel",
+    "Lokale SEO",
+    "Inrichting van Local Services Ads",
     "Conversietracking inrichten",
     "Implementatie van Google Tag Manager",
     "GA4 inrichten en auditen",
     "Facebook Conversions API inrichten",
-    "Google Ads-beheer",
     "Meta Ads-beheer",
     "Snapchat Ads-beheer"
   ]
@@ -1543,10 +1727,34 @@ footer {
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "Met wie werkt u?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ik richt me op lokale dienstverleners: vakmensen zoals tapijtreinigers, loodgieters, elektriciens en bouwbedrijven, plus klinieken. Als uw klanten u op Google vinden en dan bellen, een bericht sturen of een formulier invullen, is dat precies wat ik opzet en beheer: Google Ads, uw Google Bedrijfsprofiel, dienstpagina's en de tracking die laat zien welke aanvragen geboekte klussen werden."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welke resultaten heeft u behaald voor een lokaal bedrijf in het Verenigd Koninkrijk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Voor Mr Expert Carpet Cleaning in Slough registreerde het leadsysteem dat ik bouwde van 3 juli tot 24 november 2026 in totaal 203 aanvragen en 59 geboekte klussen ter waarde van £7.980, gemiddeld £135 per klus. Die cijfers omvatten alle bronnen van aanvragen, niet alleen advertenties."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Garandeert u posities of een aantal aanvragen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nee. Niemand bepaalt de posities in Google of wat uw concurrenten bieden. Wat ik wel beloof, is het werk zelf: een duidelijke lijst van wat ik inricht of oplos, precies volgens die lijst uitgevoerd, met tracking zodat u ziet wat het heeft opgeleverd."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Waar bent u gevestigd, en werkt u internationaal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ik ben gevestigd in Islamabad, Pakistan, en werk op afstand met klanten in Pakistan, het Verenigd Koninkrijk en andere landen. Tijdzones zijn nooit een probleem geweest. Ik communiceer asynchroon en reageer tijdens werktijd binnen enkele uren."
+        "text": "Ik ben gevestigd in Islamabad, Pakistan, en werk op afstand. Ik neem klanten aan in Nederland en België en beheer op dit moment een lokale dienstverlener in het Verenigd Koninkrijk. Tijdzones zijn geen probleem geweest: ik reageer tijdens werktijd binnen enkele uren."
       }
     },
     {
@@ -1577,6 +1785,7 @@ footer {
 }
 </script>
 
+<style>.stats-note{position:relative;margin:0 auto;padding:0 16px 30px;max-width:760px;text-align:center;font-size:13px;line-height:1.5;color:#93A9CB}.stats-note a{color:#fff;text-decoration:underline}@media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-copy{min-width:0}.hero-eyebrow{max-width:100%}.hero-visual{min-width:0}.event-log{max-width:100%}.event-log div{white-space:normal;overflow-wrap:anywhere}}@media(max-width:400px){.stat{min-width:0;padding-left:16px;padding-right:16px}.stat .lbl{overflow-wrap:anywhere}.hero-actions .btn,.cta-actions .btn{white-space:normal;max-width:100%;text-align:center}}@media(max-width:380px){.scan-bar .lock{display:none}.scan-bar .btn{padding:11px 12px;white-space:nowrap}.scan-bar{min-width:0;max-width:100%}}</style>
 <style id="lang-sw-css">.lang-sw{position:relative;display:inline-block;font:500 13.5px/1 "Instrument Sans",system-ui,sans-serif;margin-left:14px}.lang-sw summary{list-style:none;cursor:pointer;padding:8px 10px;border:1px solid rgba(11,33,67,.18);border-radius:8px;color:inherit;white-space:nowrap}.lang-sw summary::-webkit-details-marker{display:none}.lang-sw summary:after{content:" \25BE";font-size:11px}.lang-sw ul{position:absolute;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:#fff;border:1px solid #DDE5F0;border-radius:10px;box-shadow:0 12px 32px -12px rgba(8,26,54,.3);z-index:1000;min-width:140px}.lang-sw li a{display:block;padding:8px 10px;border-radius:6px;color:#0B2143;text-decoration:none;font-size:14px}.lang-sw li a:hover,.lang-sw li a[aria-current]{background:#F4F7FB}.nav-links a.nav-item,.topnav a{white-space:nowrap}@media(max-width:860px){.nav-logo img{min-width:110px}.nav-links{gap:10px}.lang-sw{margin-left:0}.lang-sw summary{padding:7px 8px}}@media(max-width:400px){.nav-cta{padding:9px 14px;font-size:13px}.topnav .btn{padding:8px 12px;font-size:13px}}.topbar .brand{white-space:nowrap}@media(max-width:620px){.topnav{gap:8px}}@media(max-width:400px){.topbar .brand{font-size:16px}}@media(max-width:480px){.nav-inner>.nav-back{display:none}}@media(max-width:900px){.results-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}.result-l,.result-n{overflow-wrap:break-word;hyphens:auto}html:not([lang=en]) :is(h1,h2,h3){overflow-wrap:break-word}@media(max-width:480px){html:not([lang=en]) :is(h1,h2,h3){hyphens:auto}}html:not([lang=en]) .cta .btn{white-space:normal;max-width:100%}</style>
 </head>
 <body>
@@ -1590,9 +1799,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="modal-card">
     <button class="modal-close" onclick="closeModal()" aria-label="Sluiten">×</button>
     <span class="modal-kicker">Gratis en vrijblijvend</span>
-    <p class="modal-title">Plan uw gratis audit</p>
-    <p class="modal-sub">Ik bekijk in 15 minuten live uw advertenties, uw website of uw vindbaarheid, en vertel u één ding dat u deze week kunt verbeteren.</p>
-    <form action="/api/lead" method="POST">
+    <p class="modal-title" id="af-title">Plan uw gratis audit</p>
+    <p class="modal-sub" id="af-sub">Twee snelle tikken zodat ik uw audit van 15 minuten kan voorbereiden. Geen verkooppraatje, en ik noem één ding dat u deze week kunt oplossen.</p>
+    <div class="af-progress" id="af-progress" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+    <div class="af-step" id="af-s1">
+      <p class="af-q">Wat houdt uw bedrijf online het meest tegen?</p>
+      <div class="af-opts">
+        <button type="button" class="af-opt" data-goal="Google Ads are not producing enough leads or sales"><span class="ic">📉</span><span>Mijn Google- of Meta-advertenties leveren te weinig op<small>Het budget gaat eruit, de resultaten komen niet terug</small></span></button>
+        <button type="button" class="af-opt" data-goal="I need to show up on Google Maps and in local search"><span class="ic">📍</span><span>Ik ben niet zichtbaar op Google Maps of lokaal<small>Google Bedrijfsprofiel en lokale SEO</small></span></button>
+        <button type="button" class="af-opt" data-goal="I can't tell which marketing is actually working (tracking)"><span class="ic">🔍</span><span>Ik weet niet wat echt werkt<small>Conversietracking, GA4, GTM</small></span></button>
+        <button type="button" class="af-opt" data-goal="I need a new or faster website or Shopify store"><span class="ic">🛠️</span><span>Ik heb een nieuwe of betere website of webshop nodig<small>WordPress of Shopify</small></span></button>
+      </div>
+      <button type="button" class="af-skip" id="af-skip">Overslaan, ik stuur gewoon een bericht</button>
+    </div>
+    <div class="af-step" id="af-s2" hidden>
+      <button type="button" class="af-back" data-back="af-s1">← Terug</button>
+      <p class="af-q">Wat voor bedrijf is het?</p>
+      <div class="af-opts">
+        <button type="button" class="af-opt" data-biz="Home services or trades"><span class="ic">🔧</span><span>Vakmensen of thuisdiensten</span></button>
+        <button type="button" class="af-opt" data-biz="Clinic, dental or med spa"><span class="ic">🦷</span><span>Kliniek, tandarts of esthetische kliniek</span></button>
+        <button type="button" class="af-opt" data-biz="Online store or ecommerce"><span class="ic">🛒</span><span>Webshop of e-commerce</span></button>
+        <button type="button" class="af-opt" data-biz="Another kind of business"><span class="ic">💼</span><span>Iets anders</span></button>
+      </div>
+    </div>
+    <div class="af-step" id="af-s3" hidden>
+      <button type="button" class="af-back" data-back="af-s2">← Terug</button>
+      <div class="af-plan" id="af-plan" aria-live="polite"></div>
+    </div>
+    <form action="/api/lead" method="POST" id="audit-form" class="af-off">
       <input type="hidden" name="_next" value="https://marketingkamran.com/nl/thankyou.html">
       <!-- Honeypot: invisible to people, filled by bots. The form backend discards those. -->
       <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true"
@@ -1667,19 +1901,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="hero-grid">
 
       <div class="hero-copy">
-        <span class="hero-eyebrow"><span class="dot"></span>BESCHIKBAAR: NEEM NIEUWE KLANTEN AAN</span>
-        <h1>Uw advertenties, uw SEO en uw website, beheerd als <em>één systeem</em>.</h1>
+        <span class="hero-eyebrow"><span class="dot"></span>VOOR VAKMENSEN &amp; LOKALE DIENSTVERLENERS</span>
+        <h1>Meer geboekte klussen via <em>Google Ads en Google Maps</em>.</h1>
         <p class="hero-sub">
-          Ik ben Kamran Arshad. Ik beheer <strong>campagnes op Google, Meta &amp; Snapchat</strong>, verzorg <strong>technische en lokale SEO</strong>, richt <strong>Google Bedrijfsprofielen</strong> in en bouw de <strong>WordPress- &amp; Shopify-websites</strong> eronder. Alles gekoppeld aan tracking die laat zien wat daarvan echt omzet oplevert.
+          Ik ben Kamran Arshad. Ik beheer <strong>Google Ads</strong>, richt <strong>Google Bedrijfsprofielen</strong> in en onderhoud ze, en bouw de <strong>dienstpagina's en tracking</strong> erachter, zodat u ziet welke zoekopdrachten geboekte klussen worden, niet alleen klikken.
         </p>
         <div class="hero-actions">
           <a href="#" onclick="openModal();return false;" class="btn btn-primary btn-lg">Vraag uw gratis audit aan →</a> <a href="https://wa.me/923325252517" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Stuur een WhatsApp</a>
         </div>
+        <form class="hero-scan" id="hero-scan" action="#scan" novalidate>
+          <label for="hero-scan-url" class="hs-lbl mono"><b>●</b> OF DOE EEN GRATIS WEBSITESCAN VAN 5 SECONDEN</label>
+          <div class="scan-bar">
+            <span class="lock">https://</span>
+            <input id="hero-scan-url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="uwbedrijf.nl" aria-label="Uw websiteadres">
+            <button type="submit" class="btn btn-ink">Scan mijn site</button>
+          </div>
+        </form>
         <div class="hero-proof">
-          <span class="stars">★★★★★</span> <span class="txt"><b>5,0</b> in klantreviews</span> <span class="txt"><b>5,69x ROAS</b> in mijn eigen webshop</span> <span class="txt">🇬🇧 Doorlopende klant in het VK</span>
+          <span class="stars">★★★★★</span> <span class="txt"><b>5,0</b> uit klantreviews</span> <span class="txt"><b>59 geboekte klussen</b> gevolgd voor een tapijtreiniger in het VK</span> <span class="txt">Google Ads-gecertificeerd</span>
         </div>
         <div class="hero-contactline mono">
-          <span>🌍 Voor bedrijven in Nederland en België</span> <a href="https://linkedin.com/in/kamran-arshad24" target="_blank" rel="noopener">LinkedIn ↗</a> <a href="mailto:hello@marketingkamran.com">hello@marketingkamran.com</a>
+          <a href="https://linkedin.com/in/kamran-arshad24" target="_blank" rel="noopener">LinkedIn ↗</a> <a href="mailto:hello@marketingkamran.com">hello@marketingkamran.com</a>
         </div>
       </div>
 
@@ -1708,30 +1950,70 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </header>
 
 <!-- STATS BAND -->
-<section class="stats-band" aria-label="Resultaten in één oogopslag">
+<section class="stats-band" aria-label="Resultaten voor een klant in het VK">
   <div class="container">
     <div class="stats-grid">
       <div class="stat fade-up">
-        <div class="lbl">ROAS: eigen webshop</div>
-        <div class="num">5.69<span class="u">x</span></div>
-        <div class="sub">Snapchat Ads, opgebouwd met mijn eigen geld</div>
+        <div class="lbl">Geregistreerde aanvragen</div>
+        <div class="num">203</div>
+        <div class="sub">Vastgelegd door het leadsysteem dat ik bouwde</div>
       </div>
       <div class="stat fade-up" style="transition-delay:.08s">
-        <div class="lbl">Kosten per aankoop</div>
-        <div class="num"><span class="u">$</span>1.40</div>
-        <div class="sub">Over de volledige looptijd van een campagne</div>
+        <div class="lbl">Geboekte klussen</div>
+        <div class="num">59</div>
+        <div class="sub">Aanvragen die als klus zijn geboekt</div>
       </div>
       <div class="stat fade-up" style="transition-delay:.16s">
-        <div class="lbl">Gerealiseerde aankopen</div>
-        <div class="num">1,034</div>
-        <div class="sub">Met slechts $1.452 advertentiebudget</div>
+        <div class="lbl">Waarde geboekte klussen</div>
+        <div class="num"><span class="u">£</span>7,980</div>
+        <div class="sub">Gemiddeld £135 per klus</div>
       </div>
       <div class="stat fade-up" style="transition-delay:.24s">
-        <div class="lbl">Bediende klanten</div>
-        <div class="num">5<span class="u">+</span></div>
-        <div class="sub">Waaronder 1 klant in het VK: doorlopend 🇬🇧</div>
+        <div class="lbl">Google-beoordeling</div>
+        <div class="num">5.0<span class="u">★</span></div>
+        <div class="sub">50 reviews op het Google Bedrijfsprofiel dat ik beheer</div>
       </div>
     </div>
+    <p class="stats-note">Mr Expert Carpet Cleaning, Slough, 3 juli tot 24 november 2026. Alle bronnen van aanvragen, niet alleen advertenties. <a href="/nl/mr-expert-carpet-cleaning.html">Bekijk de case study</a></p>
+  </div>
+</section>
+
+<!-- SITE SCANNER -->
+<section class="scan-section" id="scan" aria-labelledby="scan-title">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="kicker">Gratis directe check</span>
+      <h2 id="scan-title">Plak uw website. Zie wat er ontbreekt.</h2>
+      <p>De scanner leest uw homepage zoals de crawler van Google die als eerste ziet en controleert daarna uw trackingtags, de zoekbasis en hoe makkelijk men contact met u opneemt. Er wordt niets opgeslagen, tenzij u ervoor kiest mij de resultaten te sturen.</p>
+    </div>
+    <div class="scan-console">
+      <form class="scan-top" id="scan-form" novalidate>
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="scan-bar">
+          <span class="lock">https://</span>
+          <input id="scan-url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="uwbedrijf.nl" aria-label="Uw websiteadres">
+          <button type="submit" class="btn" id="scan-btn" style="color:#fff">Scannen</button>
+        </div>
+      </form>
+      <div class="scan-body" id="scan-body" aria-live="polite">
+        <div class="scan-empty">
+          <div>
+            <h3>Typ hierboven uw adres en druk op Scannen.</h3>
+            <p>U krijgt een heldere lijst van wat is ingericht, wat het controleren waard is en wat kapot is. Geen e-mail nodig om het te zien.</p>
+            <div class="try">Eerst een resultaat zien? <button type="button" class="scan-chip" data-scan="mrexpertcarpetcleaning.com">Scan een site die ik bouwde</button></div>
+          </div>
+          <ul class="scan-checks" aria-label="Wat de scan controleert">
+            <li>Google Tag Manager, GA4, Google Ads-tag</li>
+            <li>Dubbele of achtergebleven trackingcode</li>
+            <li>Meta-pixel en andere advertentiepixels</li>
+            <li>Cookietoestemming</li>
+            <li>Title, description, H1, schema</li>
+            <li>Tik-om-te-bellen, formulieren, WhatsApp</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p class="scan-note">Leest alleen openbare paginacode. Tags in Tag Manager, instellingen van het advertentieaccount en uw Google Bedrijfsprofiel vragen om de volledige audit.</p>
   </div>
 </section>
 
@@ -1768,18 +2050,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <div class="about-copy fade-up">
         <span class="kicker">01: Over mij</span>
-        <h2>Ik heb met mijn eigen geld geleerd wat echt werkt.</h2>
+        <h2>Gebouwd voor lokale dienstverleners, gemeten tot aan de geboekte klus.</h2>
         <p>
-          Ik begon met het opbouwen van mijn eigen e-commercemerk, <strong>AlphaMart</strong>, vanaf nul. Ik deed alles zelf, van productonderzoek en de Shopify-inrichting tot Snapchat-campagnes die een <strong>ROAS van 5,69x</strong> en 1.034 aankopen opleverden met slechts $1.452 aan advertentiekosten.
+          Voor <strong>Mr Expert Carpet Cleaning</strong> in Slough, Verenigd Koninkrijk, heb ik de website opnieuw gebouwd, het Google Bedrijfsprofiel en Search Console ingericht en opgeschoond, lokale dienstpagina's gemaakt, ik beheer Google Ads en Local Services Ads, en ik bouwde een eigen plugin die de echte waarde van geboekte klussen terugstuurt naar Google Ads.
         </p>
         <p>
-          Mijn eigen webshop leerde me iets wat de meeste specialisten nooit hoeven te leren: de advertenties, de website, de SEO en de tracking zijn <strong>één systeem</strong>. Goede campagnes die naar een trage, weinig overtuigende website leiden, kosten geld. Een prachtig scorende pagina die niemand kan meten, leert u niets. Dus leerde ik het allemaal.
+          Dat laatste ontbreekt bij de meeste accounts. Een tik op uw telefoonnummer of een ingevuld formulier is nog geen klant. Als Google Ads alleen klikken en formulieren ziet, biedt het op meer van hetzelfde. Als het ziet welke aanvragen betaalde klussen werden, kan het daarop bieden.
         </p>
         <p>
-          Sindsdien heb ik een dienstverlener in het VK van begin tot eind opnieuw opgebouwd: WordPress-website, Google Bedrijfsprofiel, Search Console, lokale SEO-pagina's, Google Ads en een eigen plugin die de echte omzet uit geboekte opdrachten terugstuurt naar de biedingen. Ik heb een slecht beheerd Google Ads-account van een tandartspraktijk opnieuw opgebouwd, Meta en Snapchat beheerd voor modewebshops en Shopify-winkels opnieuw ontworpen voor meer conversie.
+          Ik heb ook een slecht beheerd Google Ads-account voor een tandartspraktijk opnieuw opgebouwd en Meta- en Snapchat-advertenties voor e-commerce beheerd, waaronder voor mijn eigen webshop <strong>AlphaMart</strong>, waar ik met mijn eigen geld leerde: 1.034 aankopen uit $1.452 aan Snapchat-budget, een <strong>ROAS van 5,69x</strong>.
         </p>
         <p>
-          De rode draad in alles is meten. Ik ben degene die de kapotte pixel vindt, de dubbele conversie, het budget dat ongemerkt wegloopt naar het Display-netwerk. Maar of u nu <strong>SEO, Google Ads, Meta Ads, een Google Bedrijfsprofiel of een goed gebouwde website</strong> nodig heeft, het werk wordt door dezelfde persoon gedaan. Ik werk met klanten in <strong>Pakistan en internationaal</strong>.
+          Ik werk op afstand vanuit Islamabad en neem klanten aan in <strong>Nederland en België</strong>. U heeft direct contact met mij, van de eerste audit tot de wekelijkse update.
         </p>
       </div>
 
@@ -1801,17 +2083,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="section-head fade-up">
       <span class="kicker">02: Cases</span>
       <h2>Echt werk. Echte cijfers.</h2>
-      <p>Geen verzonnen cijfers: dit zijn geverifieerde resultaten uit echte projecten, met dashboardscreenshots als bewijs.</p>
+      <p>Geen verzonnen cijfers: dit zijn geverifieerde resultaten uit echte projecten, met dashboardscreenshots als bewijs. Kies het bedrijf dat het meest op het uwe lijkt.</p>
     </div>
-    <div class="cases-grid">
+    <div class="cs-switch" id="cs-switch" hidden>
+      <p class="cs-ask">Welke past bij u?</p>
+      <div class="cs-tabs" role="tablist" aria-label="Case studies per type bedrijf">
+        <button type="button" role="tab" class="cs-tab" data-seg="local" aria-selected="true" aria-controls="cases-grid"><span class="ic" aria-hidden="true">🔧</span>Vakmensen &amp; lokale diensten</button>
+        <button type="button" role="tab" class="cs-tab" data-seg="clinic" aria-selected="false" aria-controls="cases-grid" tabindex="-1"><span class="ic" aria-hidden="true">🦷</span>Klinieken &amp; tandartsen</button>
+        <button type="button" role="tab" class="cs-tab" data-seg="shop" aria-selected="false" aria-controls="cases-grid" tabindex="-1"><span class="ic" aria-hidden="true">🛒</span>Webshops</button>
+        <button type="button" role="tab" class="cs-tab" data-seg="other" aria-selected="false" aria-controls="cases-grid" tabindex="-1"><span class="ic" aria-hidden="true">💼</span>SaaS &amp; andere projecten</button>
+      </div>
+    </div>
+    <div class="cases-grid" id="cases-grid">
 
-      <!-- AlphaMart -->
-      <article class="case-card fade-up">
+      <!-- Mr Expert Carpet Cleaning -->
+      <article class="case-card fade-up" data-seg="local" data-lead style="transition-delay:.15s">
         <div class="carousel">
           <div class="carousel-slides">
-            <div class="carousel-slide"><img src="/clients-dashboard/AlphaMart Snapchat Ads Dashboard Cost Per Purchase.png" alt="Snapchat Ads-dashboard van AlphaMart" loading="lazy" width="800" height="500"></div>
-            <div class="carousel-slide"><img src="/clients-dashboard/AlphaMart Sales Dashboard.png" alt="Verkoopdashboard van AlphaMart" loading="lazy" width="800" height="500"></div>
-            <div class="carousel-slide"><img src="/clients-dashboard/AlphaMart FB Ads Dashboard.png" alt="Facebook Ads-dashboard van AlphaMart" loading="lazy" width="800" height="500"></div>
+            <div class="carousel-slide"><img src="/clients-dashboard/Mr Expert Cleaning website snapshot.png" alt="Website van Mr Expert Carpet Cleaning" loading="lazy" width="800" height="500"></div>
+            <div class="carousel-slide"><img src="/clients-dashboard/Mr Expert Cleaning GA4 dashboard.png" alt="GA4-dashboard van Mr Expert Carpet Cleaning" loading="lazy" width="800" height="500"></div>
+            <div class="carousel-slide"><img src="/clients-dashboard/Mr Expert Cleaning SEO dashboard.png" alt="SEO-dashboard van Mr Expert Carpet Cleaning" loading="lazy" width="800" height="500"></div>
           </div>
           <button type="button" class="carousel-btn carousel-prev" aria-label="Vorige dia">‹</button>
           <button type="button" class="carousel-btn carousel-next" aria-label="Volgende dia">›</button>
@@ -1823,62 +2114,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="case-body">
           <div class="case-tags">
-            <span class="case-tag t-own">Eigen merk</span> <span class="case-tag">Snapchat Ads</span> <span class="case-tag">Shopify</span>
+            <span class="case-tag t-uk">🇬🇧 VK</span> <span class="case-tag">WordPress</span> <span class="case-tag">GTM server-side</span>
           </div>
-          <h3>AlphaMart</h3>
-          <p class="case-sub">Webshop: alleen gebouwd en gerund</p>
+          <h3>Mr Expert Carpet Cleaning</h3>
+          <p class="case-sub">Lokale dienstverlener, Slough (VK): volledige digitale opbouw van A tot Z (doorlopend)</p>
           <div class="case-metrics">
-            <span class="metric-chip">5,69x ROAS</span> <span class="metric-chip">$1,40 CPA</span> <span class="metric-chip">1.034 aankopen</span>
+            <span class="metric-chip">203 geregistreerde aanvragen</span> <span class="metric-chip">59 geboekte klussen, £7.980</span> <span class="metric-chip">Site + Maps + advertenties: lopend</span>
           </div>
           <ul>
-            <li>Vanaf nul opgebouwd met mijn eigen geld via Snapchat Ads</li>
-            <li><strong>1.034 aankopen met slechts $1.452</strong> aan advertentiekosten</li>
-            <li>Alles zelf gedaan: productonderzoek, Shopify-bouw, advertentieaccounts, creatives, voorraad, verzending en klantenservice</li>
+            <li><strong>Volledig nieuwe website</strong> in WordPress + Elementor, plus Google Bedrijfsprofiel en Search Console ingericht en opgeschoond</li>
+            <li><strong>Complete trackingstack:</strong> standaard GTM + server-side container, GA4, Microsoft Clarity (gebruikt voor doorlopende CRO) en Facebook CAPI</li>
+            <li>Een eigen plugin gebouwd (<strong>LeadBridge</strong>) zodat Google Ads optimaliseert op echt geboekte opdrachten, niet alleen op ingevulde formulieren, en daarna Google Ads, Search Console, GMB, LeadBridge en Clarity samengebracht in <strong>één klantdashboard</strong></li>
           </ul>
           <div class="case-foot">
-            <a href="/nl/alphamart.html" class="case-link" aria-label="View AlphaMart full case study">Volledige case →</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- The Body Essential -->
-      <article class="case-card fade-up" style="transition-delay:.1s">
-        <div class="carousel">
-          <div class="carousel-slides">
-            <div class="carousel-slide"><img src="/clients-dashboard/The body essential FB ADS Dashboard 1.png" alt="Facebook Ads-dashboard van The Body Essential" loading="lazy" width="800" height="500"></div>
-            <div class="carousel-slide"><img src="/clients-dashboard/TBE Snapchat Ads Dashboard Cost Per Purchase.png" alt="Snapchat Ads-dashboard van The Body Essential" loading="lazy" width="800" height="500"></div>
-            <div class="carousel-slide"><img src="/clients-dashboard/The body essential Shopify Dashboard (2).png" alt="Shopify-dashboard van The Body Essential" loading="lazy" width="800" height="500"></div>
-          </div>
-          <button type="button" class="carousel-btn carousel-prev" aria-label="Vorige dia">‹</button>
-          <button type="button" class="carousel-btn carousel-next" aria-label="Volgende dia">›</button>
-          <div class="carousel-dots">
-            <button class="carousel-dot"></button>
-            <button class="carousel-dot"></button>
-            <button class="carousel-dot"></button>
-          </div>
-        </div>
-        <div class="case-body">
-          <div class="case-tags">
-            <span class="case-tag">Pixelaudit</span> <span class="case-tag">Meta Ads</span> <span class="case-tag">Shopify</span>
-          </div>
-          <h3>The Body Essential</h3>
-          <p class="case-sub">Modewebshop: pixelaudit + webshop + advertenties</p>
-          <div class="case-metrics">
-            <span class="metric-chip">30–40% van het dagbudget teruggewonnen</span>
-          </div>
-          <ul>
-            <li><strong>Een tweede pixel gevonden die aankopen rapporteerde die nooit plaatsvonden</strong>: Meta toonde ~100 bestellingen tegenover 55–70 echte in Shopify, en de campagnes aan die pixel leken de best presterende van het account</li>
-            <li>Uitgeschakeld, waardoor elke campagne die erop leunde stopte. Dat bevestigde dat 30–40% van het dagbudget achter conversies aan had gezeten die niet bestonden</li>
-            <li>De Shopify-webshop gebouwd, doorlopende Meta-campagnes beheerd, e-mailreeksen na aankoop ingericht en on-page SEO verbeterd</li>
-          </ul>
-          <div class="case-foot">
-            <a href="/nl/the-body-essential.html" class="case-link" aria-label="View The Body Essential full case study">Volledige case →</a>
+            <a href="/nl/mr-expert-carpet-cleaning.html" class="case-link" aria-label="View Mr Expert Carpet Cleaning full case study">Volledige case →</a> <a href="https://mrexpertcarpetcleaning.com" target="_blank" rel="noopener" class="case-ext">mrexpertcarpetcleaning.com ↗</a>
           </div>
         </div>
       </article>
 
       <!-- Smile Line Dental -->
-      <article class="case-card fade-up" style="transition-delay:.05s">
+      <article class="case-card fade-up" data-seg="clinic" data-lead style="transition-delay:.05s">
         <div class="carousel">
           <div class="carousel-slides">
             <div class="carousel-slide"><img src="/clients-dashboard/SmileLine Dental Clinic Google Ads Dashboard.png" alt="Google Ads-dashboard van Smile Line Dental" loading="lazy" width="800" height="500"></div>
@@ -1913,13 +2168,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </article>
 
-      <!-- Mr Expert Carpet Cleaning -->
-      <article class="case-card fade-up" style="transition-delay:.15s">
+      <!-- The Body Essential -->
+      <article class="case-card fade-up" data-seg="shop" data-lead style="transition-delay:.1s">
         <div class="carousel">
           <div class="carousel-slides">
-            <div class="carousel-slide"><img src="/clients-dashboard/Mr Expert Cleaning website snapshot.png" alt="Website van Mr Expert Carpet Cleaning" loading="lazy" width="800" height="500"></div>
-            <div class="carousel-slide"><img src="/clients-dashboard/Mr Expert Cleaning GA4 dashboard.png" alt="GA4-dashboard van Mr Expert Carpet Cleaning" loading="lazy" width="800" height="500"></div>
-            <div class="carousel-slide"><img src="/clients-dashboard/Mr Expert Cleaning SEO dashboard.png" alt="SEO-dashboard van Mr Expert Carpet Cleaning" loading="lazy" width="800" height="500"></div>
+            <div class="carousel-slide"><img src="/clients-dashboard/The body essential FB ADS Dashboard 1.png" alt="Facebook Ads-dashboard van The Body Essential" loading="lazy" width="800" height="500"></div>
+            <div class="carousel-slide"><img src="/clients-dashboard/TBE Snapchat Ads Dashboard Cost Per Purchase.png" alt="Snapchat Ads-dashboard van The Body Essential" loading="lazy" width="800" height="500"></div>
+            <div class="carousel-slide"><img src="/clients-dashboard/The body essential Shopify Dashboard (2).png" alt="Shopify-dashboard van The Body Essential" loading="lazy" width="800" height="500"></div>
           </div>
           <button type="button" class="carousel-btn carousel-prev" aria-label="Vorige dia">‹</button>
           <button type="button" class="carousel-btn carousel-next" aria-label="Volgende dia">›</button>
@@ -1931,26 +2186,62 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="case-body">
           <div class="case-tags">
-            <span class="case-tag t-uk">🇬🇧 VK</span> <span class="case-tag">WordPress</span> <span class="case-tag">GTM server-side</span>
+            <span class="case-tag">Pixelaudit</span> <span class="case-tag">Meta Ads</span> <span class="case-tag">Shopify</span>
           </div>
-          <h3>Mr Expert Carpet Cleaning</h3>
-          <p class="case-sub">Lokale dienstverlener, Slough (VK): volledige digitale opbouw van A tot Z (doorlopend)</p>
+          <h3>The Body Essential</h3>
+          <p class="case-sub">Modewebshop: pixelaudit + webshop + advertenties</p>
           <div class="case-metrics">
-            <span class="metric-chip">5-in-1-klantdashboard</span> <span class="metric-chip">Website + tracking + advertenties: live &amp; doorlopend</span>
+            <span class="metric-chip">30–40% van het dagbudget teruggewonnen</span>
           </div>
           <ul>
-            <li><strong>Volledig nieuwe website</strong> in WordPress + Elementor, plus Google Bedrijfsprofiel en Search Console ingericht en opgeschoond</li>
-            <li><strong>Complete trackingstack:</strong> standaard GTM + server-side container, GA4, Microsoft Clarity (gebruikt voor doorlopende CRO) en Facebook CAPI</li>
-            <li>Een eigen plugin gebouwd (<strong>LeadBridge</strong>) zodat Google Ads optimaliseert op echt geboekte opdrachten, niet alleen op ingevulde formulieren, en daarna Google Ads, Search Console, GMB, LeadBridge en Clarity samengebracht in <strong>één klantdashboard</strong></li>
+            <li><strong>Een tweede pixel gevonden die aankopen rapporteerde die nooit plaatsvonden</strong>: Meta toonde ~100 bestellingen tegenover 55–70 echte in Shopify, en de campagnes aan die pixel leken de best presterende van het account</li>
+            <li>Uitgeschakeld, waardoor elke campagne die erop leunde stopte. Dat bevestigde dat 30–40% van het dagbudget achter conversies aan had gezeten die niet bestonden</li>
+            <li>De Shopify-webshop gebouwd, doorlopende Meta-campagnes beheerd, e-mailreeksen na aankoop ingericht en on-page SEO verbeterd</li>
           </ul>
           <div class="case-foot">
-            <a href="/nl/mr-expert-carpet-cleaning.html" class="case-link" aria-label="View Mr Expert Carpet Cleaning full case study">Volledige case →</a> <a href="https://mrexpertcarpetcleaning.com" target="_blank" rel="noopener" class="case-ext">mrexpertcarpetcleaning.com ↗</a>
+            <a href="/nl/the-body-essential.html" class="case-link" aria-label="View The Body Essential full case study">Volledige case →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- AlphaMart -->
+      <article class="case-card fade-up" data-seg="shop">
+        <div class="carousel">
+          <div class="carousel-slides">
+            <div class="carousel-slide"><img src="/clients-dashboard/AlphaMart Snapchat Ads Dashboard Cost Per Purchase.png" alt="Snapchat Ads-dashboard van AlphaMart" loading="lazy" width="800" height="500"></div>
+            <div class="carousel-slide"><img src="/clients-dashboard/AlphaMart Sales Dashboard.png" alt="Verkoopdashboard van AlphaMart" loading="lazy" width="800" height="500"></div>
+            <div class="carousel-slide"><img src="/clients-dashboard/AlphaMart FB Ads Dashboard.png" alt="Facebook Ads-dashboard van AlphaMart" loading="lazy" width="800" height="500"></div>
+          </div>
+          <button type="button" class="carousel-btn carousel-prev" aria-label="Vorige dia">‹</button>
+          <button type="button" class="carousel-btn carousel-next" aria-label="Volgende dia">›</button>
+          <div class="carousel-dots">
+            <button class="carousel-dot"></button>
+            <button class="carousel-dot"></button>
+            <button class="carousel-dot"></button>
+          </div>
+        </div>
+        <div class="case-body">
+          <div class="case-tags">
+            <span class="case-tag t-own">Eigen merk</span> <span class="case-tag">Snapchat Ads</span> <span class="case-tag">Shopify</span>
+          </div>
+          <h3>AlphaMart</h3>
+          <p class="case-sub">Webshop: alleen gebouwd en gerund</p>
+          <div class="case-metrics">
+            <span class="metric-chip">5,69x ROAS</span> <span class="metric-chip">$1,40 CPA</span> <span class="metric-chip">1.034 aankopen</span>
+          </div>
+          <ul>
+            <li>Vanaf nul opgebouwd met mijn eigen geld via Snapchat Ads</li>
+            <li><strong>1.034 aankopen met slechts $1.452</strong> aan advertentiekosten</li>
+            <li>Alles zelf gedaan: productonderzoek, Shopify-bouw, advertentieaccounts, creatives, voorraad, verzending en klantenservice</li>
+          </ul>
+          <div class="case-foot">
+            <a href="/nl/alphamart.html" class="case-link" aria-label="View AlphaMart full case study">Volledige case →</a>
           </div>
         </div>
       </article>
 
       <!-- Brizaa -->
-      <article class="case-card fade-up" style="transition-delay:.2s">
+      <article class="case-card fade-up" data-seg="shop" style="transition-delay:.2s">
         <div class="case-visual-placeholder">
           <span class="vp-icon">🧴</span> <span class="vp-text">Het merk is inmiddels gestopt, daarom geen dashboardscreenshots</span>
         </div>
@@ -1972,7 +2263,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- FlowBridge (Wispr Flow Clone) -->
-      <article class="case-card fade-up" style="transition-delay:.25s">
+      <article class="case-card fade-up" data-seg="other" style="transition-delay:.25s">
         <div class="carousel">
           <div class="carousel-slides">
             <div class="carousel-slide"><img src="/clients-dashboard/FlowBridge Home Dashboard.png" alt="Startdashboard van FlowBridge" loading="lazy" width="800" height="500"></div>
@@ -2005,7 +2296,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- ContentBuilder -->
-      <article class="case-card fade-up" style="transition-delay:.3s">
+      <article class="case-card fade-up" data-seg="other" data-lead style="transition-delay:.3s">
         <div class="case-visual-static">
           <img src="/clients-dashboard/ContentBuilder platform.png" alt="Website van het AI-trainingsplatform ContentBuilder" loading="lazy" width="800" height="500">
         </div>
@@ -2027,6 +2318,62 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
     </div>
+
+    <div class="cs-panel" data-seg="local">
+      <div class="cs-quote">
+        <span class="review-stars" aria-label="5 van de 5 sterren">★★★★★</span>
+        <blockquote>„Er kwamen aanvragen binnen via de website, precies wat we nodig hadden.”</blockquote>
+        <p class="who"><b>Waseem Ahmed</b>, Mr Expert Carpet Cleaning, Slough, VK</p>
+        <p class="cs-more">Gidsen voor uw vak: <a href="/carpet-cleaning-marketing.html">tapijtreinigers</a> · <a href="/nl/marketing-for-plumbers.html">loodgieters</a> · <a href="/nl/hvac-marketing.html">verwarming &amp; airco</a> · <a href="/nl/roofing-marketing.html">dakdekkers</a> · <a href="/nl/local-seo-services.html">lokale SEO</a></p>
+      </div>
+      <div class="cs-cta">
+        <h3>Heeft u een vakbedrijf of lokale dienstverlening?</h3>
+        <p>Gratis audit van 15 minuten van uw advertenties, Google Bedrijfsprofiel of website. Ik noem één ding dat u deze week kunt oplossen. Geen verkooppraatje.</p>
+        <button type="button" data-cs-biz="Home services or trades">Vraag mijn gratis audit aan →</button>
+      </div>
+    </div>
+
+    <div class="cs-panel" data-seg="clinic">
+      <div class="cs-quote">
+        <span class="review-stars" aria-label="5 van de 5 sterren">★★★★★</span>
+        <blockquote>„Voor het eerst konden we zien welke zoekopdrachten echte afspraken opleverden in plaats van alleen klikken.”</blockquote>
+        <p class="who"><b>Dr Imran</b>, Smile Line Dental Clinic, Islamabad</p>
+        <p class="cs-more">Meer voor klinieken: <a href="/nl/google-ads-for-dentists.html">Google Ads voor tandartsen</a> · <a href="/nl/med-spa-marketing.html">marketing voor esthetische klinieken</a> · <a href="/nl/conversion-tracking-setup.html">tracking van telefoon &amp; formulieren</a></p>
+      </div>
+      <div class="cs-cta">
+        <h3>Heeft u een kliniek of tandartspraktijk?</h3>
+        <p>Gratis audit van 15 minuten van uw advertenties, website of tracking. Ik noem één ding dat u deze week kunt oplossen. Geen verkooppraatje.</p>
+        <button type="button" data-cs-biz="Clinic, dental or med spa">Vraag mijn gratis audit aan →</button>
+      </div>
+    </div>
+
+    <div class="cs-panel" data-seg="shop">
+      <div class="cs-quote">
+        <span class="review-stars" aria-label="5 van de 5 sterren">★★★★★</span>
+        <blockquote>„Bleek dat ik twee pixels had geïnstalleerd, waarvan er één eigenlijk dood was. Hij zag het vrijwel meteen.”</blockquote>
+        <p class="who"><b>Junaid Ashraf</b>, CEO, Techystorm, marketingbureau · The Body Essential</p>
+        <p class="cs-more">Ook in e-commerce: <a href="/nl/alphamart.html">AlphaMart, mijn eigen webshop (5,69x ROAS op Snapchat)</a> · <a href="/nl/brizaa.html">Brizaa</a> · <a href="/nl/meta-ads-for-shopify-brands.html">Meta-advertenties voor Shopify-merken</a></p>
+      </div>
+      <div class="cs-cta">
+        <h3>Heeft u een webshop?</h3>
+        <p>Gratis audit van 15 minuten van uw advertenties, pixelinstellingen of webshop. Ik noem één ding dat u deze week kunt oplossen. Geen verkooppraatje.</p>
+        <button type="button" data-cs-biz="Online store or ecommerce">Vraag mijn gratis audit aan →</button>
+      </div>
+    </div>
+
+    <div class="cs-panel" data-seg="other">
+      <div class="cs-quote">
+        <p class="who">ContentBuilder is een Amerikaans B2B-SaaS-project: bezorgbaarheid van cold e-mail, ICP en outbound. Ik bouw ook mijn eigen tools.</p>
+        <p class="cs-more">Ook gebouwd: <a href="/nl/wispr-flow-clone.html">FlowBridge, een tweetalige AI-app voor spraak naar tekst</a> · Voor bureaus: <a href="/nl/white-label-ppc-for-agencies.html">white-label PPC</a></p>
+      </div>
+      <div class="cs-cta">
+        <h3>Iets anders?</h3>
+        <p>Gratis audit van 15 minuten van uw advertenties, SEO of website. Ik noem één ding dat u deze week kunt oplossen. Geen verkooppraatje.</p>
+        <button type="button" data-cs-biz="Another kind of business">Vraag mijn gratis audit aan →</button>
+      </div>
+    </div>
+
+    <div class="cs-all-wrap" hidden><button type="button" class="cs-all" id="cs-all"></button></div>
   </div>
 </section>
 
@@ -2047,38 +2394,33 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p><a href="/nl/google-ads-management.html">Google Ads-beheer &rarr;</a></p>
         <p>Per branche: <a href="/nl/google-ads-for-dentists.html">tandartsen</a> &middot; <a href="/nl/med-spa-marketing.html">cosmetische klinieken</a> &middot; <a href="/nl/marketing-for-plumbers.html">loodgieters</a> &middot; <a href="/nl/hvac-marketing.html">klimaat en verwarming</a> &middot; <a href="/nl/roofing-marketing.html">dakdekkers</a></p>
       </div>
-
       <div class="svc-card fade-up" style="transition-delay:.04s">
         <span class="idx">/02</span>
-        <h3>Meta &amp; Snapchat Ads</h3>
-        <p>Campagne-inrichting, creatieve briefings, doelgroeptargeting en doorlopend beheer. Ik heb dit met mijn eigen geld voor mijn eigen webshop gedaan. Ik weet wat werkt en wat alleen budget verbrandt.</p>
-        <p><a href="/nl/meta-ads-management.html">Meta Ads-beheer &rarr;</a> &nbsp;&middot;&nbsp; <a href="/nl/ecommerce-ppc-management.html">E-commerce PPC &rarr;</a> &nbsp;&middot;&nbsp; <a href="/nl/meta-ads-for-shopify-brands.html">Meta Ads voor Shopify-merken &rarr;</a></p>
+        <h3>Google Bedrijfsprofiel</h3>
+        <p>Volledige inrichting en optimalisatie van uw bedrijfsprofiel, zodat u in Maps en lokale zoekresultaten verschijnt: het gratis verkeer met de hoogste koopintentie dat een lokaal bedrijf kan krijgen, en het onderdeel dat de meesten half af laten.</p>
       </div>
-
       <div class="svc-card fade-up" style="transition-delay:.08s">
         <span class="idx">/03</span>
         <h3>SEO: technisch &amp; lokaal</h3>
         <p>Search Console inrichten en problemen oplossen, on-page optimalisatie, sitestructuur en locatiepagina's die scoren voor de gebieden waar u echt werkt. Hetzelfde werk waardoor een dienstverlener in het VK in zijn eigen stad gevonden werd.</p>
         <p><a href="/nl/local-seo-services.html">Lokale SEO &rarr;</a></p>
       </div>
-
-      <div class="svc-card fade-up" style="transition-delay:.12s">
+      <div class="svc-card featured fade-up" style="transition-delay:.12s">
         <span class="idx">/04</span>
-        <h3>Google Bedrijfsprofiel</h3>
-        <p>Volledige inrichting en optimalisatie van uw bedrijfsprofiel, zodat u in Maps en lokale zoekresultaten verschijnt: het gratis verkeer met de hoogste koopintentie dat een lokaal bedrijf kan krijgen, en het onderdeel dat de meesten half af laten.</p>
+        <h3>Tracking &amp; meting</h3>
+        <p>GTM, GA4, Facebook CAPI, server-side containers, import van offline conversies en klantdashboards. De laag die u vertelt wat van het bovenstaande u echt geld oplevert.</p>
+        <p><a href="/nl/conversion-tracking-setup.html">Conversietracking inrichten &rarr;</a> &nbsp;&middot;&nbsp; <a href="/nl/white-label-ppc-for-agencies.html">Voor bureaus &rarr;</a></p>
       </div>
-
       <div class="svc-card fade-up" style="transition-delay:.16s">
         <span class="idx">/05</span>
         <h3>Websites &amp; CRO</h3>
         <p>WordPress/Elementor- en Shopify-websites die snel laden, goed werken op een telefoon en gebouwd zijn om te converteren, plus doorlopende CRO op basis van sessie-opnames en heatmaps, niet op giswerk.</p>
       </div>
-
-      <div class="svc-card featured fade-up" style="transition-delay:.20s">
+      <div class="svc-card fade-up" style="transition-delay:.20s">
         <span class="idx">/06</span>
-        <h3>Tracking &amp; meting</h3>
-        <p>GTM, GA4, Facebook CAPI, server-side containers, import van offline conversies en klantdashboards. De laag die u vertelt wat van het bovenstaande u echt geld oplevert.</p>
-        <p><a href="/nl/conversion-tracking-setup.html">Conversietracking inrichten &rarr;</a> &nbsp;&middot;&nbsp; <a href="/nl/white-label-ppc-for-agencies.html">Voor bureaus &rarr;</a></p>
+        <h3>Meta &amp; Snapchat Ads</h3>
+        <p>Campagne-inrichting, creatieve briefings, doelgroeptargeting en doorlopend beheer. Ik heb dit met mijn eigen geld voor mijn eigen webshop gedaan. Ik weet wat werkt en wat alleen budget verbrandt.</p>
+        <p><a href="/nl/meta-ads-management.html">Meta Ads-beheer &rarr;</a> &nbsp;&middot;&nbsp; <a href="/nl/ecommerce-ppc-management.html">E-commerce PPC &rarr;</a> &nbsp;&middot;&nbsp; <a href="/nl/meta-ads-for-shopify-brands.html">Meta Ads voor Shopify-merken &rarr;</a></p>
       </div>
 
     </div>
@@ -2125,6 +2467,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <div class="review-card fade-up">
         <div class="review-top">
+          <span class="review-client">Mr Expert Carpet Cleaning</span> <span class="review-stars">★★★★★</span>
+        </div>
+        <p class="review-pull">„Er kwamen aanvragen binnen via de website, precies wat we nodig hadden.”</p>
+        <p class="review-text">Voordat Kamran erbij kwam, bestonden we online nauwelijks. Hij bouwde de hele website vanaf nul opnieuw op: hij laadt snel, werkt goed op een telefoon en mensen in Slough kunnen ons nu echt vinden. Hij zette ook alle tracking achter de schermen op en kreeg onze Google Ads aan de praat met conversietracking die echt werkt. Hij beheert nog steeds alles voor ons en ik laat het met een gerust hart aan hem over.</p>
+        <div class="review-author">
+          <div class="review-avatar">WA</div>
+          <div>
+            <div class="review-name">Waseem Ahmed</div>
+            <div class="review-role">Mr Expert Carpet Cleaning, Slough (VK)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card fade-up" style="transition-delay:.1s">
+        <div class="review-top">
           <span class="review-client">The Body Essential</span> <span class="review-stars">★★★★★</span>
         </div>
         <p class="review-pull">„Bleek dat ik twee pixels had geïnstalleerd, waarvan er één eigenlijk dood was. Hij zag het vrijwel meteen.”</p>
@@ -2138,7 +2495,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
 
-      <div class="review-card fade-up" style="transition-delay:.1s">
+      <div class="review-card fade-up" style="transition-delay:.2s">
         <div class="review-top">
           <span class="review-client">Smile Line Dental</span> <span class="review-stars">★★★★★</span>
         </div>
@@ -2149,21 +2506,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div>
             <div class="review-name">Dr. Imran</div>
             <div class="review-role">Smile Line Dental Clinic, Islamabad</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="review-card fade-up" style="transition-delay:.2s">
-        <div class="review-top">
-          <span class="review-client">Mr Expert Carpet Cleaning</span> <span class="review-stars">★★★★★</span>
-        </div>
-        <p class="review-pull">„Er kwamen aanvragen binnen via de website, precies wat we nodig hadden.”</p>
-        <p class="review-text">Voordat Kamran erbij kwam, bestonden we online nauwelijks. Hij bouwde de hele website vanaf nul opnieuw op: hij laadt snel, werkt goed op een telefoon en mensen in Slough kunnen ons nu echt vinden. Hij zette ook alle tracking achter de schermen op en kreeg onze Google Ads aan de praat met conversietracking die echt werkt. Hij beheert nog steeds alles voor ons en ik laat het met een gerust hart aan hem over.</p>
-        <div class="review-author">
-          <div class="review-avatar">WA</div>
-          <div>
-            <div class="review-name">Waseem Ahmed</div>
-            <div class="review-role">Mr Expert Carpet Cleaning, Slough (VK)</div>
           </div>
         </div>
       </div>
@@ -2292,9 +2634,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="faq-wrap">
       <div class="faq-item fade-up">
         <button class="faq-q" onclick="toggleFaq(this)">
+          Met wie werkt u? <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Ik richt me op lokale dienstverleners: vakmensen zoals tapijtreinigers, loodgieters, elektriciens en bouwbedrijven, plus klinieken. Als uw klanten u op Google vinden en dan bellen, een bericht sturen of een formulier invullen, is dat precies wat ik opzet en beheer: Google Ads, uw Google Bedrijfsprofiel, dienstpagina's en de tracking die laat zien welke aanvragen geboekte klussen werden.</div>
+      </div>
+      <div class="faq-item fade-up" style="transition-delay:.06s">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Welke resultaten heeft u behaald voor een lokaal bedrijf in het Verenigd Koninkrijk? <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Voor Mr Expert Carpet Cleaning in Slough registreerde het leadsysteem dat ik bouwde van 3 juli tot 24 november 2026 in totaal 203 aanvragen en 59 geboekte klussen ter waarde van £7.980, gemiddeld £135 per klus. Die cijfers omvatten alle bronnen van aanvragen, niet alleen advertenties. De volledige opzet staat in de <a href="/nl/mr-expert-carpet-cleaning.html">Mr Expert case study</a>.</div>
+      </div>
+      <div class="faq-item fade-up" style="transition-delay:.09s">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Garandeert u posities of een aantal aanvragen? <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Nee. Niemand bepaalt de posities in Google of wat uw concurrenten bieden. Wat ik wel beloof, is het werk zelf: een duidelijke lijst van wat ik inricht of oplos, precies volgens die lijst uitgevoerd, met tracking zodat u ziet wat het heeft opgeleverd.</div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" onclick="toggleFaq(this)">
           Waar bent u gevestigd, en werkt u internationaal? <span class="faq-icon">+</span>
         </button>
-        <div class="faq-a">Ik ben gevestigd in Islamabad, Pakistan, en werk op afstand met klanten in Pakistan, het Verenigd Koninkrijk en andere landen. Tijdzones zijn nooit een probleem geweest. Ik communiceer asynchroon en reageer tijdens werktijd binnen enkele uren.</div>
+        <div class="faq-a">Ik ben gevestigd in Islamabad, Pakistan, en werk op afstand. Ik neem klanten aan in Nederland en België en beheer op dit moment een lokale dienstverlener in het Verenigd Koninkrijk. Tijdzones zijn geen probleem geweest: ik reageer tijdens werktijd binnen enkele uren.</div>
       </div>
       <div class="faq-item fade-up" style="transition-delay:.12s">
         <button class="faq-q" onclick="toggleFaq(this)">
@@ -2354,6 +2714,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 
+<!-- STICKY SCAN DOCK -->
+<div class="scan-dock" id="scan-dock" role="region" aria-label="Gratis websitescan">
+  <div class="sd-lbl">Gratis websitescan<small>5 SECONDEN · GEEN E-MAIL</small></div>
+  <form id="dock-form" novalidate>
+    <div class="scan-bar">
+      <span class="lock">https://</span>
+      <input id="dock-url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="uwbedrijf.nl" aria-label="Uw websiteadres" tabindex="-1">
+      <button type="submit" class="btn" tabindex="-1">Scannen</button>
+    </div>
+  </form>
+  <button type="button" class="sd-x" id="dock-x" aria-label="Scanbalk sluiten" tabindex="-1">×</button>
+</div>
+
 <!-- WHATSAPP FLOAT -->
 <a href="https://wa.me/923325252517" target="_blank" rel="noopener" class="wa-float" aria-label="Chat via WhatsApp">
   <svg width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
@@ -2374,6 +2747,7 @@ document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
 
 function openModal() {
   const m = document.getElementById('audit-modal');
+  if (window.resetAuditFinder && m.style.display !== 'flex') window.resetAuditFinder();
   m.style.display = 'flex';
   document.body.style.overflow = 'hidden';
   window.dataLayer = window.dataLayer || [];
@@ -2395,6 +2769,205 @@ function openModalFromHash() {
 }
 openModalFromHash();
 window.addEventListener('hashchange', openModalFromHash);
+
+// Audit finder: two taps, then the contact form appears pre-filled with that context.
+(function(){
+  var PLANS = {
+    ads: ['Wasted spend: search terms, match types and location settings','Whether conversions are counted correctly (duplicates, wrong events)','Which campaigns and keywords carry the results'],
+    local: ['Google Business Profile: categories, services, photos and posts','Whether your service-area pages match what people search','Map ranking against the businesses you compete with'],
+    track: ['Whether GA4, GTM and ad conversions agree with each other','Which leads, calls and sales are recorded and which are missed','Consent set-up and duplicate or missing tags'],
+    web: ['Page speed and mobile layout','Whether each page makes the next step obvious','Technical SEO basics: indexing, titles, structure']
+  };
+  var KEYS = {'Google Ads are not':'ads','I need to show up':'local',"I can't tell which":'track'};
+  var st = {goal:'',biz:''};
+  function q(id){return document.getElementById(id);}
+  function bar(n){var b=q('af-progress').children;for(var i=0;i<b.length;i++)b[i].className=i<n?'on':'';}
+  function push(e,d){window.dataLayer=window.dataLayer||[];var o={event:e};for(var k in d)o[k]=d[k];window.dataLayer.push(o);}
+  function show(id){
+    ['af-s1','af-s2','af-s3'].forEach(function(s){q(s).hidden=(s!==id);});
+    bar({'af-s1':1,'af-s2':2,'af-s3':3}[id]);
+    q('audit-form').classList.toggle('af-off', id!=='af-s3');
+  }
+  window.resetAuditFinder = function(){
+    st={goal:'',biz:''}; window.afPresetBiz=''; show('af-s1');
+    q('af-title').textContent='Book Your Free Audit';
+    q('af-sub').textContent="Two quick taps so I can prepare for your 15-minute audit. No pitch, and I'll tell you one thing you can fix this week.";
+  };
+  function goForm(){
+    var key='web'; Object.keys(KEYS).forEach(function(k){if(st.goal.indexOf(k)===0)key=KEYS[k];});
+    var plan=q('af-plan'); plan.style.display='';
+    plan.innerHTML="<b>What I'll check first</b><ul>"+PLANS[key].map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>';
+    q('af-title').textContent='Where should I send it?';
+    q('af-sub').textContent="Leave your details and I'll come back within 24 hours to book your free audit.";
+    var m=q('f-msg');
+    if(!m.value || m.dataset.auto==='1'){
+      m.value='Biggest issue: '+st.goal+'. Business type: '+st.biz+'.'; m.dataset.auto='1';
+      m.addEventListener('input',function(){m.dataset.auto='0';},{once:true});
+    }
+    show('af-s3'); push('audit_step',{audit_step:'form_shown',audit_goal:key});
+    setTimeout(function(){q('f-name').focus();},50);
+  }
+  q('audit-modal').addEventListener('click',function(e){
+    var t=e.target.closest&&e.target.closest('button'); if(!t) return;
+    if(t.dataset.goal){st.goal=t.dataset.goal;push('audit_step',{audit_step:'goal_chosen'});
+      // Opened from a case-study tab: business type is already known, so skip that step.
+      if(window.afPresetBiz){st.biz=window.afPresetBiz;goForm();return;}
+      q('af-title').textContent='Nice, one more tap';show('af-s2');}
+    else if(t.dataset.biz){st.biz=t.dataset.biz;goForm();}
+    else if(t.dataset.back){q('af-title').textContent='Book Your Free Audit';show(t.dataset.back);}
+    else if(t.id==='af-skip'){var p=q('af-plan');p.textContent='';p.style.display='none';q('af-title').textContent='Where should I send it?';show('af-s3');push('audit_step',{audit_step:'skipped'});}
+  });
+})();
+
+// Case switcher: show the project that matches the visitor's business, with that client's review and a matching CTA.
+(function(){
+  var grid=document.getElementById('cases-grid'), sw=document.getElementById('cs-switch'), all=document.getElementById('cs-all');
+  if(!grid||!sw||!all) return;
+  var tabs=[].slice.call(sw.querySelectorAll('.cs-tab'));
+  var cards=[].slice.call(grid.querySelectorAll('.case-card'));
+  var panels=[].slice.call(document.querySelectorAll('.cs-panel'));
+  var seg='local', showAll=false;
+  function push(d){window.dataLayer=window.dataLayer||[];d.event='case_switch';window.dataLayer.push(d);}
+  function render(){
+    grid.classList.toggle('cs-mode',!showAll);
+    sw.hidden=showAll;
+    cards.forEach(function(c){c.classList.toggle('on',!showAll&&c.dataset.seg===seg&&c.hasAttribute('data-lead'));});
+    panels.forEach(function(p){p.classList.toggle('on',!showAll&&p.dataset.seg===seg);});
+    tabs.forEach(function(t){var on=t.dataset.seg===seg;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;});
+    all.textContent=showAll?'Show one business type at a time ↑':'See all '+cards.length+' projects ↓';
+  }
+  function pick(t){
+    if(t.dataset.seg===seg) return; seg=t.dataset.seg; render(); push({case_segment:seg});
+    var row=t.parentNode; row.scrollTo({left:t.offsetLeft-row.offsetLeft-20,behavior:'smooth'});
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){pick(t);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0; if(!d) return;
+      e.preventDefault(); var n=tabs[(i+d+tabs.length)%tabs.length]; n.focus(); pick(n);
+    });
+  });
+  all.addEventListener('click',function(){
+    showAll=!showAll; render(); push({case_segment:showAll?'all':seg});
+    if(!showAll) document.getElementById('work').scrollIntoView({behavior:'smooth'});
+  });
+  document.querySelectorAll('[data-cs-biz]').forEach(function(b){
+    b.addEventListener('click',function(){
+      openModal(); window.afPresetBiz=b.dataset.csBiz;
+      push({case_segment:seg,case_cta:'audit'});
+    });
+  });
+  sw.hidden=false; all.parentNode.hidden=false; render();
+})();
+
+// Site scanner: /api/scan reads the visitor's homepage source; results lead into the audit form, pre-filled.
+(function(){
+  var body=document.getElementById('scan-body'), form=document.getElementById('scan-form'), input=document.getElementById('scan-url'),
+      btn=document.getElementById('scan-btn'), hero=document.getElementById('hero-scan'), heroIn=document.getElementById('hero-scan-url');
+  if(!body||!form) return;
+  var last=null, busy=false;
+  function push(d){window.dataLayer=window.dataLayer||[];d.event='site_scan';window.dataLayer.push(d);}
+  function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+  function clean(v){return v.trim().replace(/^https?:\/\//i,'').replace(/\/+$/,'');}
+  function loading(host){
+    body.innerHTML='';var box=el('div','scan-loading');
+    ['→ requesting '+host,'→ reading tracking tags','→ checking search basics','→ looking for ways to contact you'].forEach(function(t,i){
+      var d=el('div',null,t);d.style.animationDelay=(i*0.55)+'s';box.appendChild(d);});
+    body.appendChild(box);
+  }
+  function message(t){body.innerHTML='';var m=el('div','scan-msg',t);body.appendChild(m);body.appendChild(ctaBox(false));}
+  function ctaBox(hasResult){
+    var c=el('div','scan-cta'), l=el('div');
+    l.appendChild(el('h4',null,hasResult?'Want the part this scan can’t see?':'Want me to look at it properly?'));
+    l.appendChild(el('p',null,'In a free 15-minute audit I go through your Tag Manager, ad accounts and Google Business Profile, and tell you one thing to fix this week.'));
+    var a=el('div','acts'), b=el('button','btn btn-primary',hasResult?'Send me these results →':'Book the free audit →');
+    b.type='button'; b.addEventListener('click',toAudit);
+    var w=el('a','btn btn-wa','WhatsApp me'); w.href='https://wa.me/923325252517'; w.target='_blank'; w.rel='noopener';
+    w.addEventListener('click',function(){push({scan_step:'cta_whatsapp'});});
+    a.appendChild(b); a.appendChild(w); c.appendChild(l); c.appendChild(a); return c;
+  }
+  function render(r){
+    body.innerHTML='';
+    var head=el('div','scan-head'), h=el('div','host'); h.appendChild(el('small',null,'Scan result'+(r.platform?' · '+r.platform:'')));
+    h.appendChild(document.createTextNode(r.host)); head.appendChild(h);
+    var s=el('div','scan-sum');
+    if(r.summary.bad) s.appendChild(el('span','s-bad',r.summary.bad+' to fix'));
+    if(r.summary.warn) s.appendChild(el('span','s-warn',r.summary.warn+' worth checking'));
+    s.appendChild(el('span','s-good',r.summary.good+' set up well'));
+    head.appendChild(s); body.appendChild(head);
+    var g=el('div','scan-grid'), ic={good:'✓',warn:'!',bad:'✕',info:'i'}, order={bad:0,warn:1,info:2,good:3};
+    r.groups.forEach(function(grp){
+      var col=el('div','scan-col'); col.appendChild(el('h4',null,grp.name));
+      grp.checks.slice().sort(function(a,b){return order[a.s]-order[b.s];}).forEach(function(c){
+        var row=el('div','scan-row '+c.s); row.appendChild(el('span','ic',ic[c.s]));
+        var t=el('div'); t.appendChild(el('b',null,c.t)); if(c.d) t.appendChild(el('span',null,c.d)); row.appendChild(t); col.appendChild(row);
+      });
+      g.appendChild(col);
+    });
+    body.appendChild(g); body.appendChild(ctaBox(true));
+  }
+  function toAudit(){
+    openModal();
+    var sk=document.getElementById('af-skip'); if(sk) sk.click();
+    var m=document.getElementById('f-msg'), p=document.getElementById('af-plan');
+    if(last){
+      var flagged=[];last.groups.forEach(function(g){g.checks.forEach(function(c){if(c.s==='bad'||c.s==='warn')flagged.push(c.t);});});
+      m.value='Website: '+last.host+'. Scan: '+last.summary.bad+' to fix, '+last.summary.warn+' worth checking'+(flagged.length?' ('+flagged.join('; ')+')':'')+'.';
+      m.dataset.auto='0';
+    }
+    if(p){p.style.display='';p.innerHTML='<b>What I’ll check beyond the scan</b><ul><li>Tags and triggers inside your Tag Manager</li><li>Whether your ad accounts count the right conversions</li><li>Your Google Business Profile against local competitors</li></ul>';}
+    push({scan_step:'cta_audit',scan_has_result:!!last});
+  }
+  function run(raw){
+    var v=clean(raw||''); if(busy) return;
+    if(!/\.[a-z]{2,}/i.test(v)){input.focus();message('Enter your website address, for example yourbusiness.co.uk');return;}
+    input.value=v; busy=true; btn.disabled=true; btn.textContent='Scanning…'; last=null;
+    loading(v.split('/')[0]); push({scan_step:'start'});
+    var t0=Date.now();
+    fetch('/api/scan?url='+encodeURIComponent(v)).then(function(r){return r.json();}).then(function(r){
+      var wait=Math.max(0,2300-(Date.now()-t0)); // let the progress lines finish
+      setTimeout(function(){
+        if(r.ok){last=r;render(r);push({scan_step:'done',scan_fix:r.summary.bad,scan_check:r.summary.warn});}
+        else{message(r.message||'Something went wrong. Try again in a moment.');push({scan_step:'error',scan_error:r.error||'unknown'});}
+      },wait);
+    }).catch(function(){message('The scanner could not be reached. Please try again, or message me on WhatsApp.');push({scan_step:'error',scan_error:'network'});})
+    .then(function(){setTimeout(function(){busy=false;btn.disabled=false;btn.textContent='Scan';},2300);});
+  }
+  [input,heroIn].forEach(function(f){if(f)f.addEventListener('input',function(){if(/^https?:\/\//i.test(f.value))f.value=f.value.replace(/^https?:\/\//i,'');});});
+  form.addEventListener('submit',function(e){e.preventDefault();run(input.value);});
+  if(hero) hero.addEventListener('submit',function(e){
+    e.preventDefault(); var v=heroIn.value; if(!clean(v)){heroIn.focus();return;}
+    input.value=clean(v); document.getElementById('scan').scrollIntoView({behavior:'smooth',block:'start'}); run(v);
+  });
+  body.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('[data-scan]');if(c){input.value=c.dataset.scan;run(c.dataset.scan);}});
+})();
+
+// Sticky scan dock: keeps the free scanner one tap away once the hero has scrolled past.
+(function(){
+  var dock=document.getElementById('scan-dock'), form=document.getElementById('dock-form'), inp=document.getElementById('dock-url'),
+      x=document.getElementById('dock-x'), hero=document.getElementById('hero-scan'), heroIn=document.getElementById('hero-scan-url'),
+      sec=document.getElementById('scan'), modal=document.getElementById('audit-modal');
+  if(!dock||!hero||!sec) return;
+  var heroOut=false, secIn=false, closed=false, shown=false;
+  try{closed=sessionStorage.getItem('dockX')==='1';}catch(e){}
+  function push(d){window.dataLayer=window.dataLayer||[];d.event='scan_dock';window.dataLayer.push(d);}
+  function update(){
+    var modalOpen=modal&&modal.style.display==='flex';
+    var on=heroOut&&!secIn&&!closed&&!modalOpen;
+    dock.classList.toggle('show',on); document.body.classList.toggle('dock-on',on);
+    [inp,form.querySelector('button'),x].forEach(function(e){e.tabIndex=on?0:-1;});
+    if(on&&!shown){shown=true;push({dock_step:'shown'});}
+  }
+  new IntersectionObserver(function(e){heroOut=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;update();}).observe(hero);
+  new IntersectionObserver(function(e){secIn=e[0].isIntersecting;update();},{threshold:0.15}).observe(sec);
+  if(modal) new MutationObserver(update).observe(modal,{attributes:true,attributeFilter:['style']});
+  x.addEventListener('click',function(){closed=true;try{sessionStorage.setItem('dockX','1');}catch(e){}push({dock_step:'dismiss'});update();});
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); var v=inp.value.trim(); if(!v){inp.focus();return;}
+    push({dock_step:'submit'}); heroIn.value=v; hero.dispatchEvent(new Event('submit',{cancelable:true,bubbles:true}));
+  });
+  inp.addEventListener('input',function(){if(/^https?:\/\//i.test(inp.value))inp.value=inp.value.replace(/^https?:\/\//i,'');});
+})();
 
 function openCert(el) {
   const img = document.getElementById('lb-img');
