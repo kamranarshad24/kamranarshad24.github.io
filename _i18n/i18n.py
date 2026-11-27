@@ -52,6 +52,7 @@ UPDATED = {p: "2026-10-30" for p in ("", "blog/", "alphamart.html", "ecommerce-p
     "meta-ads-for-shopify-brands.html", "blog/google-ads-cost-local-service-business.html",
     "blog/local-services-ads-vs-google-ads.html", "blog/how-to-get-more-plumbing-leads.html",
     "blog/google-ads-freelancer-vs-agency.html")}
+UPDATED[""] = "2026-11-27"  # homepage rebuilt around UK local service businesses
 PAGE_SET = set(PAGES) | {"index.html", "blog/index.html"}
 
 def src_file(p):
