@@ -5,5 +5,9 @@ Disallow: /thankyou.html
 Disallow: /de/thankyou.html
 Disallow: /fr/thankyou.html
 Disallow: /es/thankyou.html
+Disallow: /it/thankyou.html
+Disallow: /nl/thankyou.html
+Disallow: /pt/thankyou.html
+Disallow: /Certificates/*.pdf$
 
 Sitemap: https://marketingkamran.com/sitemap.xml
