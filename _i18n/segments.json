@@ -419,8 +419,8 @@
    "privacy-policy.html"
   ]
  },
- "cf2cef636489": {
-  "en": "<t0>About</t0> <t1>Case Studies</t1> <t2>Services</t2> <t3>Reviews</t3> <t4>Field Notes</t4> <t5>FAQ</t5> <t6>Get Free Audit</t6>",
+ "47f8dd47c09a": {
+  "en": "<t0>Results</t0> <t1>Services</t1> <t2>Reviews</t2> <t3>About</t3> <t4>Guides</t4> <t5>FAQ</t5> <t6>Get Free Audit</t6>",
   "pages": [
    "/"
   ]
@@ -830,6 +830,12 @@
    "blog/google-ads-freelancer-vs-agency.html"
   ]
  },
+ "197101e9db29": {
+  "en": "Open menu",
+  "pages": [
+   "/"
+  ]
+ },
  "d8ffcbe0a23b": {
   "en": "<t0><t1></t1>FOR UK TRADES &amp; LOCAL SERVICE BUSINESSES</t0>",
   "pages": [
@@ -848,44 +854,20 @@
    "/"
   ]
  },
- "c585a9e4e302": {
-  "en": "<t0>Get Your Free Audit →</t0> <t1>WhatsApp Me</t1>",
+ "d2d4e10c16dc": {
+  "en": "<t0>Get Your Free Audit →</t0>",
   "pages": [
    "/"
   ]
  },
- "d6b012f3e224": {
-  "en": "<t0>●</t0> OR RUN A FREE 5-SECOND SITE SCAN",
+ "d51569fcf5bd": {
+  "en": "Prefer a quick chat? <t0>Message me on WhatsApp</t0>",
   "pages": [
    "/"
   ]
  },
- "94fb31a8ed2c": {
-  "en": "<t0>https://</t0>",
-  "pages": [
-   "/"
-  ]
- },
- "f795673aa172": {
-  "en": "yourbusiness.co.uk",
-  "pages": [
-   "/"
-  ]
- },
- "6d635b0e4155": {
-  "en": "Your website address",
-  "pages": [
-   "/"
-  ]
- },
- "d01458f337ac": {
-  "en": "Scan my site",
-  "pages": [
-   "/"
-  ]
- },
- "8405722613bc": {
-  "en": "<t0>★★★★★</t0> <t1><t2>5.0</t2> from client reviews</t1> <t3><t4>59 booked jobs</t4> tracked for a UK carpet cleaner</t3> <t5>Google Ads certified</t5>",
+ "57c3c5d6d9eb": {
+  "en": "<t0>★★★★★</t0> <t1><t2>5.0</t2> from 50 Google reviews on a client profile I manage</t1> <t3><t4>59 booked jobs</t4> tracked for a UK carpet cleaner</t3> <t5>Google Ads certified</t5>",
   "pages": [
    "/"
   ]
@@ -902,8 +884,8 @@
    "/"
   ]
  },
- "0abda80b7b22": {
-  "en": "<t0></t0>LIVE: ACCOUNT HEALTH",
+ "c7ef40ca5585": {
+  "en": "<t0></t0>WHAT I FIX FIRST",
   "pages": [
    "/"
   ]
@@ -992,194 +974,8 @@
    "/"
   ]
  },
- "59adc2545683": {
-  "en": "<t0>Free instant check</t0>",
-  "pages": [
-   "/"
-  ]
- },
- "728cca85cff9": {
-  "en": "Paste your website. See what it's missing.",
-  "pages": [
-   "/"
-  ]
- },
- "bd84cf270d14": {
-  "en": "The scanner reads your homepage the way Google's crawler first sees it, then checks your tracking tags, your search basics and how easy it is to contact you. Nothing is saved unless you choose to send me the results.",
-  "pages": [
-   "/"
-  ]
- },
- "28cba55d2aad": {
-  "en": "Scan",
-  "pages": [
-   "/"
-  ]
- },
- "06f82644eeeb": {
-  "en": "Type your address above and press Scan.",
-  "pages": [
-   "/"
-  ]
- },
- "5f21226d2234": {
-  "en": "You get a plain-English list of what's set up, what's worth checking, and what's broken. No email needed to see it.",
-  "pages": [
-   "/"
-  ]
- },
- "756c8ff6dda2": {
-  "en": "Want to see a result first?",
-  "pages": [
-   "/"
-  ]
- },
- "5ce8aa73f5cd": {
-  "en": "Scan a site I built",
-  "pages": [
-   "/"
-  ]
- },
- "8fd5299b27b5": {
-  "en": "What the scan checks",
-  "pages": [
-   "/"
-  ]
- },
- "dedc8eacfd7a": {
-  "en": "Google Tag Manager, GA4, Google Ads tag",
-  "pages": [
-   "/"
-  ]
- },
- "61b3942ac32e": {
-  "en": "Duplicate or leftover tracking code",
-  "pages": [
-   "/"
-  ]
- },
- "10466472dc18": {
-  "en": "Meta pixel and other ad pixels",
-  "pages": [
-   "/"
-  ]
- },
- "1a9a0aef35c9": {
-  "en": "Cookie consent",
-  "pages": [
-   "/"
-  ]
- },
- "44a101c7cb41": {
-  "en": "Title, description, H1, schema",
-  "pages": [
-   "/"
-  ]
- },
- "124a5e89dd7a": {
-  "en": "Tap-to-call, forms, WhatsApp",
-  "pages": [
-   "/"
-  ]
- },
- "4cdfd6ca1895": {
-  "en": "Reads public page code only. Tags added inside Tag Manager, ad account settings and your Google Business Profile need the full audit.",
-  "pages": [
-   "/"
-  ]
- },
- "625b8629b01c": {
-  "en": "<t0>Meet Kamran: 1-minute intro</t0>",
-  "pages": [
-   "/"
-  ]
- },
- "ed98c1a33cdc": {
-  "en": "How I run ads, SEO and tracking as one system.",
-  "pages": [
-   "/"
-  ]
- },
- "46da87dd8bde": {
-  "en": "A quick walkthrough of who I am, what I do for clients, and the results behind it.",
-  "pages": [
-   "/"
-  ]
- },
- "a32cd34aea9a": {
-  "en": "Kamran Arshad: Intro (v3)",
-  "pages": [
-   "/"
-  ]
- },
- "33f58bb05db3": {
-  "en": "Intro video: Kamran Arshad, Ads, SEO, web and tracking",
-  "pages": [
-   "/"
-  ]
- },
- "a4ec85826431": {
-  "en": "Your browser does not support HTML5 video.",
-  "pages": [
-   "/"
-  ]
- },
- "775364006ac2": {
-  "en": "Play intro video (1 minute 9 seconds, with sound)",
-  "pages": [
-   "/"
-  ]
- },
- "cb578deb64c4": {
-  "en": "<t0>▶ Play · 1:09 · sound on</t0>",
-  "pages": [
-   "/"
-  ]
- },
- "cfbedca8c516": {
-  "en": "<t0>01: About</t0>",
-  "pages": [
-   "/"
-  ]
- },
- "b916f930f49f": {
-  "en": "Built for local service businesses, measured to the booked job.",
-  "pages": [
-   "/"
-  ]
- },
- "36661de2436a": {
-  "en": "For <t0>Mr Expert Carpet Cleaning</t0> in Slough, I rebuilt the website, set up and cleaned up the Google Business Profile and Search Console, built local service pages, run the Google Ads and Local Services Ads, and built a custom plugin that sends real booked-job values back to Google Ads.",
-  "pages": [
-   "/"
-  ]
- },
- "b1b65358320b": {
-  "en": "That last part is what most accounts are missing. A tap on your phone number or a form fill isn't a customer. When Google Ads only sees clicks and form fills, it bids for more of the same. When it sees which enquiries became paid jobs, it can bid for those.",
-  "pages": [
-   "/"
-  ]
- },
- "19d6ba5e4534": {
-  "en": "I've also rebuilt a mismanaged Google Ads account for a dental clinic and run Meta and Snapchat ads for e-commerce, including my own store, <t0>AlphaMart</t0>, where I learned on my own money: 1,034 purchases from $1,452 of Snapchat spend, a <t1>5.69x ROAS</t1>.",
-  "pages": [
-   "/"
-  ]
- },
- "8d96c85438d3": {
-  "en": "I work remotely from Islamabad and take on clients in the <t0>UK, US, Canada and Australia</t0>. You deal with me directly, from the first audit to the weekly update.",
-  "pages": [
-   "/"
-  ]
- },
- "37ab98555e28": {
-  "en": "budget_leak_found: <t0>~50% saved</t0>",
-  "pages": [
-   "/"
-  ]
- },
- "25eaa622e8e3": {
-  "en": "<t0>02: Case Studies</t0>",
+ "5e5278212b08": {
+  "en": "<t0>01: Results</t0>",
   "pages": [
    "/"
   ]
@@ -1208,26 +1004,14 @@
    "/"
   ]
  },
- "20cfc60b3d4a": {
-  "en": "<t0>🔧</t0>Trades &amp; local services",
+ "259ead6fb72c": {
+  "en": "Trades &amp; local services",
   "pages": [
    "/"
   ]
  },
- "7b5676735509": {
-  "en": "<t0>🦷</t0>Clinics &amp; dental",
-  "pages": [
-   "/"
-  ]
- },
- "aa1af6d5ceca": {
-  "en": "<t0>🛒</t0>Online stores",
-  "pages": [
-   "/"
-  ]
- },
- "2c4fc323eaad": {
-  "en": "<t0>💼</t0>SaaS &amp; other builds",
+ "ce161637e27d": {
+  "en": "Clinics &amp; dental",
   "pages": [
    "/"
   ]
@@ -1244,12 +1028,6 @@
    "/"
   ]
  },
- "cb10c3f6bb3e": {
-  "en": "Mr Expert Carpet Cleaning SEO dashboard",
-  "pages": [
-   "/"
-  ]
- },
  "8e53512a50fa": {
   "en": "Previous slide",
   "pages": [
@@ -1262,8 +1040,8 @@
    "/"
   ]
  },
- "ec98efef1837": {
-  "en": "<t0>🇬🇧 UK</t0> <t1>WordPress</t1> <t2>GTM Server-Side</t2>",
+ "ab6865520e5f": {
+  "en": "<t0>🇬🇧 UK</t0> <t1>WordPress</t1> <t2>Google Ads + Maps</t2>",
   "pages": [
    "/"
   ]
@@ -1298,8 +1076,8 @@
    "/"
   ]
  },
- "0026ceac021a": {
-  "en": "Built a custom plugin (<t0>LeadBridge</t0>) so Google Ads optimises toward real booked jobs, not just form-fills, then unified Google Ads, Search Console, GMB, LeadBridge and Clarity into <t1>one client dashboard</t1>",
+ "560a465746f4": {
+  "en": "Built a custom plugin (<t0>LeadBridge</t0>) so Google Ads optimises toward real booked jobs, not just form-fills, then unified Google Ads, Search Console, Google Business Profile, LeadBridge and Clarity into <t1>one client dashboard</t1>",
   "pages": [
    "/"
   ]
@@ -1777,8 +1555,8 @@
    "/"
   ]
  },
- "b849d9116e2e": {
-  "en": "<t0>03: Services</t0>",
+ "6d22f9d1489c": {
+  "en": "<t0>02: Services</t0>",
   "pages": [
    "/"
   ]
@@ -1819,8 +1597,8 @@
    "/"
   ]
  },
- "64e17f7f2395": {
-  "en": "Full GMB setup and optimisation so you show up in Maps and local search, the highest-intent free traffic a local business can get, and the one most people leave half-finished.",
+ "786c77aaf49e": {
+  "en": "Full Google Business Profile setup and upkeep so you show up in Maps and local search, the highest-intent free traffic a local business can get, and the one most people leave half-finished.",
   "pages": [
    "/"
   ]
@@ -1849,8 +1627,8 @@
    "/"
   ]
  },
- "a478a0e72002": {
-  "en": "GTM, GA4, Facebook CAPI, server-side containers, offline conversion imports, and client dashboards. The layer that tells you which of the above is actually making you money.",
+ "ed0fa50f4623": {
+  "en": "Every call, form and WhatsApp enquiry recorded and matched to the search or ad it came from, with booked-job values sent back to Google Ads. This is the part that tells you which of the above is making you money.",
   "pages": [
    "/"
   ]
@@ -1861,14 +1639,14 @@
    "/"
   ]
  },
- "bb58fac192c4": {
-  "en": "Websites &amp; CRO",
+ "a45294a93368": {
+  "en": "Websites That Get Calls",
   "pages": [
    "/"
   ]
  },
- "a6cac45f647b": {
-  "en": "WordPress/Elementor and Shopify builds that load fast, work on a phone, and are structured to convert, plus ongoing CRO using session recordings and heatmaps, not guesswork.",
+ "351b54084871": {
+  "en": "WordPress and Shopify sites that load fast, work on a phone and make it easy to call or book, then improved using recordings of real visits, not guesswork.",
   "pages": [
    "/"
   ]
@@ -1891,8 +1669,8 @@
    "/"
   ]
  },
- "c63ff10e0cbf": {
-  "en": "<t0>04: Process</t0>",
+ "0dd642a6bee3": {
+  "en": "<t0>03: Process</t0>",
   "pages": [
    "/"
   ]
@@ -1939,8 +1717,8 @@
    "/"
   ]
  },
- "97d98b3bcb79": {
-  "en": "Whether that means rebuilding the site, restructuring the ad account, fixing indexing issues, or finishing the GMB listing. I fix the foundations before spending money on top of them, and make sure the results are measurable.",
+ "eb6ede09a61e": {
+  "en": "Whether that means rebuilding the site, restructuring the ad account, fixing indexing issues, or finishing the Google Business Profile. I fix the foundations before spending money on top of them, and make sure the results are measurable.",
   "pages": [
    "/"
   ]
@@ -1963,8 +1741,8 @@
    "/"
   ]
  },
- "a1679381d23e": {
-  "en": "<t0>05: Client Reviews</t0>",
+ "6a5ad9bf6557": {
+  "en": "<t0>04: Client Reviews</t0>",
   "pages": [
    "/"
   ]
@@ -1975,8 +1753,8 @@
    "/"
   ]
  },
- "4aa6a09e51e0": {
-  "en": "Real words from real clients, unedited.",
+ "e89e26664a17": {
+  "en": "Real words from real clients.",
   "pages": [
    "/"
   ]
@@ -2078,6 +1856,210 @@
    "/"
   ]
  },
+ "7bdae5219025": {
+  "en": "<t0>05: About</t0>",
+  "pages": [
+   "/"
+  ]
+ },
+ "b916f930f49f": {
+  "en": "Built for local service businesses, measured to the booked job.",
+  "pages": [
+   "/"
+  ]
+ },
+ "36661de2436a": {
+  "en": "For <t0>Mr Expert Carpet Cleaning</t0> in Slough, I rebuilt the website, set up and cleaned up the Google Business Profile and Search Console, built local service pages, run the Google Ads and Local Services Ads, and built a custom plugin that sends real booked-job values back to Google Ads.",
+  "pages": [
+   "/"
+  ]
+ },
+ "b1b65358320b": {
+  "en": "That last part is what most accounts are missing. A tap on your phone number or a form fill isn't a customer. When Google Ads only sees clicks and form fills, it bids for more of the same. When it sees which enquiries became paid jobs, it can bid for those.",
+  "pages": [
+   "/"
+  ]
+ },
+ "514161a8d2e5": {
+  "en": "I've also rebuilt a mismanaged Google Ads account for a dental clinic, from worldwide targeting and no tracking to a local, Search-only account that records every form and call.",
+  "pages": [
+   "/"
+  ]
+ },
+ "8d96c85438d3": {
+  "en": "I work remotely from Islamabad and take on clients in the <t0>UK, US, Canada and Australia</t0>. You deal with me directly, from the first audit to the weekly update.",
+  "pages": [
+   "/"
+  ]
+ },
+ "492f6b8b671c": {
+  "en": "budget_leak_found: <t0>30–40% recovered</t0>",
+  "pages": [
+   "/"
+  ]
+ },
+ "625b8629b01c": {
+  "en": "<t0>Meet Kamran: 1-minute intro</t0>",
+  "pages": [
+   "/"
+  ]
+ },
+ "ed98c1a33cdc": {
+  "en": "How I run ads, SEO and tracking as one system.",
+  "pages": [
+   "/"
+  ]
+ },
+ "46da87dd8bde": {
+  "en": "A quick walkthrough of who I am, what I do for clients, and the results behind it.",
+  "pages": [
+   "/"
+  ]
+ },
+ "a32cd34aea9a": {
+  "en": "Kamran Arshad: Intro (v3)",
+  "pages": [
+   "/"
+  ]
+ },
+ "33f58bb05db3": {
+  "en": "Intro video: Kamran Arshad, Ads, SEO, web and tracking",
+  "pages": [
+   "/"
+  ]
+ },
+ "a4ec85826431": {
+  "en": "Your browser does not support HTML5 video.",
+  "pages": [
+   "/"
+  ]
+ },
+ "775364006ac2": {
+  "en": "Play intro video (1 minute 9 seconds, with sound)",
+  "pages": [
+   "/"
+  ]
+ },
+ "cb578deb64c4": {
+  "en": "<t0>▶ Play · 1:09 · sound on</t0>",
+  "pages": [
+   "/"
+  ]
+ },
+ "59adc2545683": {
+  "en": "<t0>Free instant check</t0>",
+  "pages": [
+   "/"
+  ]
+ },
+ "728cca85cff9": {
+  "en": "Paste your website. See what it's missing.",
+  "pages": [
+   "/"
+  ]
+ },
+ "bd84cf270d14": {
+  "en": "The scanner reads your homepage the way Google's crawler first sees it, then checks your tracking tags, your search basics and how easy it is to contact you. Nothing is saved unless you choose to send me the results.",
+  "pages": [
+   "/"
+  ]
+ },
+ "94fb31a8ed2c": {
+  "en": "<t0>https://</t0>",
+  "pages": [
+   "/"
+  ]
+ },
+ "f795673aa172": {
+  "en": "yourbusiness.co.uk",
+  "pages": [
+   "/"
+  ]
+ },
+ "6d635b0e4155": {
+  "en": "Your website address",
+  "pages": [
+   "/"
+  ]
+ },
+ "28cba55d2aad": {
+  "en": "Scan",
+  "pages": [
+   "/"
+  ]
+ },
+ "06f82644eeeb": {
+  "en": "Type your address above and press Scan.",
+  "pages": [
+   "/"
+  ]
+ },
+ "5f21226d2234": {
+  "en": "You get a plain-English list of what's set up, what's worth checking, and what's broken. No email needed to see it.",
+  "pages": [
+   "/"
+  ]
+ },
+ "756c8ff6dda2": {
+  "en": "Want to see a result first?",
+  "pages": [
+   "/"
+  ]
+ },
+ "5ce8aa73f5cd": {
+  "en": "Scan a site I built",
+  "pages": [
+   "/"
+  ]
+ },
+ "8fd5299b27b5": {
+  "en": "What the scan checks",
+  "pages": [
+   "/"
+  ]
+ },
+ "dedc8eacfd7a": {
+  "en": "Google Tag Manager, GA4, Google Ads tag",
+  "pages": [
+   "/"
+  ]
+ },
+ "61b3942ac32e": {
+  "en": "Duplicate or leftover tracking code",
+  "pages": [
+   "/"
+  ]
+ },
+ "10466472dc18": {
+  "en": "Meta pixel and other ad pixels",
+  "pages": [
+   "/"
+  ]
+ },
+ "1a9a0aef35c9": {
+  "en": "Cookie consent",
+  "pages": [
+   "/"
+  ]
+ },
+ "44a101c7cb41": {
+  "en": "Title, description, H1, schema",
+  "pages": [
+   "/"
+  ]
+ },
+ "124a5e89dd7a": {
+  "en": "Tap-to-call, forms, WhatsApp",
+  "pages": [
+   "/"
+  ]
+ },
+ "4cdfd6ca1895": {
+  "en": "Reads public page code only. Tags added inside Tag Manager, ad account settings and your Google Business Profile need the full audit.",
+  "pages": [
+   "/"
+  ]
+ },
  "257655fa0919": {
   "en": "<t0>06: Credentials</t0>",
   "pages": [
@@ -2174,66 +2156,6 @@
    "/"
   ]
  },
- "969f64a71ca5": {
-  "en": "View HubSpot Digital Marketing Certificate",
-  "pages": [
-   "/"
-  ]
- },
- "1640265ac601": {
-  "en": "Digital Marketing Certificate, HubSpot",
-  "pages": [
-   "/"
-  ]
- },
- "e2a17ed8532f": {
-  "en": "HubSpot Digital Marketing Certificate",
-  "pages": [
-   "/"
-  ]
- },
- "b4cec3f6d6af": {
-  "en": "<t0>HubSpot</t0>",
-  "pages": [
-   "/"
-  ]
- },
- "89bbf75a3c43": {
-  "en": "Digital Marketing Certificate",
-  "pages": [
-   "/"
-  ]
- },
- "007e07647539": {
-  "en": "<t0>Inbound, content, email &amp; social strategy</t0>",
-  "pages": [
-   "/"
-  ]
- },
- "aa12f8be112e": {
-  "en": "View Google Fundamentals of Digital Marketing Certificate",
-  "pages": [
-   "/"
-  ]
- },
- "8cb6b9f169b8": {
-  "en": "Fundamentals of Digital Marketing, Google",
-  "pages": [
-   "/"
-  ]
- },
- "0233bb2be112": {
-  "en": "Fundamentals of Digital Marketing",
-  "pages": [
-   "/"
-  ]
- },
- "a08136a6c140": {
-  "en": "<t0>Core digital marketing principles</t0>",
-  "pages": [
-   "/"
-  ]
- },
  "49fab27486a1": {
   "en": "View Google My Business Certificate",
   "pages": [
@@ -2252,104 +2174,8 @@
    "/"
   ]
  },
- "5ac3b5c75d9e": {
-  "en": "Google My Business",
-  "pages": [
-   "/"
-  ]
- },
  "9b50e552ae8f": {
   "en": "<t0>Local listing optimisation &amp; management</t0>",
-  "pages": [
-   "/"
-  ]
- },
- "520f452646df": {
-  "en": "View Data Analytics and Business Intelligence Certificate",
-  "pages": [
-   "/"
-  ]
- },
- "e7294a0290bd": {
-  "en": "Data Analytics & Business Intelligence",
-  "pages": [
-   "/"
-  ]
- },
- "8d37ef4f7e25": {
-  "en": "Data Analytics and Business Intelligence Certificate",
-  "pages": [
-   "/"
-  ]
- },
- "72ff3e103ac1": {
-  "en": "<t0>Analytics</t0>",
-  "pages": [
-   "/"
-  ]
- },
- "17b6026db0cd": {
-  "en": "Data Analytics &amp; BI",
-  "pages": [
-   "/"
-  ]
- },
- "8f63b5f2aef2": {
-  "en": "<t0>Data analysis, reporting &amp; business intelligence</t0>",
-  "pages": [
-   "/"
-  ]
- },
- "cd56cbdc7d3c": {
-  "en": "View SEO Certification",
-  "pages": [
-   "/"
-  ]
- },
- "e504db92f925": {
-  "en": "SEO Certification",
-  "pages": [
-   "/"
-  ]
- },
- "a946c74c45f5": {
-  "en": "<t0>SEO</t0>",
-  "pages": [
-   "/"
-  ]
- },
- "7443fd6b250c": {
-  "en": "<t0>On-page techniques &amp; SEO fundamentals</t0>",
-  "pages": [
-   "/"
-  ]
- },
- "46e888f0e0da": {
-  "en": "View Google Soft Skills Certificate",
-  "pages": [
-   "/"
-  ]
- },
- "152371ac84c5": {
-  "en": "Google Soft Skills, Google",
-  "pages": [
-   "/"
-  ]
- },
- "3e302cba1bed": {
-  "en": "Google Soft Skills Certificate",
-  "pages": [
-   "/"
-  ]
- },
- "15edbf1f7875": {
-  "en": "Google Soft Skills",
-  "pages": [
-   "/"
-  ]
- },
- "b824c6aadb16": {
-  "en": "<t0>Professional communication &amp; effectiveness</t0>",
   "pages": [
    "/"
   ]
@@ -2452,33 +2278,14 @@
    "privacy-policy.html"
   ]
  },
- "7462182350d1": {
-  "en": "<t0>About</t0> <t1>Case Studies</t1> <t2>Services</t2> <t3>Google Ads</t3> <t4>Meta Ads</t4> <t5>Ecommerce PPC</t5> <t6>Local SEO</t6> <t7>Conversion Tracking</t7> <t8>For Agencies</t8> <t9>Field Notes</t9> <t10>Reviews</t10> <t11>Privacy Policy</t11> <t12>Cookie Settings</t12>",
+ "0d9b4255f3b7": {
+  "en": "<t0>About</t0> <t1>Case Studies</t1> <t2>Services</t2> <t3>Google Ads</t3> <t4>Meta Ads</t4> <t5>Ecommerce PPC</t5> <t6>Local SEO</t6> <t7>Conversion Tracking</t7> <t8>For Agencies</t8> <t9>Guides</t9> <t10>Reviews</t10> <t11>Privacy Policy</t11> <t12>Cookie Settings</t12>",
   "pages": [
    "/"
   ]
  },
- "3c5c2422b897": {
-  "en": "<t0>© 2026 KAMRAN ARSHAD · ADS · SEO · WEB · TRACKING</t0> <t1>EVERY EVENT ON THIS SITE IS TRACKED. OBVIOUSLY.</t1>",
-  "pages": [
-   "/",
-   "privacy-policy.html"
-  ]
- },
- "a2b780d6b89f": {
-  "en": "Free site scan",
-  "pages": [
-   "/"
-  ]
- },
- "9b94909d96c8": {
-  "en": "Free site scan<t0>5 SECONDS · NO EMAIL</t0>",
-  "pages": [
-   "/"
-  ]
- },
- "06285dddf012": {
-  "en": "Dismiss scan bar",
+ "262efa25bc72": {
+  "en": "<t0>© 2026 KAMRAN ARSHAD · ADS · SEO · WEB · TRACKING</t0>",
   "pages": [
    "/"
   ]
@@ -6778,6 +6585,12 @@
  },
  "03b21058c043": {
   "en": "<t0>About</t0> <t1>Case Studies</t1> <t2>Services</t2> <t3>Privacy Policy</t3>",
+  "pages": [
+   "privacy-policy.html"
+  ]
+ },
+ "3c5c2422b897": {
+  "en": "<t0>© 2026 KAMRAN ARSHAD · ADS · SEO · WEB · TRACKING</t0> <t1>EVERY EVENT ON THIS SITE IS TRACKED. OBVIOUSLY.</t1>",
   "pages": [
    "privacy-policy.html"
   ]

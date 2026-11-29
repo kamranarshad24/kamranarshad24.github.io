@@ -94,7 +94,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --ink: #0B2143;
   --ink-soft: #2E4368;
   --muted: #5C6E8C;
-  --faint: #8B9AB4;
+  --faint: #61728F;
   --bg: #F4F7FB;
   --card: #FFFFFF;
   --line: #DDE5F0;
@@ -106,7 +106,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --navy-2: #0B2143;
   --green: #0CA678;
   --green-tint: #E2F7F0;
-  --amber: #E8950C;
+  --amber: #B8730A;
   --display: 'Bricolage Grotesque', Georgia, serif;
   --body: 'Instrument Sans', -apple-system, sans-serif;
   --mono: 'IBM Plex Mono', 'Courier New', monospace;
@@ -222,7 +222,7 @@ img { max-width: 100%; }
 .btn-ghost:hover { border-color: var(--ink); background: var(--ink); color: #fff; }
 .btn-lg { padding: 16px 34px; font-size: 16px; }
 .btn-wa {
-  background: #0CA678;
+  background: #087F5B;
   color: #fff;
   box-shadow: 0 8px 24px -8px rgba(12,166,120,.5);
 }
@@ -889,20 +889,6 @@ nav.site-nav {
 .svc-card.featured p { color: #A9BDDB; }
 .svc-card.featured a { color: #8EC1FA; }
 .svc-card.featured a:hover { color: #fff; }
-.svc-card.featured::after {
-  content: 'MOST BOOKED';
-  position: absolute;
-  top: 26px;
-  right: 24px;
-  font-family: var(--mono);
-  font-size: 9.5px;
-  font-weight: 600;
-  letter-spacing: .12em;
-  color: #2BD99F;
-  border: 1px solid rgba(43,217,159,.4);
-  border-radius: 5px;
-  padding: 4px 8px;
-}
 @media (max-width: 980px) { .svc-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 620px) { .svc-grid { grid-template-columns: 1fr; } }
 
@@ -1268,7 +1254,7 @@ footer {
   display: flex;
   align-items: center;
   gap: 9px;
-  background: #0CA678;
+  background: #087F5B;
   color: #fff;
   font-size: 14px;
   font-weight: 600;
@@ -1280,23 +1266,6 @@ footer {
 }
 .wa-float:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -10px rgba(12,166,120,.7); }
 @media (max-width: 560px) { .wa-float span { display: none; } .wa-float { padding: 14px; } }
-
-/* ---------- STICKY SCAN DOCK ---------- */
-.scan-dock { position: fixed; left: 50%; bottom: 20px; z-index: 91; width: min(600px, calc(100% - 32px)); transform: translate(-50%, 140%); opacity: 0; pointer-events: none; transition: transform .35s cubic-bezier(.2,.8,.2,1), opacity .25s; background: var(--navy); border: 1px solid rgba(255,255,255,.14); border-radius: 18px; padding: 10px 12px 10px 16px; box-shadow: 0 24px 60px -14px rgba(8,26,54,.6); display: flex; align-items: center; gap: 12px; }
-.scan-dock.show { transform: translate(-50%, 0); opacity: 1; pointer-events: auto; }
-.scan-dock .sd-lbl { color: #fff; font: 600 13px var(--body); line-height: 1.25; white-space: nowrap; }
-.scan-dock .sd-lbl small { display: block; color: #7E97BD; font: 500 11px var(--mono); letter-spacing: .04em; margin-top: 2px; }
-.scan-dock .scan-bar { flex: 1; min-width: 0; background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.16); padding: 4px 4px 4px 12px; }
-.scan-dock .scan-bar input { color: #fff; padding: 7px 2px; }
-.scan-dock .scan-bar input::placeholder { color: #7E97BD; }
-.scan-dock .scan-bar .lock { color: #7E97BD; }
-.scan-dock .scan-bar .btn { padding: 9px 14px; background: var(--blue); color: #fff; font-size: 14px; }
-.scan-dock .sd-x { background: none; border: 0; color: #7E97BD; font-size: 20px; line-height: 1; cursor: pointer; padding: 4px 2px; }
-.scan-dock .sd-x:hover { color: #fff; }
-.scan-dock form { flex: 1; display: flex; min-width: 0; }
-body.dock-on .wa-float { bottom: 92px; }
-@media (max-width: 700px) { .scan-dock .sd-lbl { display: none; } .scan-dock { bottom: 12px; padding: 8px 10px 8px 8px; } .scan-dock .scan-bar .lock { display: none; } }
-@media (prefers-reduced-motion: reduce) { .scan-dock { transition: none; } }
 
 /* ---------- MODAL ---------- */
 .modal-overlay {
@@ -1786,6 +1755,35 @@ body.dock-on .wa-float { bottom: 92px; }
 </script>
 
 <style>.stats-note{position:relative;margin:0 auto;padding:0 16px 30px;max-width:760px;text-align:center;font-size:13px;line-height:1.5;color:#93A9CB}.stats-note a{color:#fff;text-decoration:underline}@media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-copy{min-width:0}.hero-eyebrow{max-width:100%}.hero-visual{min-width:0}.event-log{max-width:100%}.event-log div{white-space:normal;overflow-wrap:anywhere}}@media(max-width:400px){.stat{min-width:0;padding-left:16px;padding-right:16px}.stat .lbl{overflow-wrap:anywhere}.hero-actions .btn,.cta-actions .btn{white-space:normal;max-width:100%;text-align:center}}@media(max-width:380px){.scan-bar .lock{display:none}.scan-bar .btn{padding:11px 12px;white-space:nowrap}.scan-bar{min-width:0;max-width:100%}}</style>
+
+<style id="home-2026-11-29">
+.svc-card a{color:var(--blue);font-weight:600;text-decoration:none}
+.svc-card a:hover{text-decoration:underline}
+.svc-card.featured a{color:#8EC1FA}
+.metric-chip{color:#067A58!important}
+.hero-alt{margin-top:14px;font-size:15px;color:var(--muted)}
+.hero-alt a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.cs-tab .ic svg{display:block;margin:auto}
+.video-play{justify-content:flex-end;align-items:flex-end;padding:0 6% 13% 0}
+@media (max-width:640px){.video-play{padding:0 5% 14% 0}}
+.nav-burger{display:none;background:none;border:1px solid var(--line-strong);border-radius:10px;width:44px;height:44px;align-items:center;justify-content:center;color:var(--ink);cursor:pointer;margin-left:10px}
+@media (max-width:860px){
+  .nav-burger{display:inline-flex}
+  .site-nav.menu-open .nav-links{flex-wrap:wrap}
+  .site-nav.menu-open .nav-links a.nav-item{display:block;position:relative}
+  .site-nav.menu-open .nav-inner{flex-wrap:wrap}
+  .site-nav.menu-open .nav-links{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 20px 16px;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 18px 30px -18px rgba(11,33,67,.3)}
+  .site-nav.menu-open .nav-links a.nav-item{padding:13px 4px;border-bottom:1px solid var(--line);font-size:16px}
+  .site-nav.menu-open .nav-links .nav-cta{margin-top:14px;text-align:center}
+  .site-nav.menu-open .nav-links .lang-sw{margin:12px 0 0}
+}
+.footer-links a{padding:5px 0}
+@media (max-width:560px){.site-nav:not(.menu-open) .nav-links .lang-sw{display:none}.nav-burger{width:40px;height:40px;margin-left:8px}}
+.nav-burger{flex-shrink:0}
+@media (max-width:374px){.nav-logo img{min-width:0!important;width:96px;height:auto}.nav-cta{padding:8px 10px!important;font-size:12.5px!important}.nav-burger{margin-left:6px}}
+@media (min-width:981px){#certificates .certs-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:860px){.site-nav.menu-open .nav-links .lang-sw{align-self:flex-start}}
+</style>
 <style id="lang-sw-css">.lang-sw{position:relative;display:inline-block;font:500 13.5px/1 "Instrument Sans",system-ui,sans-serif;margin-left:14px}.lang-sw summary{list-style:none;cursor:pointer;padding:8px 10px;border:1px solid rgba(11,33,67,.18);border-radius:8px;color:inherit;white-space:nowrap}.lang-sw summary::-webkit-details-marker{display:none}.lang-sw summary:after{content:" \25BE";font-size:11px}.lang-sw ul{position:absolute;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:#fff;border:1px solid #DDE5F0;border-radius:10px;box-shadow:0 12px 32px -12px rgba(8,26,54,.3);z-index:1000;min-width:140px}.lang-sw li a{display:block;padding:8px 10px;border-radius:6px;color:#0B2143;text-decoration:none;font-size:14px}.lang-sw li a:hover,.lang-sw li a[aria-current]{background:#F4F7FB}.nav-links a.nav-item,.topnav a{white-space:nowrap}@media(max-width:860px){.nav-logo img{min-width:110px}.nav-links{gap:10px}.lang-sw{margin-left:0}.lang-sw summary{padding:7px 8px}}@media(max-width:400px){.nav-cta{padding:9px 14px;font-size:13px}.topnav .btn{padding:8px 12px;font-size:13px}}.topbar .brand{white-space:nowrap}@media(max-width:620px){.topnav{gap:8px}}@media(max-width:400px){.topbar .brand{font-size:16px}}@media(max-width:480px){.nav-inner>.nav-back{display:none}}@media(max-width:900px){.results-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}.result-l,.result-n{overflow-wrap:break-word;hyphens:auto}html:not([lang=en]) :is(h1,h2,h3){overflow-wrap:break-word}@media(max-width:480px){html:not([lang=en]) :is(h1,h2,h3){hyphens:auto}}html:not([lang=en]) .cta .btn{white-space:normal;max-width:100%}</style>
 </head>
 <body>
@@ -1888,8 +1886,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <img src="/Kamran_Arshad_logo.svg" alt="Kamran Arshad" width="120" height="34">
     </a>
     <div class="nav-links">
-      <a class="nav-item" href="#about">Sobre</a> <a class="nav-item" href="#work">Cases</a> <a class="nav-item" href="#services">Serviços</a> <a class="nav-item" href="#reviews">Avaliações</a> <a class="nav-item" href="/pt/blog/">Notas de campo</a> <a class="nav-item" href="#faq">FAQ</a> <a href="#" onclick="openModal();return false;" class="btn btn-primary nav-cta">Auditoria gratuita</a>
+      <a class="nav-item" href="#work">Resultados</a> <a class="nav-item" href="#services">Serviços</a> <a class="nav-item" href="#reviews">Avaliações</a> <a class="nav-item" href="#about">Sobre</a> <a class="nav-item" href="/pt/blog/">Guias</a> <a class="nav-item" href="#faq">FAQ</a> <a href="#" onclick="openModal();return false;" class="btn btn-primary nav-cta">Auditoria gratuita</a>
     <details class="lang-sw"><summary aria-label="Language">PT</summary><ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pt/" hreflang="pt" lang="pt" aria-current="true">Português</a></li></ul></details></div>
+    <button type="button" class="nav-burger" aria-label="Abrir o menu" aria-expanded="false" onclick="var n=document.querySelector('.site-nav');var o=n.classList.toggle('menu-open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'Fechar o menu':'Abrir o menu');"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </nav>
 
@@ -1907,18 +1906,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           Sou Kamran Arshad, gestor de tráfego focado em Google Ads. Gerencio <strong>Google Ads</strong>, configuro e cuido de <strong>Perfis da Empresa no Google</strong> e crio as <strong>páginas de serviços e o rastreamento</strong> por trás deles, para você ver quais buscas viram serviços agendados, não só cliques.
         </p>
         <div class="hero-actions">
-          <a href="#" onclick="openModal();return false;" class="btn btn-primary btn-lg">Peça sua auditoria gratuita →</a> <a href="https://wa.me/923325252517" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Fale comigo no WhatsApp</a>
+          <a href="#" onclick="openModal();return false;" class="btn btn-primary btn-lg">Peça sua auditoria gratuita →</a>
         </div>
-        <form class="hero-scan" id="hero-scan" action="#scan" novalidate>
-          <label for="hero-scan-url" class="hs-lbl mono"><b>●</b> OU FAÇA UMA ANÁLISE GRÁTIS DO SEU SITE EM 5 SEGUNDOS</label>
-          <div class="scan-bar">
-            <span class="lock">https://</span>
-            <input id="hero-scan-url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="suaempresa.com.br" aria-label="Endereço do seu site">
-            <button type="submit" class="btn btn-ink">Analisar meu site</button>
-          </div>
-        </form>
+        <p class="hero-alt">Prefere uma conversa rápida? <a href="https://wa.me/923325252517" target="_blank" rel="noopener">Fale comigo no WhatsApp</a></p>
         <div class="hero-proof">
-          <span class="stars">★★★★★</span> <span class="txt"><b>5,0</b> nas avaliações de clientes</span> <span class="txt"><b>59 serviços agendados</b> rastreados para uma empresa de limpeza de carpetes no Reino Unido</span> <span class="txt">Certificado em Google Ads</span>
+          <span class="stars">★★★★★</span> <span class="txt"><b>5,0</b> em 50 avaliações no Google de um perfil de cliente que eu gerencio</span> <span class="txt"><b>59 serviços agendados</b> rastreados para uma empresa de limpeza de carpetes no Reino Unido</span> <span class="txt">Certificado em Google Ads</span>
         </div>
         <div class="hero-contactline mono">
           <a href="https://linkedin.com/in/kamran-arshad24" target="_blank" rel="noopener">LinkedIn ↗</a> <a href="mailto:hello@marketingkamran.com">hello@marketingkamran.com</a>
@@ -1937,7 +1929,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
         </div>
         <div class="event-log" aria-hidden="true">
-          <div class="hd"><i></i>AO VIVO: SAÚDE DA CONTA</div>
+          <div class="hd"><i></i>O QUE EU CORRIJO PRIMEIRO</div>
           <div><span class="ok">✓</span> <span class="ev">google_ads</span>: valor do serviço sincronizado</div>
           <div><span class="ok">✓</span> <span class="ev">local_seo</span>: 6 páginas no ar</div>
           <div><span class="ok">✓</span> <span class="ev">gmb_profile</span>: verificado</div>
@@ -1978,120 +1970,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- SITE SCANNER -->
-<section class="scan-section" id="scan" aria-labelledby="scan-title">
-  <div class="container">
-    <div class="section-head fade-up">
-      <span class="kicker">Verificação instantânea grátis</span>
-      <h2 id="scan-title">Cole o seu site. Veja o que está faltando.</h2>
-      <p>O scanner lê sua página inicial do jeito que o robô do Google a vê primeiro e depois verifica suas tags de rastreamento, o básico de busca e a facilidade de entrar em contato com você. Nada é salvo, a menos que você decida me enviar os resultados.</p>
-    </div>
-    <div class="scan-console">
-      <form class="scan-top" id="scan-form" novalidate>
-        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
-        <div class="scan-bar">
-          <span class="lock">https://</span>
-          <input id="scan-url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="suaempresa.com.br" aria-label="Endereço do seu site">
-          <button type="submit" class="btn" id="scan-btn" style="color:#fff">Analisar</button>
-        </div>
-      </form>
-      <div class="scan-body" id="scan-body" aria-live="polite">
-        <div class="scan-empty">
-          <div>
-            <h3>Digite o endereço acima e toque em Analisar.</h3>
-            <p>Você recebe uma lista clara do que está configurado, do que vale verificar e do que está quebrado. Não precisa de e-mail para ver.</p>
-            <div class="try">Quer ver um resultado antes? <button type="button" class="scan-chip" data-scan="mrexpertcarpetcleaning.com">Analisar um site que eu criei</button></div>
-          </div>
-          <ul class="scan-checks" aria-label="O que a análise verifica">
-            <li>Google Tag Manager, GA4, tag do Google Ads</li>
-            <li>Código de rastreamento duplicado ou esquecido</li>
-            <li>Pixel da Meta e outros pixels de anúncios</li>
-            <li>Consentimento de cookies</li>
-            <li>Título, descrição, H1, schema</li>
-            <li>Toque para ligar, formulários, WhatsApp</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <p class="scan-note">Lê só o código público da página. Tags adicionadas no Tag Manager, configurações da conta de anúncios e o seu Perfil da Empresa no Google precisam da auditoria completa.</p>
-  </div>
-</section>
 
-<!-- INTRO VIDEO -->
-<section class="intro-video" id="intro-video" aria-labelledby="intro-video-title">
-  <div class="container">
-    <div class="section-head fade-up">
-      <span class="kicker">Conheça o Kamran: apresentação de 1 minuto</span>
-      <h2 id="intro-video-title">Como eu gerencio anúncios, SEO e rastreamento como um único sistema.</h2>
-      <p>Um passeio rápido sobre quem eu sou, o que faço para os clientes e os resultados por trás disso.</p>
-    </div>
-    <div class="video-card fade-up" id="intro-video-card">
-      <video id="intro-video-player"
-             preload="none"
-             playsinline
-             poster="/media/kamran-intro-poster.jpg"
-             data-video-title="Kamran Arshad: apresentação (v3)"
-             aria-label="Vídeo de apresentação: Kamran Arshad, anúncios, SEO, web e rastreamento">
-        <source src="/media/kamran-intro.mp4" type="video/mp4">
-        Seu navegador não suporta vídeo HTML5.
-      </video>
-      <button type="button" class="video-play" id="intro-video-play" aria-label="Reproduzir vídeo de apresentação (1 minuto e 9 segundos, com som)">
-        <span class="ring"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span>
-        <span class="lbl">▶ Assistir · 1:09 · com som</span>
-      </button>
-    </div>
-  </div>
-</section>
 
-<!-- ABOUT -->
-<section class="section" id="about">
-  <div class="container">
-    <div class="about-grid">
-
-      <div class="about-copy fade-up">
-        <span class="kicker">01: Sobre</span>
-        <h2>Feito para negócios de serviços locais, medido pelo serviço agendado.</h2>
-        <p>
-          Para a <strong>Mr Expert Carpet Cleaning</strong>, em Slough, no Reino Unido, refiz o site, configurei e organizei o Perfil da Empresa no Google e o Search Console, criei páginas de serviços locais, gerencio o Google Ads e os Local Services Ads e criei um plugin próprio que envia ao Google Ads o valor real dos serviços agendados.
-        </p>
-        <p>
-          Essa última parte é o que falta na maioria das contas. Um toque no seu telefone ou um formulário preenchido não é um cliente. Quando o Google Ads só vê cliques e formulários, ele dá lances para conseguir mais do mesmo. Quando vê quais contatos viraram serviços pagos, ele pode dar lances nesses.
-        </p>
-        <p>
-          Também reconstruí uma conta de Google Ads mal gerenciada para uma clínica odontológica e gerenciei anúncios na Meta e no Snapchat para e-commerce, incluindo minha própria loja, a <strong>AlphaMart</strong>, onde aprendi com meu próprio dinheiro: 1.034 compras com $1.452 investidos no Snapchat, um <strong>ROAS de 5,69x</strong>.
-        </p>
-        <p>
-          Trabalho remotamente de Islamabad e aceito clientes no <strong>Brasil e em Portugal</strong>. Você fala direto comigo, da primeira auditoria à atualização semanal.
-        </p>
-      </div>
-
-      <div class="about-figure fade-up" style="transition-delay:.15s">
-        <picture>
-          <source srcset="/Kamran_profile_transparent.webp" type="image/webp">
-          <img src="/Kamran_profile_transparent.png" alt="Kamran Arshad" loading="lazy" width="380" height="440">
-        </picture>
-        <div class="tag">budget_leak_found: <b>~50% economizado</b></div>
-      </div>
-
-    </div>
-  </div>
-</section>
 
 <!-- CASE STUDIES -->
 <section class="section" id="work" style="padding-top:0;">
   <div class="container">
     <div class="section-head fade-up">
-      <span class="kicker">02: Cases</span>
+      <span class="kicker">01: Resultados</span>
       <h2>Trabalho real. Números reais.</h2>
       <p>Nada de métricas inventadas: são resultados verificados de projetos reais, com capturas dos painéis como prova. Escolha o negócio mais parecido com o seu.</p>
     </div>
     <div class="cs-switch" id="cs-switch" hidden>
       <p class="cs-ask">Qual é o seu caso?</p>
       <div class="cs-tabs" role="tablist" aria-label="Estudos de caso por tipo de negócio">
-        <button type="button" role="tab" class="cs-tab" data-seg="local" aria-selected="true" aria-controls="cases-grid"><span class="ic" aria-hidden="true">🔧</span>Prestadores e serviços locais</button>
-        <button type="button" role="tab" class="cs-tab" data-seg="clinic" aria-selected="false" aria-controls="cases-grid" tabindex="-1"><span class="ic" aria-hidden="true">🦷</span>Clínicas e odontologia</button>
-        <button type="button" role="tab" class="cs-tab" data-seg="shop" aria-selected="false" aria-controls="cases-grid" tabindex="-1"><span class="ic" aria-hidden="true">🛒</span>Lojas virtuais</button>
-        <button type="button" role="tab" class="cs-tab" data-seg="other" aria-selected="false" aria-controls="cases-grid" tabindex="-1"><span class="ic" aria-hidden="true">💼</span>SaaS e outros projetos</button>
+        <button type="button" role="tab" class="cs-tab" data-seg="local" aria-selected="true" aria-controls="cases-grid"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>Prestadores e serviços locais</button>
+        <button type="button" role="tab" class="cs-tab" data-seg="clinic" aria-selected="false" aria-controls="cases-grid" tabindex="-1"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg></span>Clínicas e odontologia</button>
       </div>
     </div>
     <div class="cases-grid" id="cases-grid">
@@ -2102,19 +1996,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="carousel-slides">
             <div class="carousel-slide"><img src="/clients-dashboard/Mr Expert Cleaning website snapshot.png" alt="Site da Mr Expert Carpet Cleaning" loading="lazy" width="800" height="500"></div>
             <div class="carousel-slide"><img src="/clients-dashboard/Mr Expert Cleaning GA4 dashboard.png" alt="Painel do GA4 da Mr Expert Carpet Cleaning" loading="lazy" width="800" height="500"></div>
-            <div class="carousel-slide"><img src="/clients-dashboard/Mr Expert Cleaning SEO dashboard.png" alt="Painel de SEO da Mr Expert Carpet Cleaning" loading="lazy" width="800" height="500"></div>
           </div>
           <button type="button" class="carousel-btn carousel-prev" aria-label="Slide anterior">‹</button>
           <button type="button" class="carousel-btn carousel-next" aria-label="Próximo slide">›</button>
           <div class="carousel-dots">
             <button class="carousel-dot"></button>
             <button class="carousel-dot"></button>
-            <button class="carousel-dot"></button>
           </div>
         </div>
         <div class="case-body">
           <div class="case-tags">
-            <span class="case-tag t-uk">🇬🇧 Reino Unido</span> <span class="case-tag">WordPress</span> <span class="case-tag">GTM server-side</span>
+            <span class="case-tag t-uk">🇬🇧 Reino Unido</span> <span class="case-tag">WordPress</span> <span class="case-tag">Google Ads + Maps</span>
           </div>
           <h3>Mr Expert Carpet Cleaning</h3>
           <p class="case-sub">Negócio de serviços local, Slough (Reino Unido): construção digital completa de A a Z (em andamento)</p>
@@ -2124,7 +2016,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <ul>
             <li><strong>Site totalmente refeito</strong> em WordPress + Elementor, além de Perfil da Empresa no Google e Search Console configurados e organizados</li>
             <li><strong>Stack completo de rastreamento:</strong> GTM padrão + contêiner server-side, GA4, Microsoft Clarity (usado para CRO contínuo) e CAPI do Facebook</li>
-            <li>Criei um plugin próprio (<strong>LeadBridge</strong>) para que o Google Ads otimize para serviços realmente agendados, não só formulários preenchidos, e depois reuni Google Ads, Search Console, GMB, LeadBridge e Clarity em <strong>um único painel para o cliente</strong></li>
+            <li>Criei um plugin próprio (<strong>LeadBridge</strong>) para que o Google Ads otimize para serviços realmente agendados, não só formulários preenchidos, e depois reuni Google Ads, Search Console, o Perfil da Empresa no Google, LeadBridge e Clarity em <strong>um único painel para o cliente</strong></li>
           </ul>
           <div class="case-foot">
             <a href="/pt/mr-expert-carpet-cleaning.html" class="case-link" aria-label="View Mr Expert Carpet Cleaning full case study">Case completo →</a> <a href="https://mrexpertcarpetcleaning.com" target="_blank" rel="noopener" class="case-ext">mrexpertcarpetcleaning.com ↗</a>
@@ -2381,13 +2273,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="section" id="services" style="padding-top:0;">
   <div class="container">
     <div class="section-head fade-up">
-      <span class="kicker">03: Serviços</span>
+      <span class="kicker">02: Serviços</span>
       <h2>Para o que você pode me contratar.</h2>
       <p>Me contrate para uma parte disso, ou para tudo. É o mesmo conjunto de habilidades, e já fiz cada uma delas para clientes reais.</p>
     </div>
     <div class="svc-grid">
 
-      <div class="svc-card fade-up">
+      <div class="svc-card featured fade-up">
         <span class="idx">/01</span>
         <h3>Gestão de Google Ads</h3>
         <p>Campanhas de Pesquisa bem montadas: verificação do anunciante, segmentação geográfica correta, listas de palavras-chave negativas e rastreamento de conversões integrado, para você saber quais palavras-chave geram leads, não só cliques.</p>
@@ -2397,7 +2289,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="svc-card fade-up" style="transition-delay:.04s">
         <span class="idx">/02</span>
         <h3>Perfil da Empresa no Google</h3>
-        <p>Configuração e otimização completas do perfil para você aparecer no Maps e na busca local: o tráfego gratuito com maior intenção que um negócio local pode ter, e o que a maioria deixa pela metade.</p>
+        <p>Configuração e manutenção completas do Perfil da Empresa no Google para você aparecer no Maps e na busca local: o tráfego gratuito com maior intenção que um negócio local pode ter, e o que a maioria deixa pela metade.</p>
       </div>
       <div class="svc-card fade-up" style="transition-delay:.08s">
         <span class="idx">/03</span>
@@ -2405,16 +2297,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p>Configuração do Search Console e correção de problemas, otimização on-page, estrutura do site e páginas de localidade que ranqueiam nas regiões que você realmente atende. O mesmo trabalho que fez um negócio de serviços no Reino Unido ser encontrado na própria cidade.</p>
         <p><a href="/pt/local-seo-services.html">SEO local &rarr;</a></p>
       </div>
-      <div class="svc-card featured fade-up" style="transition-delay:.12s">
+      <div class="svc-card fade-up" style="transition-delay:.12s">
         <span class="idx">/04</span>
         <h3>Rastreamento &amp; mensuração</h3>
-        <p>GTM, GA4, CAPI do Facebook, contêineres server-side, importação de conversões offline e painéis para clientes. A camada que te diz o que, de tudo acima, está realmente trazendo dinheiro.</p>
+        <p>Cada ligação, formulário e contato pelo WhatsApp é registrado e ligado à busca ou ao anúncio de onde veio, e o valor dos serviços agendados volta para o Google Ads. É essa parte que mostra o que, de tudo isso, está trazendo dinheiro para você.</p>
         <p><a href="/pt/conversion-tracking-setup.html">Configuração de rastreamento de conversões &rarr;</a> &nbsp;&middot;&nbsp; <a href="/pt/white-label-ppc-for-agencies.html">Para agências &rarr;</a></p>
       </div>
       <div class="svc-card fade-up" style="transition-delay:.16s">
         <span class="idx">/05</span>
-        <h3>Sites &amp; CRO</h3>
-        <p>Sites em WordPress/Elementor e Shopify que carregam rápido, funcionam bem no celular e são estruturados para converter, além de CRO contínuo com gravações de sessão e mapas de calor, não com achismo.</p>
+        <h3>Sites que geram ligações</h3>
+        <p>Sites em WordPress e Shopify que carregam rápido, funcionam bem no celular e facilitam ligar ou agendar, depois melhorados com gravações de visitas reais, não com achismo.</p>
       </div>
       <div class="svc-card fade-up" style="transition-delay:.20s">
         <span class="idx">/06</span>
@@ -2431,7 +2323,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="section process-band" id="process">
   <div class="container">
     <div class="section-head fade-up">
-      <span class="kicker">04: Processo</span>
+      <span class="kicker">03: Processo</span>
       <h2>Como eu trabalho.</h2>
       <p>Três etapas: da primeira conversa a resultados que você consegue ver de verdade.</p>
     </div>
@@ -2444,7 +2336,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="process-step">
         <div class="num">ETAPA 02</div>
         <h3>Construir &amp; corrigir</h3>
-        <p>Seja refazer o site, reestruturar a conta de anúncios, corrigir problemas de indexação ou concluir o perfil da empresa. Arrumo a base antes de investir dinheiro em cima dela e garanto que os resultados sejam mensuráveis.</p>
+        <p>Seja refazer o site, reestruturar a conta de anúncios, corrigir problemas de indexação ou concluir o Perfil da Empresa no Google. Arrumo a base antes de investir dinheiro em cima dela e garanto que os resultados sejam mensuráveis.</p>
       </div>
       <div class="process-step">
         <div class="num">ETAPA 03</div>
@@ -2459,7 +2351,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="section" id="reviews">
   <div class="container">
     <div class="section-head fade-up">
-      <span class="kicker">05: Avaliações de clientes</span>
+      <span class="kicker">04: Avaliações de clientes</span>
       <h2>O que os clientes dizem.</h2>
       <p>Palavras reais de clientes reais, traduzidas do inglês.</p>
     </div>
@@ -2514,6 +2406,106 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-copy fade-up">
+        <span class="kicker">05: Sobre</span>
+        <h2>Feito para negócios de serviços locais, medido pelo serviço agendado.</h2>
+        <p>
+          Para a <strong>Mr Expert Carpet Cleaning</strong>, em Slough, no Reino Unido, refiz o site, configurei e organizei o Perfil da Empresa no Google e o Search Console, criei páginas de serviços locais, gerencio o Google Ads e os Local Services Ads e criei um plugin próprio que envia ao Google Ads o valor real dos serviços agendados.
+        </p>
+        <p>
+          Essa última parte é o que falta na maioria das contas. Um toque no seu telefone ou um formulário preenchido não é um cliente. Quando o Google Ads só vê cliques e formulários, ele dá lances para conseguir mais do mesmo. Quando vê quais contatos viraram serviços pagos, ele pode dar lances nesses.
+        </p>
+        <p>
+          Também reconstruí uma conta de Google Ads mal gerenciada para uma clínica odontológica: de uma segmentação mundial sem rastreamento para uma conta local, só de pesquisa, que registra cada formulário e cada ligação.
+        </p>
+        <p>
+          Trabalho remotamente de Islamabad e aceito clientes no <strong>Brasil e em Portugal</strong>. Você fala direto comigo, da primeira auditoria à atualização semanal.
+        </p>
+      </div>
+
+      <div class="about-figure fade-up" style="transition-delay:.15s">
+        <picture>
+          <source srcset="/Kamran_profile_transparent.webp" type="image/webp">
+          <img src="/Kamran_profile_transparent.png" alt="Kamran Arshad" loading="lazy" width="380" height="440">
+        </picture>
+        <div class="tag">budget_leak_found: <b>30–40% recuperado</b></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- INTRO VIDEO -->
+<section class="intro-video" id="intro-video" aria-labelledby="intro-video-title">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="kicker">Conheça o Kamran: apresentação de 1 minuto</span>
+      <h2 id="intro-video-title">Como eu gerencio anúncios, SEO e rastreamento como um único sistema.</h2>
+      <p>Um passeio rápido sobre quem eu sou, o que faço para os clientes e os resultados por trás disso.</p>
+    </div>
+    <div class="video-card fade-up" id="intro-video-card">
+      <video id="intro-video-player"
+             preload="none"
+             playsinline
+             poster="/media/kamran-intro-poster.jpg"
+             data-video-title="Kamran Arshad: apresentação (v3)"
+             aria-label="Vídeo de apresentação: Kamran Arshad, anúncios, SEO, web e rastreamento">
+        <source src="/media/kamran-intro.mp4" type="video/mp4">
+        Seu navegador não suporta vídeo HTML5.
+      </video>
+      <button type="button" class="video-play" id="intro-video-play" aria-label="Reproduzir vídeo de apresentação (1 minuto e 9 segundos, com som)">
+        <span class="ring"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span>
+        <span class="lbl">▶ Assistir · 1:09 · com som</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- SITE SCANNER -->
+<section class="scan-section" id="scan" aria-labelledby="scan-title">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="kicker">Verificação instantânea grátis</span>
+      <h2 id="scan-title">Cole o seu site. Veja o que está faltando.</h2>
+      <p>O scanner lê sua página inicial do jeito que o robô do Google a vê primeiro e depois verifica suas tags de rastreamento, o básico de busca e a facilidade de entrar em contato com você. Nada é salvo, a menos que você decida me enviar os resultados.</p>
+    </div>
+    <div class="scan-console">
+      <form class="scan-top" id="scan-form" novalidate>
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="scan-bar">
+          <span class="lock">https://</span>
+          <input id="scan-url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="suaempresa.com.br" aria-label="Endereço do seu site">
+          <button type="submit" class="btn" id="scan-btn" style="color:#fff">Analisar</button>
+        </div>
+      </form>
+      <div class="scan-body" id="scan-body" aria-live="polite">
+        <div class="scan-empty">
+          <div>
+            <h3>Digite o endereço acima e toque em Analisar.</h3>
+            <p>Você recebe uma lista clara do que está configurado, do que vale verificar e do que está quebrado. Não precisa de e-mail para ver.</p>
+            <div class="try">Quer ver um resultado antes? <button type="button" class="scan-chip" data-scan="mrexpertcarpetcleaning.com">Analisar um site que eu criei</button></div>
+          </div>
+          <ul class="scan-checks" aria-label="O que a análise verifica">
+            <li>Google Tag Manager, GA4, tag do Google Ads</li>
+            <li>Código de rastreamento duplicado ou esquecido</li>
+            <li>Pixel da Meta e outros pixels de anúncios</li>
+            <li>Consentimento de cookies</li>
+            <li>Título, descrição, H1, schema</li>
+            <li>Toque para ligar, formulários, WhatsApp</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p class="scan-note">Lê só o código público da página. Tags adicionadas no Tag Manager, configurações da conta de anúncios e o seu Perfil da Empresa no Google precisam da auditoria completa.</p>
+  </div>
+</section>
+
 <!-- CREDENTIALS -->
 <section class="section" id="certificates" style="padding-top:0;">
   <div class="container">
@@ -2558,64 +2550,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <span>Mensuração, rastreamento de conversões &amp; relatórios</span>
           </div>
         </a>
-        <a class="cert-card fade-up" style="transition-delay:.1s" href="/Certificates/Digital Marketing Certificate Hubspot.png" target="_blank" aria-label="Ver certificado de Marketing Digital da HubSpot" data-title="Certificado de Marketing Digital, HubSpot" data-img="/Certificates/Digital Marketing Certificate Hubspot.png" onclick="openCert(this);return false;">
-          <div class="cert-img">
-            <img src="/Certificates/Digital Marketing Certificate Hubspot.png" alt="Certificado de Marketing Digital da HubSpot" loading="lazy" width="400" height="120">
-            <span class="cert-issuer">HubSpot</span>
-          </div>
-          <div class="cert-meta">
-            <h3>Certificado de Marketing Digital</h3>
-            <span>Estratégia de inbound, conteúdo, e-mail &amp; redes sociais</span>
-          </div>
-        </a>
-        <a class="cert-card fade-up" style="transition-delay:.15s" href="/Certificates/Fundamentals of Digital Marketing.pdf" target="_blank" aria-label="Ver certificado Google Fundamentals of Digital Marketing" data-title="Fundamentals of Digital Marketing, Google" data-img="/Certificates/Fundamentals of Digital Marketing.jpg" data-pdf="/Certificates/Fundamentals of Digital Marketing.pdf" onclick="openCert(this);return false;">
-          <div class="cert-img">
-            <img src="/Certificates/Fundamentals of Digital Marketing.jpg" alt="Fundamentals of Digital Marketing" loading="lazy" width="400" height="120">
-            <span class="cert-issuer">Google</span>
-          </div>
-          <div class="cert-meta">
-            <h3>Fundamentals of Digital Marketing</h3>
-            <span>Princípios fundamentais do marketing digital</span>
-          </div>
-        </a>
         <a class="cert-card fade-up" style="transition-delay:.2s" href="/Certificates/Google My Business _ Certificate.pdf" target="_blank" aria-label="Ver certificado Google My Business" data-title="Google My Business, Google" data-img="/Certificates/Google My Business _ Certificate.jpg" data-pdf="/Certificates/Google My Business _ Certificate.pdf" onclick="openCert(this);return false;">
           <div class="cert-img">
             <img src="/Certificates/Google My Business _ Certificate.jpg" alt="Certificado Google My Business" loading="lazy" width="400" height="120">
             <span class="cert-issuer">Google</span>
           </div>
           <div class="cert-meta">
-            <h3>Google My Business</h3>
+            <h3>Perfil da Empresa no Google</h3>
             <span>Otimização &amp; gestão de perfis locais</span>
-          </div>
-        </a>
-        <a class="cert-card fade-up" style="transition-delay:.25s" href="/Certificates/DATA ANALYTICS AND BUSINESS INTELLIGENCE_Certificate.pdf" target="_blank" aria-label="Ver certificado de Data Analytics e Business Intelligence" data-title="Data Analytics &amp; Business Intelligence" data-img="/Certificates/DATA ANALYTICS AND BUSINESS INTELLIGENCE_Certificate.jpg" data-pdf="/Certificates/DATA ANALYTICS AND BUSINESS INTELLIGENCE_Certificate.pdf" onclick="openCert(this);return false;">
-          <div class="cert-img">
-            <img src="/Certificates/DATA ANALYTICS AND BUSINESS INTELLIGENCE_Certificate.jpg" alt="Certificado de Data Analytics e Business Intelligence" loading="lazy" width="400" height="120">
-            <span class="cert-issuer">Analytics</span>
-          </div>
-          <div class="cert-meta">
-            <h3>Data Analytics &amp; BI</h3>
-            <span>Análise de dados, relatórios &amp; business intelligence</span>
-          </div>
-        </a>
-        <a class="cert-card fade-up" style="transition-delay:.3s" href="/Certificates/Certificate_SEO.pdf" target="_blank" aria-label="Ver certificação de SEO" data-title="Certificação de SEO" data-img="/Certificates/Certificate_SEO.jpg" data-pdf="/Certificates/Certificate_SEO.pdf" onclick="openCert(this);return false;">
-          <div class="cert-img">
-            <img src="/Certificates/Certificate_SEO.jpg" alt="Certificação de SEO" loading="lazy" width="400" height="120">
-            <span class="cert-issuer">SEO</span>
-          </div>
-          <div class="cert-meta">
-            <h3>Certificação de SEO</h3>
-            <span>Técnicas on-page &amp; fundamentos de SEO</span>
-          </div>
-        </a>
-        <a class="cert-card fade-up" style="transition-delay:.35s" href="/Certificates/Google Soft Skills_Certificate.pdf" target="_blank" aria-label="Ver certificado Google Soft Skills" data-title="Google Soft Skills, Google" data-img="/Certificates/Google Soft Skills_Certificate.jpg" data-pdf="/Certificates/Google Soft Skills_Certificate.pdf" onclick="openCert(this);return false;">
-          <div class="cert-img">
-            <img src="/Certificates/Google Soft Skills_Certificate.jpg" alt="Certificado Google Soft Skills" loading="lazy" width="400" height="120">
-            <span class="cert-issuer">Google</span>
-          </div>
-          <div class="cert-meta">
-            <h3>Google Soft Skills</h3>
-            <span>Comunicação profissional &amp; eficácia</span>
           </div>
         </a>
       </div>
@@ -2705,27 +2647,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="https://linkedin.com/in/kamran-arshad24" target="_blank" rel="noopener">in&nbsp;&nbsp;linkedin.com/in/kamran-arshad24</a> <a href="mailto:hello@marketingkamran.com">✉&nbsp;&nbsp;hello@marketingkamran.com</a> <a href="https://wa.me/923325252517" target="_blank" rel="noopener">💬&nbsp;&nbsp;+92 332 525 2517</a> <span style="font-size:14px;">📍&nbsp;&nbsp;Islamabad, Paquistão</span>
       </div>
       <div class="footer-links">
-        <a href="#about">Sobre</a> <a href="#work">Cases</a> <a href="#services">Serviços</a> <a href="/pt/google-ads-management.html">Google Ads</a> <a href="/pt/meta-ads-management.html">Meta Ads</a> <a href="/pt/ecommerce-ppc-management.html">Tráfego pago para e-commerce</a> <a href="/pt/local-seo-services.html">SEO local</a> <a href="/pt/conversion-tracking-setup.html">Rastreamento de conversões</a> <a href="/pt/white-label-ppc-for-agencies.html">Para agências</a> <a href="/pt/blog/">Notas de campo</a> <a href="#reviews">Avaliações</a> <a href="/pt/privacy-policy.html">Política de privacidade</a> <a href="#" data-consent-open>Configurações de cookies</a>
+        <a href="#about">Sobre</a> <a href="#work">Cases</a> <a href="#services">Serviços</a> <a href="/pt/google-ads-management.html">Google Ads</a> <a href="/pt/meta-ads-management.html">Meta Ads</a> <a href="/pt/ecommerce-ppc-management.html">Tráfego pago para e-commerce</a> <a href="/pt/local-seo-services.html">SEO local</a> <a href="/pt/conversion-tracking-setup.html">Rastreamento de conversões</a> <a href="/pt/white-label-ppc-for-agencies.html">Para agências</a> <a href="/pt/blog/">Guias</a> <a href="#reviews">Avaliações</a> <a href="/pt/privacy-policy.html">Política de privacidade</a> <a href="#" data-consent-open>Configurações de cookies</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 KAMRAN ARSHAD · ANÚNCIOS · SEO · WEB · RASTREAMENTO</span> <span>TODO EVENTO NESTE SITE É RASTREADO. É CLARO.</span>
+      <span>© 2026 KAMRAN ARSHAD · ANÚNCIOS · SEO · WEB · RASTREAMENTO</span>
     </div>
   </div>
 </footer>
-
-<!-- STICKY SCAN DOCK -->
-<div class="scan-dock" id="scan-dock" role="region" aria-label="Análise de site grátis">
-  <div class="sd-lbl">Análise de site grátis<small>5 SEGUNDOS · SEM E-MAIL</small></div>
-  <form id="dock-form" novalidate>
-    <div class="scan-bar">
-      <span class="lock">https://</span>
-      <input id="dock-url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="suaempresa.com.br" aria-label="Endereço do seu site" tabindex="-1">
-      <button type="submit" class="btn" tabindex="-1">Analisar</button>
-    </div>
-  </form>
-  <button type="button" class="sd-x" id="dock-x" aria-label="Fechar a barra de análise" tabindex="-1">×</button>
-</div>
 
 <!-- WHATSAPP FLOAT -->
 <a href="https://wa.me/923325252517" target="_blank" rel="noopener" class="wa-float" aria-label="Conversar no WhatsApp">
@@ -2942,32 +2871,6 @@ window.addEventListener('hashchange', openModalFromHash);
   body.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('[data-scan]');if(c){input.value=c.dataset.scan;run(c.dataset.scan);}});
 })();
 
-// Sticky scan dock: keeps the free scanner one tap away once the hero has scrolled past.
-(function(){
-  var dock=document.getElementById('scan-dock'), form=document.getElementById('dock-form'), inp=document.getElementById('dock-url'),
-      x=document.getElementById('dock-x'), hero=document.getElementById('hero-scan'), heroIn=document.getElementById('hero-scan-url'),
-      sec=document.getElementById('scan'), modal=document.getElementById('audit-modal');
-  if(!dock||!hero||!sec) return;
-  var heroOut=false, secIn=false, closed=false, shown=false;
-  try{closed=sessionStorage.getItem('dockX')==='1';}catch(e){}
-  function push(d){window.dataLayer=window.dataLayer||[];d.event='scan_dock';window.dataLayer.push(d);}
-  function update(){
-    var modalOpen=modal&&modal.style.display==='flex';
-    var on=heroOut&&!secIn&&!closed&&!modalOpen;
-    dock.classList.toggle('show',on); document.body.classList.toggle('dock-on',on);
-    [inp,form.querySelector('button'),x].forEach(function(e){e.tabIndex=on?0:-1;});
-    if(on&&!shown){shown=true;push({dock_step:'shown'});}
-  }
-  new IntersectionObserver(function(e){heroOut=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;update();}).observe(hero);
-  new IntersectionObserver(function(e){secIn=e[0].isIntersecting;update();},{threshold:0.15}).observe(sec);
-  if(modal) new MutationObserver(update).observe(modal,{attributes:true,attributeFilter:['style']});
-  x.addEventListener('click',function(){closed=true;try{sessionStorage.setItem('dockX','1');}catch(e){}push({dock_step:'dismiss'});update();});
-  form.addEventListener('submit',function(e){
-    e.preventDefault(); var v=inp.value.trim(); if(!v){inp.focus();return;}
-    push({dock_step:'submit'}); heroIn.value=v; hero.dispatchEvent(new Event('submit',{cancelable:true,bubbles:true}));
-  });
-  inp.addEventListener('input',function(){if(/^https?:\/\//i.test(inp.value))inp.value=inp.value.replace(/^https?:\/\//i,'');});
-})();
 
 function openCert(el) {
   const img = document.getElementById('lb-img');

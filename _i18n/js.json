@@ -138,6 +138,14 @@
       "it": "'Slide ' + (i + 1)",
       "nl": "'Dia ' + (i + 1)",
       "pt": "'Slide ' + (i + 1)"
+    },
+    "o?'Close menu':'Open menu'": {
+      "de": "o?'Menü schließen':'Menü öffnen'",
+      "fr": "o?'Fermer le menu':'Ouvrir le menu'",
+      "es": "o?'Cerrar el menú':'Abrir el menú'",
+      "it": "o?'Chiudi il menu':'Apri il menu'",
+      "nl": "o?'Menu sluiten':'Menu openen'",
+      "pt": "o?'Fechar o menu':'Abrir o menu'"
     }
   }
 }
