@@ -1,7 +1,7 @@
 /* Shared styles for Field Notes posts and listing. */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --ink:#0B2143; --ink-soft:#2E4368; --muted:#5C6E8C; --faint:#8B9AB4;
+  --ink:#0B2143; --ink-soft:#2E4368; --muted:#5C6E8C; --faint:#61728F;
   --bg:#F4F7FB; --card:#FFFFFF; --line:#DDE5F0; --line-strong:#C6D2E4;
   --blue:#166FDB; --blue-deep:#0F5FC4; --blue-tint:#E8F1FD; --navy:#081A36;
   --amber:#B5761A; --amber-text:#8A5A0F; --amber-tint:#FBF1DF;

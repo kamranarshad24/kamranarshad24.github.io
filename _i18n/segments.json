@@ -923,7 +923,8 @@
  "c48006f6bf6e": {
   "en": "Enquiries logged",
   "pages": [
-   "/"
+   "/",
+   "mr-expert-carpet-cleaning.html"
   ]
  },
  "29fe9e76947a": {
@@ -935,7 +936,8 @@
  "9041474b473e": {
   "en": "Booked jobs",
   "pages": [
-   "/"
+   "/",
+   "mr-expert-carpet-cleaning.html"
   ]
  },
  "8f8b9353661f": {
@@ -947,7 +949,8 @@
  "96d6215ddc12": {
   "en": "Booked job value",
   "pages": [
-   "/"
+   "/",
+   "mr-expert-carpet-cleaning.html"
   ]
  },
  "70d3e6558645": {
@@ -2513,8 +2516,8 @@
    "meta-ads-for-shopify-brands.html"
   ]
  },
- "3d139b6b2a64": {
-  "en": "<t0>Services</t0> <t1>Case Studies</t1> <t2>Field Notes</t2> <t3>Get Free Audit</t3>",
+ "3201d6a2923d": {
+  "en": "<t0>Services</t0> <t1>Case Studies</t1> <t2>Guides</t2> <t3>Get Free Audit</t3>",
   "pages": [
    "google-ads-management.html",
    "meta-ads-management.html",
@@ -2542,15 +2545,12 @@
    "google-ads-management.html"
   ]
  },
- "1b6b94c5734d": {
-  "en": "<t0>Kamran Arshad</t0><t1>Updated <t2>10 Oct 2026</t2></t1>",
+ "fd3408235717": {
+  "en": "<t0>Kamran Arshad</t0><t1>Updated <t2>29 Nov 2026</t2></t1>",
   "pages": [
    "google-ads-management.html",
-   "meta-ads-management.html",
-   "ecommerce-ppc-management.html",
    "local-seo-services.html",
-   "conversion-tracking-setup.html",
-   "white-label-ppc-for-agencies.html"
+   "conversion-tracking-setup.html"
   ]
  },
  "2e6d27f2079b": {
@@ -2701,8 +2701,8 @@
    "med-spa-marketing.html"
   ]
  },
- "35e049b91598": {
-  "en": "Google Search campaigns launched with Tag Manager conversion tracking, aimed at high-intent local searches. This is an ongoing project, so results are still building and I am not quoting numbers.",
+ "ecd8460ce64a": {
+  "en": "Google Search campaigns with Tag Manager conversion tracking, aimed at high-intent local searches, plus a plugin that sends booked-job values back to Google Ads. Between 3 July and 24 November 2026 the lead system logged 203 enquiries and 59 booked jobs worth £7,980, counting every source of enquiries, not only ads.",
   "pages": [
    "google-ads-management.html"
   ]
@@ -2838,8 +2838,8 @@
    "meta-ads-for-shopify-brands.html"
   ]
  },
- "be646465e8fa": {
-  "en": "<t0>&copy; 2026 Kamran Arshad. Paid ads, SEO and tracking. Islamabad, Pakistan, working remotely.</t0> <t1><t2>Home</t2> &middot; <t3>Field Notes</t3> &middot; <t4>AlphaMart</t4> &middot; <t5>The Body Essential</t5> &middot; <t6>Smile Line Dental</t6> &middot; <t7>Mr Expert</t7> &middot; <t8>Brizaa</t8> &middot; <t9>Privacy</t9></t1>",
+ "2d20e0150078": {
+  "en": "<t0>&copy; 2026 Kamran Arshad. Paid ads, SEO and tracking. Islamabad, Pakistan, working remotely.</t0> <t1><t2>Home</t2> &middot; <t3>Guides</t3> &middot; <t4>AlphaMart</t4> &middot; <t5>The Body Essential</t5> &middot; <t6>Smile Line Dental</t6> &middot; <t7>Mr Expert</t7> &middot; <t8>Brizaa</t8> &middot; <t9>Privacy</t9></t1>",
   "pages": [
    "google-ads-management.html",
    "meta-ads-management.html",
@@ -2958,6 +2958,14 @@
   "en": "Meta Ads management that checks Meta&#x27;s numbers against your real orders",
   "pages": [
    "meta-ads-management.html"
+  ]
+ },
+ "1b6b94c5734d": {
+  "en": "<t0>Kamran Arshad</t0><t1>Updated <t2>10 Oct 2026</t2></t1>",
+  "pages": [
+   "meta-ads-management.html",
+   "ecommerce-ppc-management.html",
+   "white-label-ppc-for-agencies.html"
   ]
  },
  "507653535f70": {
@@ -3414,8 +3422,8 @@
    "blog/local-seo-service-pages-service-business.html"
   ]
  },
- "2b93e6e631f2": {
-  "en": "It depends on local competition and the starting state of your site and profile, so I do not quote a fixed timeline. Mr Expert, a UK service business, is an ongoing project where results are still building.",
+ "71934d5b6b31": {
+  "en": "It depends on local competition and the starting state of your site and profile, so I do not quote a fixed timeline. After the audit I will tell you honestly what is realistic for your area.",
   "pages": [
    "local-seo-services.html"
   ]
@@ -3517,14 +3525,14 @@
    "local-seo-services.html"
   ]
  },
- "add948b1bceb": {
-  "en": "The business started with no website, no tracking and no ads. I built the site on WordPress, set up and optimised the Google Business Profile, verified Search Console and worked through its indexing issues.",
+ "06a30a3311b4": {
+  "en": "The business was barely online, with no tracking and no ads. I rebuilt the site on WordPress, set up and optimised the Google Business Profile, verified Search Console and worked through its indexing issues.",
   "pages": [
    "local-seo-services.html"
   ]
  },
- "e61755faeb28": {
-  "en": "I also created dedicated pages for carpet, sofa, mattress and commercial cleaning, targeting Slough, Berkshire and surrounding areas. This is an ongoing project and results are still building, so I am not quoting ranking numbers.",
+ "b8e01cd4b1b3": {
+  "en": "I also created a page for each service, from carpet and sofa cleaning to rugs and end of tenancy, and a carpet cleaning page for each of 31 towns around Slough. Between 3 July and 24 November 2026 the lead system logged 203 enquiries and 59 booked jobs worth £7,980, counting every source of enquiries, not only ads. I do not quote ranking positions, because they change from search to search and place to place.",
   "pages": [
    "local-seo-services.html"
   ]
@@ -3633,8 +3641,8 @@
    "conversion-tracking-setup.html"
   ]
  },
- "62598dc66cfe": {
-  "en": "Yes. Most of my work starts with an audit of an existing setup. My field notes cover the usual causes for Google Ads, Meta and Snapchat.",
+ "695359b2e5d5": {
+  "en": "Yes. Most of my work starts with an audit of an existing setup. My guides cover the usual causes for Google Ads, Meta and Snapchat.",
   "pages": [
    "conversion-tracking-setup.html"
   ]
@@ -3729,8 +3737,8 @@
    "conversion-tracking-setup.html"
   ]
  },
- "7eb238a78834": {
-  "en": "A standard Tag Manager container, a server-side container, the Conversions API routed through it, GA4 and Microsoft Clarity, plus a plugin I wrote that sends the real job value back to Google Ads. This is an ongoing project, so results are still building.",
+ "85bed8fa5ce6": {
+  "en": "A standard Tag Manager container, a server-side container, the Conversions API routed through it, GA4 and Microsoft Clarity, plus a plugin I wrote that sends the real job value back to Google Ads. Between 3 July and 24 November 2026 the lead system logged 203 enquiries and 59 booked jobs worth £7,980, counting every source of enquiries, not only ads.",
   "pages": [
    "conversion-tracking-setup.html"
   ]
@@ -4135,19 +4143,6 @@
    "brizaa.html",
    "wispr-flow-clone.html",
    "ai-content-builder.html"
-  ]
- },
- "90f2d7a5a1ff": {
-  "en": "<t0>← Back to Portfolio</t0>",
-  "pages": [
-   "alphamart.html",
-   "the-body-essential.html",
-   "smile-line-dental.html",
-   "mr-expert-carpet-cleaning.html",
-   "brizaa.html",
-   "wispr-flow-clone.html",
-   "ai-content-builder.html",
-   "thankyou.html"
   ]
  },
  "661ed71c49e4": {
@@ -4985,8 +4980,8 @@
    "the-body-essential.html"
   ]
  },
- "c23492906f0b": {
-  "en": "Most accounts I audit have at least one broken conversion event. I'll find it in 15 minutes, free.",
+ "6eca6ca6b78c": {
+  "en": "I'll check every conversion event in 15 minutes, free.",
   "pages": [
    "the-body-essential.html"
   ]
@@ -5213,14 +5208,20 @@
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "35ca7c2507ad": {
-  "en": "Full digital build for a UK carpet cleaning business: WordPress site, GTM server-side, GA4, Facebook CAPI, local SEO, and Google Ads.",
+ "d04000c5495e": {
+  "en": "Full digital build for a carpet cleaner in Slough: website, Google Ads, Google Business Profile and tracking. 203 enquiries and 59 booked jobs logged in under five months.",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
  },
  "5bd62807dcc3": {
   "en": "Mr Expert Carpet Cleaning Case Study",
+  "pages": [
+   "mr-expert-carpet-cleaning.html"
+  ]
+ },
+ "35ca7c2507ad": {
+  "en": "Full digital build for a UK carpet cleaning business: WordPress site, GTM server-side, GA4, Facebook CAPI, local SEO, and Google Ads.",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
@@ -5243,69 +5244,20 @@
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "45d8cd03fbec": {
-  "en": "<t0>Full</t0>",
-  "pages": [
-   "mr-expert-carpet-cleaning.html",
-   "brizaa.html"
-  ]
- },
- "a6d2002dcd1f": {
-  "en": "Site Rebuilt A–Z",
+ "44bdf9095bfc": {
+  "en": "Google rating, 50 reviews",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "6a555e4f5351": {
-  "en": "<t0>4</t0> Tools",
+ "b8bd36bfe09b": {
+  "en": "3 July to 24 November 2026. Every source of enquiries, not only ads.",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "37ab25c0ee68": {
-  "en": "Tracking Stack",
-  "pages": [
-   "mr-expert-carpet-cleaning.html"
-  ]
- },
- "87574d036c74": {
-  "en": "Server<t0>-</t0>Side",
-  "pages": [
-   "mr-expert-carpet-cleaning.html"
-  ]
- },
- "3b232d103175": {
-  "en": "CAPI via GTM SS",
-  "pages": [
-   "mr-expert-carpet-cleaning.html"
-  ]
- },
- "d090d90be3d2": {
-  "en": "5<t0>-in-1</t0>",
-  "pages": [
-   "mr-expert-carpet-cleaning.html"
-  ]
- },
- "e6b5e74708f8": {
-  "en": "Unified Client Dashboard",
-  "pages": [
-   "mr-expert-carpet-cleaning.html"
-  ]
- },
- "fa53b17c09fe": {
-  "en": "Live <t0>↑</t0>",
-  "pages": [
-   "mr-expert-carpet-cleaning.html"
-  ]
- },
- "c273d5cfd9a3": {
-  "en": "Ongoing Project",
-  "pages": [
-   "mr-expert-carpet-cleaning.html"
-  ]
- },
- "cfb8d935304d": {
-  "en": "No website. No tracking. No ads. Start from zero, in a competitive UK market.",
+ "377833a6551f": {
+  "en": "Barely online. No tracking. No ads. Starting from scratch in a competitive UK market.",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
@@ -5364,8 +5316,8 @@
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "4735bee9c9e7": {
-  "en": "<t0>Google Business Profile (GMB)</t0>: set up and optimised the listing so the business shows up properly in local/Maps search, alongside the website itself",
+ "02941cf34a94": {
+  "en": "<t0>Google Business Profile</t0>: set up and optimised the listing so the business shows up properly in local/Maps search, alongside the website itself",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
@@ -5376,8 +5328,8 @@
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "2af184b46013": {
-  "en": "<t0>Local SEO service pages</t0>: created dedicated pages for each service (carpet cleaning, sofa cleaning, mattress cleaning, commercial) with optimised content targeting Slough, Berkshire, and surrounding areas",
+ "18cd59a153b0": {
+  "en": "<t0>Local SEO service pages</t0>: created a dedicated page for each service (carpet, sofa, mattress, upholstery, rug, commercial and end of tenancy cleaning, among others) and a carpet cleaning page for each of 31 towns around Slough, from Reading to West London",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
@@ -5388,20 +5340,20 @@
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "2bc49f8eb8f2": {
-  "en": "<t0>Google Search Ads</t0>: set up and launched campaigns with GTM-connected conversion tracking, targeting high-intent local search terms",
+ "6d7ae7605196": {
+  "en": "<t0>Google Search Ads and Local Services Ads</t0>: set up and run, with the Search campaigns using GTM-connected conversion tracking and targeting high-intent local search terms",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "a534a293aec7": {
-  "en": "Full Stack",
+ "3c75d0485107": {
+  "en": "59 booked jobs",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "9e22f963669b": {
-  "en": "Site live, full tracking stack operational, and Google Ads actively running. GA4 and Microsoft Clarity collecting data. Ongoing project: results building as campaigns accumulate data.",
+ "68f324cc7a97": {
+  "en": "Between 3 July and 24 November 2026 the lead system logged 203 enquiries, and 59 of them were booked in as jobs worth £7,980, an average of £135 a job. The figures cover every source of enquiries, not only ads. The Google Business Profile I look after holds a 5.0 rating from 50 reviews. This is an ongoing project.",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
@@ -5508,8 +5460,8 @@
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "236ab35afc43": {
-  "en": "Once the tracking stack, GMB, Search Console and LeadBridge were all live, the data itself was still scattered across five different platforms. So I built a single client-facing dashboard that pulls it all into one place: <t0>Google Ads performance</t0>, <t1>Search Console</t1> (impressions, clicks, indexing status), <t2>Google Business Profile</t2> activity, <t3>LeadBridge</t3> job/revenue data, and <t4>Microsoft Clarity</t4> behaviour insights, all in one view.",
+ "b51e9c233bf0": {
+  "en": "Once the tracking stack, Google Business Profile, Search Console and LeadBridge were all live, the data itself was still scattered across five different platforms. So I built a single client-facing dashboard that pulls it all into one place: <t0>Google Ads performance</t0>, <t1>Search Console</t1> (impressions, clicks, indexing status), <t2>Google Business Profile</t2> activity, <t3>LeadBridge</t3> job/revenue data, and <t4>Microsoft Clarity</t4> behaviour insights, all in one view.",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
@@ -5582,6 +5534,12 @@
  },
  "ee48bd0fd694": {
   "en": "Skincare Brand, Pakistan: Store Redesign, Paid Social &amp; CRO",
+  "pages": [
+   "brizaa.html"
+  ]
+ },
+ "45d8cd03fbec": {
+  "en": "<t0>Full</t0>",
   "pages": [
    "brizaa.html"
   ]
@@ -5677,8 +5635,8 @@
    "brizaa.html"
   ]
  },
- "57a468e9497d": {
-  "en": "<t0>🧴</t0> <t1>No dashboard screenshots were kept for this project, the store is no longer live.</t1>",
+ "bf6003b5c30f": {
+  "en": "<t0>No dashboard screenshots were kept for this project, the store is no longer live.</t0>",
   "pages": [
    "brizaa.html"
   ]
@@ -6601,8 +6559,8 @@
    "blog/"
   ]
  },
- "c04d3194c573": {
-  "en": "Field notes on broken conversion tracking. Meta pixel, GA4, Google Ads and Snapchat. Written from real accounts, with the numbers and the dates.",
+ "3c216cfcf72f": {
+  "en": "Guides on broken conversion tracking. Meta pixel, GA4, Google Ads and Snapchat. Written from real accounts, with the numbers and the dates.",
   "pages": [
    "blog/"
   ]
@@ -6613,8 +6571,8 @@
    "blog/"
   ]
  },
- "fda2896defe8": {
-  "en": "Field notes on broken conversion tracking, written from real accounts.",
+ "e4cede6d2ce7": {
+  "en": "Guides on broken conversion tracking, written from real accounts.",
   "pages": [
    "blog/"
   ]
@@ -6625,8 +6583,8 @@
    "blog/"
   ]
  },
- "0c8de82abd2e": {
-  "en": "Field Notes",
+ "929a28d26142": {
+  "en": "Guides",
   "pages": [
    "blog/",
    "blog/capi-duplicate-purchase-events-deduplication.html",
@@ -7076,8 +7034,8 @@
    "blog/capi-duplicate-purchase-events-deduplication.html"
   ]
  },
- "a462dff9d9b9": {
-  "en": "<t0>Field Notes</t0> <t1>Case Studies</t1> <t2>Services</t2> <t3>Get Free Audit</t3>",
+ "078e1b9b89e3": {
+  "en": "<t0>Guides</t0> <t1>Case Studies</t1> <t2>Services</t2> <t3>Get Free Audit</t3>",
   "pages": [
    "blog/capi-duplicate-purchase-events-deduplication.html",
    "blog/google-ads-account-audit-lead-generation.html",
@@ -7099,8 +7057,8 @@
    "blog/google-ads-freelancer-vs-agency.html"
   ]
  },
- "b8d58f19ceed": {
-  "en": "<t0>Field Notes</t0> &nbsp;/&nbsp; Server-Side",
+ "8cd6ac24b1e8": {
+  "en": "<t0>Guides</t0> &nbsp;/&nbsp; Server-Side",
   "pages": [
    "blog/capi-duplicate-purchase-events-deduplication.html"
   ]
@@ -7457,8 +7415,8 @@
    "blog/two-meta-pixels-shopify-problem.html"
   ]
  },
- "f2aa1253029c": {
-  "en": "Related field notes",
+ "90d6ba7bc1f3": {
+  "en": "Related guides",
   "pages": [
    "blog/capi-duplicate-purchase-events-deduplication.html",
    "blog/google-ads-call-tracking-local-business.html",
@@ -7483,8 +7441,8 @@
    "blog/capi-duplicate-purchase-events-deduplication.html"
   ]
  },
- "cf39bf876da3": {
-  "en": "<t0>&copy; 2026 Kamran Arshad. Paid Ads &amp; Tracking Specialist</t0> <t1><t2>Home</t2> &middot; <t3>Field Notes</t3> &middot; <t4>Privacy</t4></t1>",
+ "3237a03ea303": {
+  "en": "<t0>&copy; 2026 Kamran Arshad. Paid Ads &amp; Tracking Specialist</t0> <t1><t2>Home</t2> &middot; <t3>Guides</t3> &middot; <t4>Privacy</t4></t1>",
   "pages": [
    "blog/capi-duplicate-purchase-events-deduplication.html",
    "blog/google-ads-account-audit-lead-generation.html",
@@ -7541,8 +7499,8 @@
    "blog/google-ads-account-audit-lead-generation.html"
   ]
  },
- "006e82f95ba9": {
-  "en": "<t0>Field Notes</t0> &nbsp;/&nbsp; Google Ads",
+ "4489f1bdeaa8": {
+  "en": "<t0>Guides</t0> &nbsp;/&nbsp; Google Ads",
   "pages": [
    "blog/google-ads-account-audit-lead-generation.html",
    "blog/google-ads-conversion-tracking-not-working.html",
@@ -7795,8 +7753,8 @@
    "blog/google-ads-call-tracking-local-business.html"
   ]
  },
- "f49bba1211ab": {
-  "en": "<t0>Field Notes</t0> &nbsp;/&nbsp; Local Service",
+ "c6f89aa9581d": {
+  "en": "<t0>Guides</t0> &nbsp;/&nbsp; Local Service",
   "pages": [
    "blog/google-ads-call-tracking-local-business.html",
    "blog/local-services-ads-vs-google-ads.html",
@@ -8589,8 +8547,8 @@
    "blog/local-seo-service-pages-service-business.html"
   ]
  },
- "c93978c50f8e": {
-  "en": "Mr Expert is an ongoing project and the results are still building, so I am not quoting a change in cost per lead or bidding performance. This article describes how the method works and why I built it.",
+ "3f819d46a966": {
+  "en": "Mr Expert is an ongoing project. Between 3 July and 24 November 2026 its lead system logged 203 enquiries and 59 booked jobs worth £7,980 from every source, but I am not quoting a change in cost per lead or bidding performance from offline conversions alone. This article describes how the method works and why I built it.",
   "pages": [
    "blog/google-ads-offline-conversions-booked-jobs.html"
   ]
@@ -8649,8 +8607,8 @@
    "blog/local-seo-service-pages-service-business.html"
   ]
  },
- "bcd4708c889b": {
-  "en": "<t0>Field Notes</t0> &nbsp;/&nbsp; Local SEO",
+ "9d23cc19062c": {
+  "en": "<t0>Guides</t0> &nbsp;/&nbsp; Local SEO",
   "pages": [
    "blog/local-seo-service-pages-service-business.html"
   ]
@@ -8757,8 +8715,8 @@
    "blog/local-seo-service-pages-service-business.html"
   ]
  },
- "5a814d2c5cee": {
-  "en": "Mr Expert is an ongoing project and its results are still building, so I am not quoting ranking numbers. This article describes the structure I used and the reasoning behind it.",
+ "b6a5d19303e8": {
+  "en": "Mr Expert is an ongoing project. Between 3 July and 24 November 2026 its lead system logged 203 enquiries from every source, but I am not quoting ranking numbers, because they change from search to search and place to place. This article describes the structure I used and the reasoning behind it.",
   "pages": [
    "blog/local-seo-service-pages-service-business.html"
   ]
@@ -8823,8 +8781,8 @@
    "blog/meta-ads-account-audit-inherited.html"
   ]
  },
- "c669dc7e1370": {
-  "en": "<t0>Field Notes</t0> &nbsp;/&nbsp; Audit",
+ "4f7930abf782": {
+  "en": "<t0>Guides</t0> &nbsp;/&nbsp; Audit",
   "pages": [
    "blog/meta-ads-account-audit-inherited.html"
   ]
@@ -9185,8 +9143,8 @@
    "blog/meta-ads-more-sales-than-shopify.html"
   ]
  },
- "e595ab8d3564": {
-  "en": "<t0>Field Notes</t0> &nbsp;/&nbsp; Attribution",
+ "8e09a3869e15": {
+  "en": "<t0>Guides</t0> &nbsp;/&nbsp; Attribution",
   "pages": [
    "blog/meta-ads-more-sales-than-shopify.html"
   ]
@@ -9640,8 +9598,8 @@
    "blog/meta-pixel-not-tracking-purchases-shopify.html"
   ]
  },
- "717810c07a26": {
-  "en": "<t0>Field Notes</t0> &nbsp;/&nbsp; Meta Pixel",
+ "6ed074c9bc98": {
+  "en": "<t0>Guides</t0> &nbsp;/&nbsp; Meta Pixel",
   "pages": [
    "blog/meta-pixel-not-tracking-purchases-shopify.html",
    "blog/meta-pixel-reporting-fake-purchases.html",
@@ -10316,8 +10274,8 @@
    "blog/scaling-meta-campaigns-bad-data.html"
   ]
  },
- "7805e942aff4": {
-  "en": "<t0>Field Notes</t0> &nbsp;/&nbsp; Strategy",
+ "bd970f3c692a": {
+  "en": "<t0>Guides</t0> &nbsp;/&nbsp; Strategy",
   "pages": [
    "blog/scaling-meta-campaigns-bad-data.html"
   ]
@@ -10622,8 +10580,8 @@
    "blog/shopify-additional-scripts-deadline-tracking.html"
   ]
  },
- "f488501ed545": {
-  "en": "<t0>Field Notes</t0> &nbsp;/&nbsp; Shopify",
+ "49b87579d73f": {
+  "en": "<t0>Guides</t0> &nbsp;/&nbsp; Shopify",
   "pages": [
    "blog/shopify-additional-scripts-deadline-tracking.html"
   ]
@@ -10952,8 +10910,8 @@
    "blog/snapchat-purchase-event-not-firing.html"
   ]
  },
- "593af2467adf": {
-  "en": "<t0>Field Notes</t0> &nbsp;/&nbsp; Snapchat",
+ "c35c569a66d5": {
+  "en": "<t0>Guides</t0> &nbsp;/&nbsp; Snapchat",
   "pages": [
    "blog/snapchat-purchase-event-not-firing.html"
   ]
@@ -11636,8 +11594,8 @@
    "blog/snapchat-purchase-event-not-firing.html"
   ]
  },
- "6d820374f9a7": {
-  "en": "<t0>© 2026 Kamran Arshad. Paid Ads &amp; Tracking Specialist</t0> <t1><t2>Home</t2> · <t3>Field Notes</t3> · <t4>Privacy</t4></t1>",
+ "557089a271f9": {
+  "en": "<t0>© 2026 Kamran Arshad. Paid Ads &amp; Tracking Specialist</t0> <t1><t2>Home</t2> · <t3>Guides</t3> · <t4>Privacy</t4></t1>",
   "pages": [
    "blog/snapchat-purchase-event-not-firing.html"
   ]
@@ -11968,6 +11926,12 @@
  },
  "a755100ab444": {
   "en": "Thanks for reaching out. I'll review your details and get back to you within <t0>24 hours</t0> with a time that works for your free audit.",
+  "pages": [
+   "thankyou.html"
+  ]
+ },
+ "90f2d7a5a1ff": {
+  "en": "<t0>← Back to Portfolio</t0>",
   "pages": [
    "thankyou.html"
   ]
@@ -12669,14 +12633,20 @@
    "marketing-for-plumbers.html"
   ]
  },
- "c804ae49b399": {
-  "en": "HVAC Marketing: Google Ads and Leads for Contractors | Kamran Arshad",
+ "9f61ebd1eca2": {
+  "en": "HVAC Marketing: Google Ads for Contractors | Kamran Arshad",
   "pages": [
    "hvac-marketing.html"
   ]
  },
  "e41fcbd36c30": {
   "en": "HVAC marketing for heating and cooling contractors: Google Ads, Local Services Ads and Maps, planned around peak season and tracked to booked jobs. Free audit.",
+  "pages": [
+   "hvac-marketing.html"
+  ]
+ },
+ "c804ae49b399": {
+  "en": "HVAC Marketing: Google Ads and Leads for Contractors | Kamran Arshad",
   "pages": [
    "hvac-marketing.html"
   ]
@@ -13250,14 +13220,20 @@
    "roofing-marketing.html"
   ]
  },
- "e71da9687737": {
-  "en": "Med Spa Marketing: Google and Meta Ads, Within the Rules | Kamran Arshad",
+ "37c395baee27": {
+  "en": "Med Spa Marketing: Google and Meta Ads | Kamran Arshad",
   "pages": [
    "med-spa-marketing.html"
   ]
  },
  "0705d7206cf5": {
   "en": "Med spa and aesthetic clinic marketing: Google Ads, Meta Ads and local SEO, planned around advertising policy and tracked to booked consultations. Free audit.",
+  "pages": [
+   "med-spa-marketing.html"
+  ]
+ },
+ "e71da9687737": {
+  "en": "Med Spa Marketing: Google and Meta Ads, Within the Rules | Kamran Arshad",
   "pages": [
    "med-spa-marketing.html"
   ]

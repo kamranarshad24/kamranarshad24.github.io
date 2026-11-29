@@ -1,7 +1,7 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
   --bg: #FFFFFF; --surface: #F8FAFC; --ink: #0F172A; --muted: #64748B;
-  --subtle: #94A3B8; --border: #E2E8F0; --accent: #2563EB; --accent-dim: #EFF6FF;
+  --subtle: #64748B; --border: #E2E8F0; --accent: #2563EB; --accent-dim: #EFF6FF;
   --accent-dark: #1D4ED8; --green: #059669; --green-dim: #ECFDF5;
   --radius: 20px; --radius-sm: 12px; --transition: 0.22s ease;
 }
@@ -36,7 +36,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.88);
 .tag-uk     { background: #F3E8FF; color: #6B21A8; }
 .tag-own    { background: var(--accent-dim); color: var(--accent-dark); }
 .tag-progress { background: #FEF3C7; color: #92400E; }
-.tag-closed   { background: #F1F5F9; color: #64748B; }
+.tag-closed   { background: #F1F5F9; color: #475569; }
 .cs-hero h1 { font-size: clamp(36px, 5vw, 60px); font-weight: 900; letter-spacing: -2.5px; line-height: 1.05; margin-bottom: 10px; }
 .cs-hero h1 span { color: var(--accent); }
 .cs-subtitle { font-size: 17px; color: var(--muted); margin-bottom: 0; }
@@ -46,7 +46,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.88);
 .results-grid { display: grid; }
 .result-item { padding: 32px 28px; text-align: center; border-right: 1px solid rgba(255,255,255,.07); }
 .result-item:last-child { border-right: none; }
-.result-n { font-size: 36px; font-weight: 900; color: #fff; letter-spacing: -2px; line-height: 1; }
+.result-n { font-size: 36px; font-weight: 900; color: #fff; letter-spacing: -2px; line-height: 1; white-space: nowrap; }
 .result-n .accent { color: #60A5FA; }
 .result-l { font-size: 11px; color: rgba(255,255,255,.45); margin-top: 6px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; }
 
@@ -133,6 +133,11 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.88);
   .results-grid { grid-template-columns: 1fr 1fr !important; }
   .nav-logo img { height: 28px; max-width: 46vw; object-fit: contain; object-position: left center; }
   .nav-inner .btn-outline { padding: 8px 14px; font-size: 13px; }
+  .nav-inner { gap: 8px; }
+  .nav-logo { flex-shrink: 0; }
+  .nav-logo img { height: auto !important; width: 100px !important; min-width: 0 !important; max-width: none !important; }
+  .nav-inner .btn-outline { padding: 7px 10px; font-size: 12.5px; white-space: nowrap; }
+  .result-n { font-size: clamp(26px, 8.4vw, 36px); letter-spacing: -1px; }
 }
 
 /* ---------- LeadBridge custom-build block ---------- */
