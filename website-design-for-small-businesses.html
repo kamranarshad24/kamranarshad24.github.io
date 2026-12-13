@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Consent Mode v2 defaults + lead tracking - MUST run before GTM -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+(function(){
+  var c=null; try{c=JSON.parse(localStorage.getItem("ka_consent_v1"));}catch(e){}
+  function def(a,d,region){
+    var o={analytics_storage:a, ad_storage:d, ad_user_data:d, ad_personalization:d,
+      functionality_storage:"granted", security_storage:"granted", wait_for_update:500};
+    if(region) o.region=region;
+    gtag("consent","default",o);
+  }
+  if(c){ def(c.analytics?"granted":"denied", c.ads?"granted":"denied"); }
+  else {
+    // Opt-in only where the law requires it (UK, EEA, Switzerland); opt-out everywhere else.
+    def("denied","denied",["GB","AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","CH"]);
+    def("granted","granted");
+  }
+  // Own visits: open any page with ?internal=1 once per browser (?internal=0 undoes it).
+  try{
+    var m=location.search.match(/[?&]internal=([01])/);
+    if(m){ if(m[1]==="1") localStorage.setItem("ka_internal","1"); else localStorage.removeItem("ka_internal"); }
+    if(localStorage.getItem("ka_internal")==="1") dataLayer.push({traffic_type:"internal"});
+  }catch(e){}
+  // Lead = form accepted by /api/lead and visitor landed on the thank-you page.
+  document.addEventListener("submit",function(e){
+    var f=e.target; if(!f||!/\/api\/lead$/.test(f.action||"")) return;
+    try{sessionStorage.setItem("ka_lead",JSON.stringify({form_name:"free_audit",lead_page:location.pathname,lead_language:document.documentElement.lang||"",ts:Date.now()}));}catch(x){}
+  },true);
+  if(/\/thankyou\.html$/.test(location.pathname)){
+    document.addEventListener("DOMContentLoaded",function(){
+      var l=null; try{l=JSON.parse(sessionStorage.getItem("ka_lead")); sessionStorage.removeItem("ka_lead");}catch(x){}
+      if(l && Date.now()-l.ts < 1800000){
+        dataLayer.push({event:"generate_lead",form_name:l.form_name,lead_page:l.lead_page,lead_language:l.lead_language});
+      }
+    });
+  }
+})();
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5GXJPTNK');</script>
+<!-- End Google Tag Manager -->
+<title>Small Business Web Design UK | Marketing Kamran</title>
+<meta name="description" content="WordPress and Shopify websites for UK small businesses, from Kamran Arshad, who also runs Google Ads, local SEO and conversion tracking.">
+<link rel="canonical" href="https://marketingkamran.com/website-design-for-small-businesses.html">
+<link rel="alternate" hreflang="en" href="https://marketingkamran.com/website-design-for-small-businesses.html">
+<link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/website-design-for-small-businesses.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+<!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kamran Arshad">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://marketingkamran.com/website-design-for-small-businesses.html">
+<meta property="og:title" content="Website design for small businesses in the UK">
+<meta property="og:description" content="WordPress and Shopify websites for UK small businesses, built by Kamran Arshad personally.">
+<meta property="og:image" content="https://marketingkamran.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kamran Arshad, Google Ads, Meta Ads, SEO and web development">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Website design for small businesses in the UK">
+<meta name="twitter:description" content="WordPress and Shopify websites for UK small businesses, built by Kamran Arshad personally.">
+<meta name="twitter:image" content="https://marketingkamran.com/og-image.png">
+<meta name="twitter:image:alt" content="Kamran Arshad, Google Ads, Meta Ads, SEO and web development">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"></noscript>
+<link rel="icon" type="image/svg+xml" href="KA_favicon.svg">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --ink: #0B2143; --ink-soft: #2E4368; --muted: #5C6E8C; --faint: #61728F;
+  --bg: #F4F7FB; --card: #FFFFFF; --line: #DDE5F0; --line-strong: #C6D2E4;
+  --blue: #166FDB; --blue-deep: #0F5FC4; --blue-tint: #E8F1FD;
+  --navy: #081A36; --green: #0CA678;
+  --display: 'Bricolage Grotesque', Georgia, serif;
+  --body: 'Instrument Sans', -apple-system, sans-serif;
+  --mono: 'IBM Plex Mono', 'Courier New', monospace;
+  --r: 16px; --t: 0.22s ease;
+}
+html { scroll-behavior: smooth; }
+body { font-family: var(--body); background: var(--bg); color: var(--ink); line-height: 1.6; -webkit-font-smoothing: antialiased; font-size: 16px; }
+.container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+.kicker { font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); display: flex; align-items: center; gap: 10px; margin-bottom: 18px; }
+.kicker::before { content: ''; width: 26px; height: 1.5px; background: var(--blue); display: inline-block; }
+.section { padding: 84px 0; }
+.section-head { margin-bottom: 40px; max-width: 700px; }
+h2 { font-family: var(--display); font-size: clamp(30px, 4vw, 44px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.08; }
+.section-head p, .lead { font-size: 17px; color: var(--muted); margin-top: 14px; line-height: 1.7; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 26px; border-radius: 12px; font-family: var(--body); font-size: 15px; font-weight: 600; text-decoration: none; transition: transform var(--t), background var(--t); }
+.btn-primary { background: var(--blue); color: #fff; box-shadow: 0 8px 24px -8px rgba(28,121,233,.5); }
+.btn-primary:hover { background: var(--blue-deep); transform: translateY(-2px); }
+.btn-wa { background: #087F5B; color: #fff; }
+.btn-wa:hover { background: #0A8A64; transform: translateY(-2px); }
+.btn-lg { padding: 16px 34px; font-size: 16px; }
+.actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
+nav.site-nav { position: sticky; top: 0; z-index: 100; background: rgba(244,247,251,.9); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 20px; }
+.nav-logo { font-family: var(--display); font-weight: 700; font-size: 20px; color: var(--ink); text-decoration: none; }
+.nav-logo em { font-style: normal; color: var(--blue); }
+.nav-links { display: flex; align-items: center; gap: 28px; }
+.nav-links a.nav-item { font-size: 14.5px; font-weight: 500; color: var(--ink-soft); text-decoration: none; }
+.nav-links a.nav-item:hover { color: var(--blue); }
+.nav-cta { padding: 10px 20px; font-size: 14px; }
+@media (max-width: 860px) { .nav-links a.nav-item { display: none; } }
+.hero { padding: 84px 0 70px; }
+.hero h1 { font-family: var(--display); font-size: clamp(38px, 5.2vw, 62px); font-weight: 700; line-height: 1.04; letter-spacing: -0.025em; max-width: 860px; }
+.hero .lead { max-width: 680px; font-size: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; }
+.card h3 { font-family: var(--display); font-size: 21px; font-weight: 700; letter-spacing: -.01em; line-height: 1.2; margin-bottom: 10px; }
+.card p { font-size: 15.5px; color: var(--muted); line-height: 1.7; }
+.links { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.links a { color: var(--blue); font-weight: 600; text-decoration: none; font-size: 17px; }
+.links a:hover { color: var(--blue-deep); text-decoration: underline; }
+.faq-wrap { max-width: 780px; display: flex; flex-direction: column; gap: 12px; }
+.faq-wrap details { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 18px 22px; }
+.faq-wrap summary { cursor: pointer; font-weight: 600; font-size: 16.5px; }
+.faq-wrap details p { margin-top: 12px; color: var(--muted); line-height: 1.75; }
+.cta-band { background: var(--navy); color: #fff; padding: 84px 0; }
+.cta-band h2 { color: #fff; }
+.cta-band p { color: #BFD3EE; margin-top: 14px; max-width: 640px; font-size: 17px; line-height: 1.7; }
+.cta-band .kicker { color: #7FB6F5; }
+.cta-band .kicker::before { background: #7FB6F5; }
+footer { background: var(--navy); color: #BFD3EE; padding: 64px 0 28px; border-top: 1px solid rgba(255,255,255,.08); }
+.footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; }
+.footer-brand .wordmark { font-family: var(--display); font-size: 24px; font-weight: 700; color: #fff; margin-bottom: 12px; }
+.footer-brand .wordmark em { font-style: normal; color: #4D9BF5; }
+.footer-brand p { font-size: 14px; line-height: 1.7; }
+.footer-links { display: flex; flex-direction: column; gap: 10px; }
+.footer-links a { color: #BFD3EE; text-decoration: none; font-size: 14px; }
+.footer-links a:hover { color: #fff; }
+.footer-bottom { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.08); font-family: var(--mono); font-size: 11.5px; letter-spacing: .06em; color: #7E97BD; }
+@media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr; } }
+.wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 90; display: inline-flex; align-items: center; gap: 8px; background: #087F5B; color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; padding: 12px 18px; border-radius: 100px; box-shadow: 0 10px 28px -8px rgba(8,127,91,.6); }
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5GXJPTNK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- NAV -->
+<nav class="site-nav" aria-label="Main">
+  <div class="container nav-inner">
+    <a class="nav-logo" href="/">Kamran <em>Arshad</em></a>
+    <div class="nav-links">
+      <a class="nav-item" href="/#about">About</a>
+      <a class="nav-item" href="/#services">Services</a>
+      <a class="nav-item" href="blog/">Guides</a>
+      <a class="btn btn-primary nav-cta" href="/#contact">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<!-- OPENING -->
+<section class="hero">
+  <div class="container">
+    <span class="kicker">Web design</span>
+    <h1>Website design for small businesses in the UK</h1>
+    <p class="lead">I build WordPress and Shopify websites for UK small businesses. I build them personally, so the person you talk to is the person doing the work.</p>
+    <p class="lead">To start, use the enquiry form and tell me about your business and what you need from the site.</p>
+    <div class="actions">
+      <a href="/#contact" class="btn btn-primary btn-lg">Go to the audit form →</a>
+      <a href="https://wa.me/923325252517" target="_blank" rel="noopener" class="btn btn-wa btn-lg">WhatsApp Me</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHO IT IS FOR -->
+<section class="section" id="who" style="padding-top:20px;">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Who it is for</span>
+      <h2>Built for businesses that win work from Google.</h2>
+      <p>Built for businesses whose customers find them on Google, then call, message or fill in a form. The website has to make that next step easy.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>Trades and local service businesses</h3>
+        <p>Trades and local service businesses, such as plumbers, electricians, builders and cleaners.</p>
+      </div>
+      <div class="card">
+        <h3>Clinics and dental practices</h3>
+        <p>Clinics and dental practices that need a clear site where patients can see what is offered and get in touch.</p>
+      </div>
+      <div class="card">
+        <h3>Online stores on Shopify</h3>
+        <p>Online stores that want to sell through a Shopify website.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU GET -->
+<section class="section" id="what-you-get" style="padding-top:20px;">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">What you get</span>
+      <h2>What the work covers.</h2>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>Service pages</h3>
+        <p>A page for each service you offer, so visitors can find what they came for.</p>
+      </div>
+      <div class="card">
+        <h3>WordPress or Shopify build</h3>
+        <p>Your site built on WordPress or on Shopify, whichever suits your business.</p>
+      </div>
+      <div class="card">
+        <h3>GA4 and GTM conversion tracking</h3>
+        <p>Google Analytics 4 and Google Tag Manager set up so you can see which actions on the site matter.</p>
+      </div>
+      <div class="card">
+        <h3>Google Business Profile setup and care</h3>
+        <p>Google Business Profile setup and care, so your listing and your website work together.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEYOND THE WEBSITE -->
+<section class="section" id="beyond" style="padding-top:20px;">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Beyond the website</span>
+      <h2>Other work I do.</h2>
+      <p>I also run the marketing around the site. You can read more here:</p>
+    </div>
+    <ul class="links">
+      <li><a href="google-ads-management.html">Google Ads management</a></li>
+      <li><a href="local-seo-services.html">local SEO services</a></li>
+      <li><a href="conversion-tracking-setup.html">conversion tracking setup</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq" style="padding-top:20px;">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2>Common questions.</h2>
+    </div>
+    <div class="faq-wrap">
+      <details>
+        <summary>Which platforms do you build on?</summary>
+        <p>WordPress and Shopify.</p>
+      </details>
+      <details>
+        <summary>Can you build an online store?</summary>
+        <p>Yes. Online stores are built on Shopify.</p>
+      </details>
+      <details>
+        <summary>Who does the work?</summary>
+        <p>I do, personally. I handle ads, SEO, web and tracking myself and work solo on delivery, so the person you talk to is the person doing the work.</p>
+      </details>
+      <details>
+        <summary>How much does a website cost?</summary>
+        <p>It depends on the scope of the project. Ask through the form and tell me what you need.</p>
+      </details>
+      <details>
+        <summary>Can you also help with Google Ads and local SEO?</summary>
+        <p>Yes. See <a href="google-ads-management.html">Google Ads management</a> and <a href="local-seo-services.html">local SEO services</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO START -->
+<section class="cta-band" id="start">
+  <div class="container">
+    <span class="kicker">How to start</span>
+    <h2>Tell me about your website.</h2>
+    <p>Use the form on the home page to get in touch. You can also message me on WhatsApp if you prefer.</p>
+    <div class="actions">
+      <a href="/#contact" class="btn btn-primary btn-lg">Go to the audit form →</a>
+      <a href="https://wa.me/923325252517" target="_blank" rel="noopener" class="btn btn-wa btn-lg">WhatsApp Me</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="wordmark">Kamran <em>Arshad</em></div>
+        <p>Google Ads, Meta Ads, SEO, Google Business Profile &amp; web development. Islamabad, Pakistan. Working with clients globally.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://linkedin.com/in/kamran-arshad24" target="_blank" rel="noopener">in&nbsp;&nbsp;linkedin.com/in/kamran-arshad24</a>
+        <a href="mailto:hello@marketingkamran.com">✉&nbsp;&nbsp;hello@marketingkamran.com</a>
+        <a href="https://wa.me/923325252517" target="_blank" rel="noopener">💬&nbsp;&nbsp;+92 332 525 2517</a>
+        <span style="font-size:14px;">📍&nbsp;&nbsp;Islamabad, Pakistan</span>
+      </div>
+      <div class="footer-links">
+        <a href="/#about">About</a>
+        <a href="/#work">Case Studies</a>
+        <a href="/#services">Services</a>
+        <a href="google-ads-management.html">Google Ads</a>
+        <a href="meta-ads-management.html">Meta Ads</a>
+        <a href="ecommerce-ppc-management.html">Ecommerce PPC</a>
+        <a href="local-seo-services.html">Local SEO</a>
+        <a href="conversion-tracking-setup.html">Conversion Tracking</a>
+        <a href="white-label-ppc-for-agencies.html">For Agencies</a>
+        <a href="blog/">Guides</a>
+        <a href="/#reviews">Reviews</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="#" data-consent-open>Cookie Settings</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 KAMRAN ARSHAD · ADS · SEO · WEB · TRACKING</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/923325252517" target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+  <span>Chat on WhatsApp</span>
+</a>
+
+<script src="consent.js" defer></script>
+</body>
+</html>
