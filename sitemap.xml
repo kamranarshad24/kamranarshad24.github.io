@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/google-ads-management.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-management.html"/>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/meta-ads-management.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/meta-ads-management.html"/>
@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/blog/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/"/>
@@ -226,7 +226,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/blog/capi-duplicate-purchase-events-deduplication.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/capi-duplicate-purchase-events-deduplication.html"/>
@@ -240,7 +240,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/blog/google-ads-account-audit-lead-generation.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-account-audit-lead-generation.html"/>
@@ -268,7 +268,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/blog/google-ads-conversion-tracking-not-working.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-conversion-tracking-not-working.html"/>
@@ -520,7 +520,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/blog/local-services-ads-vs-google-ads.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/local-services-ads-vs-google-ads.html"/>
@@ -548,7 +548,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html"/>
@@ -559,6 +559,34 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/google-ads-freelancer-vs-agency.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/google-ads-freelancer-vs-agency.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html"/>
+  </url>
+  <url>
+    <loc>https://marketingkamran.com/google-ads-freelancer.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/google-ads-freelancer.html"/>
+  </url>
+  <url>
+    <loc>https://marketingkamran.com/blog/what-are-local-services-ads.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/what-are-local-services-ads.html"/>
   </url>
   <url>
     <loc>https://marketingkamran.com/de/</loc>
@@ -576,7 +604,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/de/google-ads-management.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-management.html"/>
@@ -590,7 +618,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/de/meta-ads-management.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/meta-ads-management.html"/>
@@ -772,7 +800,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/de/blog/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/"/>
@@ -786,7 +814,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/de/blog/capi-duplicate-purchase-events-deduplication.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/capi-duplicate-purchase-events-deduplication.html"/>
@@ -800,7 +828,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/de/blog/google-ads-account-audit-lead-generation.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-account-audit-lead-generation.html"/>
@@ -828,7 +856,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/de/blog/google-ads-conversion-tracking-not-working.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-conversion-tracking-not-working.html"/>
@@ -1080,7 +1108,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/de/blog/local-services-ads-vs-google-ads.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/local-services-ads-vs-google-ads.html"/>
@@ -1108,7 +1136,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/de/blog/google-ads-freelancer-vs-agency.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html"/>
@@ -1119,6 +1147,34 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/google-ads-freelancer-vs-agency.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/google-ads-freelancer-vs-agency.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html"/>
+  </url>
+  <url>
+    <loc>https://marketingkamran.com/de/google-ads-freelancer.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/google-ads-freelancer.html"/>
+  </url>
+  <url>
+    <loc>https://marketingkamran.com/de/blog/what-are-local-services-ads.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/what-are-local-services-ads.html"/>
   </url>
   <url>
     <loc>https://marketingkamran.com/fr/</loc>
@@ -1136,7 +1192,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/fr/google-ads-management.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-management.html"/>
@@ -1150,7 +1206,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/fr/meta-ads-management.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/meta-ads-management.html"/>
@@ -1332,7 +1388,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/fr/blog/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/"/>
@@ -1346,7 +1402,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/fr/blog/capi-duplicate-purchase-events-deduplication.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/capi-duplicate-purchase-events-deduplication.html"/>
@@ -1360,7 +1416,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/fr/blog/google-ads-account-audit-lead-generation.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-account-audit-lead-generation.html"/>
@@ -1388,7 +1444,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/fr/blog/google-ads-conversion-tracking-not-working.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-conversion-tracking-not-working.html"/>
@@ -1640,7 +1696,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/fr/blog/local-services-ads-vs-google-ads.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/local-services-ads-vs-google-ads.html"/>
@@ -1668,7 +1724,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/fr/blog/google-ads-freelancer-vs-agency.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html"/>
@@ -1679,6 +1735,34 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/google-ads-freelancer-vs-agency.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/google-ads-freelancer-vs-agency.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html"/>
+  </url>
+  <url>
+    <loc>https://marketingkamran.com/fr/google-ads-freelancer.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/google-ads-freelancer.html"/>
+  </url>
+  <url>
+    <loc>https://marketingkamran.com/fr/blog/what-are-local-services-ads.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/what-are-local-services-ads.html"/>
   </url>
   <url>
     <loc>https://marketingkamran.com/es/</loc>
@@ -1696,7 +1780,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/es/google-ads-management.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-management.html"/>
@@ -1710,7 +1794,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/es/meta-ads-management.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/meta-ads-management.html"/>
@@ -1892,7 +1976,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/es/blog/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/"/>
@@ -1906,7 +1990,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/es/blog/capi-duplicate-purchase-events-deduplication.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/capi-duplicate-purchase-events-deduplication.html"/>
@@ -1920,7 +2004,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/es/blog/google-ads-account-audit-lead-generation.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-account-audit-lead-generation.html"/>
@@ -1948,7 +2032,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/es/blog/google-ads-conversion-tracking-not-working.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-conversion-tracking-not-working.html"/>
@@ -2200,7 +2284,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/es/blog/local-services-ads-vs-google-ads.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/local-services-ads-vs-google-ads.html"/>
@@ -2228,7 +2312,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/es/blog/google-ads-freelancer-vs-agency.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html"/>
@@ -2239,6 +2323,34 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/google-ads-freelancer-vs-agency.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/google-ads-freelancer-vs-agency.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html"/>
+  </url>
+  <url>
+    <loc>https://marketingkamran.com/es/google-ads-freelancer.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/google-ads-freelancer.html"/>
+  </url>
+  <url>
+    <loc>https://marketingkamran.com/es/blog/what-are-local-services-ads.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/what-are-local-services-ads.html"/>
   </url>
   <url>
     <loc>https://marketingkamran.com/it/</loc>
@@ -2256,7 +2368,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/it/google-ads-management.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-management.html"/>
@@ -2270,7 +2382,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/it/meta-ads-management.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/meta-ads-management.html"/>
@@ -2452,7 +2564,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/it/blog/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/"/>
@@ -2466,7 +2578,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/it/blog/capi-duplicate-purchase-events-deduplication.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/capi-duplicate-purchase-events-deduplication.html"/>
@@ -2480,7 +2592,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/it/blog/google-ads-account-audit-lead-generation.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-account-audit-lead-generation.html"/>
@@ -2508,7 +2620,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/it/blog/google-ads-conversion-tracking-not-working.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-conversion-tracking-not-working.html"/>
@@ -2760,7 +2872,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/it/blog/local-services-ads-vs-google-ads.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/local-services-ads-vs-google-ads.html"/>
@@ -2788,7 +2900,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/it/blog/google-ads-freelancer-vs-agency.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html"/>
@@ -2799,6 +2911,34 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/google-ads-freelancer-vs-agency.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/google-ads-freelancer-vs-agency.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html"/>
+  </url>
+  <url>
+    <loc>https://marketingkamran.com/it/google-ads-freelancer.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/google-ads-freelancer.html"/>
+  </url>
+  <url>
+    <loc>https://marketingkamran.com/it/blog/what-are-local-services-ads.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/what-are-local-services-ads.html"/>
   </url>
   <url>
     <loc>https://marketingkamran.com/nl/</loc>
@@ -2816,7 +2956,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/nl/google-ads-management.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-management.html"/>
@@ -2830,7 +2970,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/nl/meta-ads-management.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/meta-ads-management.html"/>
@@ -3012,7 +3152,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/nl/blog/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/"/>
@@ -3026,7 +3166,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/nl/blog/capi-duplicate-purchase-events-deduplication.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/capi-duplicate-purchase-events-deduplication.html"/>
@@ -3040,7 +3180,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/nl/blog/google-ads-account-audit-lead-generation.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-account-audit-lead-generation.html"/>
@@ -3068,7 +3208,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/nl/blog/google-ads-conversion-tracking-not-working.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-conversion-tracking-not-working.html"/>
@@ -3320,7 +3460,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/nl/blog/local-services-ads-vs-google-ads.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/local-services-ads-vs-google-ads.html"/>
@@ -3348,7 +3488,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/nl/blog/google-ads-freelancer-vs-agency.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html"/>
@@ -3359,6 +3499,34 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/google-ads-freelancer-vs-agency.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/google-ads-freelancer-vs-agency.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html"/>
+  </url>
+  <url>
+    <loc>https://marketingkamran.com/nl/google-ads-freelancer.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/google-ads-freelancer.html"/>
+  </url>
+  <url>
+    <loc>https://marketingkamran.com/nl/blog/what-are-local-services-ads.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/what-are-local-services-ads.html"/>
   </url>
   <url>
     <loc>https://marketingkamran.com/pt/</loc>
@@ -3376,7 +3544,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/pt/google-ads-management.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-management.html"/>
@@ -3390,7 +3558,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/pt/meta-ads-management.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/meta-ads-management.html"/>
@@ -3572,7 +3740,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/pt/blog/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/"/>
@@ -3586,7 +3754,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/pt/blog/capi-duplicate-purchase-events-deduplication.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/capi-duplicate-purchase-events-deduplication.html"/>
@@ -3600,7 +3768,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/pt/blog/google-ads-account-audit-lead-generation.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-account-audit-lead-generation.html"/>
@@ -3628,7 +3796,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/pt/blog/google-ads-conversion-tracking-not-working.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-conversion-tracking-not-working.html"/>
@@ -3880,7 +4048,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/pt/blog/local-services-ads-vs-google-ads.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/local-services-ads-vs-google-ads.html"/>
@@ -3908,7 +4076,7 @@
   </url>
   <url>
     <loc>https://marketingkamran.com/pt/blog/google-ads-freelancer-vs-agency.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html"/>
@@ -3921,17 +4089,43 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/google-ads-freelancer-vs-agency.html"/>
   </url>
   <url>
+    <loc>https://marketingkamran.com/pt/google-ads-freelancer.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/google-ads-freelancer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/google-ads-freelancer.html"/>
+  </url>
+  <url>
+    <loc>https://marketingkamran.com/pt/blog/what-are-local-services-ads.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/what-are-local-services-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/what-are-local-services-ads.html"/>
+  </url>
+  <url>
     <loc>https://marketingkamran.com/carpet-cleaning-marketing.html</loc>
     <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://marketingkamran.com/website-design-for-small-businesses.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <loc>https://marketingkamran.com/blog/google-ads-for-contractors.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://marketingkamran.com/website-design-for-small-businesses.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/website-design-for-small-businesses.html"/>
+    <priority>0.7</priority>
   </url>
 </urlset>

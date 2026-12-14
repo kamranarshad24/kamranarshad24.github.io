@@ -145,8 +145,8 @@
    "/"
   ]
  },
- "66c5b7bceca7": {
-  "en": "For Mr Expert Carpet Cleaning in Slough, the lead system I built logged 203 enquiries and 59 booked jobs worth £7,980 between 3 July and 24 November 2026, an average of £135 a job. Those figures cover every source of enquiries, not only ads.",
+ "08dad04b827a": {
+  "en": "For Mr Expert Carpet Cleaning in Slough, the lead system I built recorded 202 enquiries and 59 completed and paid jobs worth £7,980 between 3 July and 24 November 2026, an average of £135 a job. Phone and WhatsApp jobs are only partly recorded, so these figures are a minimum.",
   "pages": [
    "/"
   ]
@@ -467,7 +467,9 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "google-ads-freelancer.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "734a78cd06d0": {
@@ -512,7 +514,9 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "google-ads-freelancer.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "c7347f374248": {
@@ -557,7 +561,9 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "google-ads-freelancer.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "ad08b6b2ecc8": {
@@ -602,7 +608,9 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "google-ads-freelancer.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "3bc1506052fc": {
@@ -647,7 +655,9 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "google-ads-freelancer.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "73565623e623": {
@@ -692,7 +702,9 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "google-ads-freelancer.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "49e73efe3e78": {
@@ -737,7 +749,9 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "google-ads-freelancer.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "b571d22fd887": {
@@ -782,7 +796,9 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "google-ads-freelancer.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "a88ed630aafd": {
@@ -827,7 +843,9 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "google-ads-freelancer.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "197101e9db29": {
@@ -866,8 +884,8 @@
    "/"
   ]
  },
- "57c3c5d6d9eb": {
-  "en": "<t0>★★★★★</t0> <t1><t2>5.0</t2> from 50 Google reviews on a client profile I manage</t1> <t3><t4>59 booked jobs</t4> tracked for a UK carpet cleaner</t3> <t5>Google Ads certified</t5>",
+ "984ef4a1a43d": {
+  "en": "<t0>★★★★★</t0> <t1><t2>5.0</t2> from 250+ Google reviews on a client profile I manage</t1> <t3><t4>59 completed and paid jobs</t4> tracked for a UK carpet cleaner</t3> <t5>Google Ads certified</t5>",
   "pages": [
    "/"
   ]
@@ -920,8 +938,8 @@
    "/"
   ]
  },
- "c48006f6bf6e": {
-  "en": "Enquiries logged",
+ "ebb9bce5d0bf": {
+  "en": "Enquiries recorded",
   "pages": [
    "/",
    "mr-expert-carpet-cleaning.html"
@@ -933,21 +951,15 @@
    "/"
   ]
  },
- "9041474b473e": {
-  "en": "Booked jobs",
+ "44a43f03d4a5": {
+  "en": "Completed and paid jobs (recorded)",
   "pages": [
    "/",
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "8f8b9353661f": {
-  "en": "Enquiries booked in as jobs",
-  "pages": [
-   "/"
-  ]
- },
- "96d6215ddc12": {
-  "en": "Booked job value",
+ "1d7d0e3fa051": {
+  "en": "Recorded job value",
   "pages": [
    "/",
    "mr-expert-carpet-cleaning.html"
@@ -965,14 +977,14 @@
    "/"
   ]
  },
- "c5d0238ec437": {
-  "en": "50 reviews on the Google Business Profile I look after",
+ "e784462f1f12": {
+  "en": "250+ reviews on the Google Business Profile I look after",
   "pages": [
    "/"
   ]
  },
- "0d2495de314f": {
-  "en": "Mr Expert Carpet Cleaning, Slough, 3 July to 24 November 2026. Every source of enquiries, not only ads. <t0>See the case study</t0>",
+ "2a99a7cf3bdd": {
+  "en": "Mr Expert Carpet Cleaning, Slough, 3 July to 24 November 2026. Phone and WhatsApp jobs are only partly recorded. <t0>See the case study</t0>",
   "pages": [
    "/"
   ]
@@ -1061,8 +1073,8 @@
    "/"
   ]
  },
- "cac1b7ca6835": {
-  "en": "<t0>203 enquiries logged</t0> <t1>59 booked jobs, £7,980</t1> <t2>Site + Maps + ads: ongoing</t2>",
+ "f7c8e6031e35": {
+  "en": "<t0>202 enquiries recorded</t0> <t1>59 completed and paid jobs, £7,980</t1> <t2>Site + Maps + ads: ongoing</t2>",
   "pages": [
    "/"
   ]
@@ -1079,8 +1091,8 @@
    "/"
   ]
  },
- "560a465746f4": {
-  "en": "Built a custom plugin (<t0>LeadBridge</t0>) so Google Ads optimises toward real booked jobs, not just form-fills, then unified Google Ads, Search Console, Google Business Profile, LeadBridge and Clarity into <t1>one client dashboard</t1>",
+ "bd50a426d85d": {
+  "en": "Built a custom plugin (<t0>LeadBridge</t0>) that records which web enquiries became paid jobs and sends them to Google Ads as offline conversions, then unified Google Ads, Search Console, Google Business Profile, LeadBridge and Clarity into <t1>one client dashboard</t1>",
   "pages": [
    "/"
   ]
@@ -1654,6 +1666,12 @@
    "/"
   ]
  },
+ "8af0a1ff42ac": {
+  "en": "<t0>Website design for small businesses &rarr;</t0>",
+  "pages": [
+   "/"
+  ]
+ },
  "e756417ecdf4": {
   "en": "Meta &amp; Snapchat Ads",
   "pages": [
@@ -1796,7 +1814,8 @@
    "white-label-ppc-for-agencies.html",
    "marketing-for-plumbers.html",
    "hvac-marketing.html",
-   "roofing-marketing.html"
+   "roofing-marketing.html",
+   "google-ads-freelancer.html"
   ]
  },
  "e958b8b78e81": {
@@ -2207,8 +2226,8 @@
    "/"
   ]
  },
- "39eb690bfefb": {
-  "en": "For Mr Expert Carpet Cleaning in Slough, the lead system I built logged 203 enquiries and 59 booked jobs worth £7,980 between 3 July and 24 November 2026, an average of £135 a job. Those figures cover every source of enquiries, not only ads. The full set-up is in the <t0>Mr Expert case study</t0>.",
+ "a6364177909c": {
+  "en": "For Mr Expert Carpet Cleaning in Slough, the lead system I built recorded 202 enquiries and 59 completed and paid jobs worth £7,980 between 3 July and 24 November 2026, an average of £135 a job. Phone and WhatsApp jobs are only partly recorded, so these figures are a minimum. The full set-up is in the <t0>Mr Expert case study</t0>.",
   "pages": [
    "/"
   ]
@@ -2281,8 +2300,8 @@
    "privacy-policy.html"
   ]
  },
- "0d9b4255f3b7": {
-  "en": "<t0>About</t0> <t1>Case Studies</t1> <t2>Services</t2> <t3>Google Ads</t3> <t4>Meta Ads</t4> <t5>Ecommerce PPC</t5> <t6>Local SEO</t6> <t7>Conversion Tracking</t7> <t8>For Agencies</t8> <t9>Guides</t9> <t10>Reviews</t10> <t11>Privacy Policy</t11> <t12>Cookie Settings</t12>",
+ "4d56746e693f": {
+  "en": "<t0>About</t0> <t1>Case Studies</t1> <t2>Services</t2> <t3>Google Ads</t3> <t4>Meta Ads</t4> <t5>Ecommerce PPC</t5> <t6>Local SEO</t6> <t7>Conversion Tracking</t7> <t8>Website Design</t8> <t9>For Agencies</t9> <t10>Guides</t10> <t11>Reviews</t11> <t12>Privacy Policy</t12> <t13>Cookie Settings</t13>",
   "pages": [
    "/"
   ]
@@ -2320,7 +2339,8 @@
  "e24145cbf1b7": {
   "en": "Google Ads management",
   "pages": [
-   "google-ads-management.html"
+   "google-ads-management.html",
+   "google-ads-freelancer.html"
   ]
  },
  "4441be016e47": {
@@ -2343,7 +2363,8 @@
    "hvac-marketing.html",
    "roofing-marketing.html",
    "med-spa-marketing.html",
-   "meta-ads-for-shopify-brands.html"
+   "meta-ads-for-shopify-brands.html",
+   "google-ads-freelancer.html"
   ]
  },
  "768685ca582a": {
@@ -2360,7 +2381,8 @@
    "hvac-marketing.html",
    "roofing-marketing.html",
    "med-spa-marketing.html",
-   "meta-ads-for-shopify-brands.html"
+   "meta-ads-for-shopify-brands.html",
+   "google-ads-freelancer.html"
   ]
  },
  "cd6a7b876852": {
@@ -2377,7 +2399,8 @@
    "hvac-marketing.html",
    "roofing-marketing.html",
    "med-spa-marketing.html",
-   "meta-ads-for-shopify-brands.html"
+   "meta-ads-for-shopify-brands.html",
+   "google-ads-freelancer.html"
   ]
  },
  "ceafb51e2b07": {
@@ -2394,7 +2417,8 @@
    "hvac-marketing.html",
    "roofing-marketing.html",
    "med-spa-marketing.html",
-   "meta-ads-for-shopify-brands.html"
+   "meta-ads-for-shopify-brands.html",
+   "google-ads-freelancer.html"
   ]
  },
  "70f8bb9a8a53": {
@@ -2429,7 +2453,9 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "google-ads-freelancer.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "14076a7d3874": {
@@ -2447,7 +2473,8 @@
  "5b46a6b5df2a": {
   "en": "I quote after the free audit, because the work depends on the state of your account. You keep ownership of your Google Ads account, and I work inside it with admin or analyst access.",
   "pages": [
-   "google-ads-management.html"
+   "google-ads-management.html",
+   "google-ads-freelancer.html"
   ]
  },
  "b63ed6e08325": {
@@ -2461,13 +2488,15 @@
   "pages": [
    "google-ads-management.html",
    "local-seo-services.html",
-   "conversion-tracking-setup.html"
+   "conversion-tracking-setup.html",
+   "google-ads-freelancer.html"
   ]
  },
  "bcde8623ef40": {
   "en": "Yes. I am based in Islamabad, Pakistan, and work remotely. I currently have an ongoing UK client. I communicate over WhatsApp and email, and respond within a few hours during my working hours.",
   "pages": [
-   "google-ads-management.html"
+   "google-ads-management.html",
+   "google-ads-freelancer.html"
   ]
  },
  "7cf75d2a37c4": {
@@ -2496,7 +2525,8 @@
    "hvac-marketing.html",
    "roofing-marketing.html",
    "med-spa-marketing.html",
-   "meta-ads-for-shopify-brands.html"
+   "meta-ads-for-shopify-brands.html",
+   "google-ads-freelancer.html"
   ]
  },
  "62bce9422ff2": {
@@ -2513,7 +2543,8 @@
    "hvac-marketing.html",
    "roofing-marketing.html",
    "med-spa-marketing.html",
-   "meta-ads-for-shopify-brands.html"
+   "meta-ads-for-shopify-brands.html",
+   "google-ads-freelancer.html"
   ]
  },
  "3201d6a2923d": {
@@ -2530,7 +2561,8 @@
    "hvac-marketing.html",
    "roofing-marketing.html",
    "med-spa-marketing.html",
-   "meta-ads-for-shopify-brands.html"
+   "meta-ads-for-shopify-brands.html",
+   "google-ads-freelancer.html"
   ]
  },
  "55e3059248c5": {
@@ -2567,7 +2599,8 @@
    "hvac-marketing.html",
    "roofing-marketing.html",
    "med-spa-marketing.html",
-   "meta-ads-for-shopify-brands.html"
+   "meta-ads-for-shopify-brands.html",
+   "google-ads-freelancer.html"
   ]
  },
  "935ebb287134": {
@@ -2584,7 +2617,8 @@
    "hvac-marketing.html",
    "roofing-marketing.html",
    "med-spa-marketing.html",
-   "meta-ads-for-shopify-brands.html"
+   "meta-ads-for-shopify-brands.html",
+   "google-ads-freelancer.html"
   ]
  },
  "57d7e8e8db59": {
@@ -2625,7 +2659,8 @@
   "en": "Calls and forms counted as conversions",
   "pages": [
    "google-ads-management.html",
-   "google-ads-for-dentists.html"
+   "google-ads-for-dentists.html",
+   "google-ads-freelancer.html"
   ]
  },
  "a0c2a456136e": {
@@ -2651,7 +2686,8 @@
   "pages": [
    "google-ads-management.html",
    "meta-ads-management.html",
-   "conversion-tracking-setup.html"
+   "conversion-tracking-setup.html",
+   "google-ads-freelancer.html"
   ]
  },
  "64d8ce5bc0f3": {
@@ -2668,7 +2704,8 @@
    "hvac-marketing.html",
    "roofing-marketing.html",
    "med-spa-marketing.html",
-   "meta-ads-for-shopify-brands.html"
+   "meta-ads-for-shopify-brands.html",
+   "google-ads-freelancer.html"
   ]
  },
  "126673176a5b": {
@@ -2676,19 +2713,22 @@
   "pages": [
    "google-ads-management.html",
    "conversion-tracking-setup.html",
-   "white-label-ppc-for-agencies.html"
+   "white-label-ppc-for-agencies.html",
+   "google-ads-freelancer.html"
   ]
  },
  "34140bb0c3fb": {
   "en": "Before: worldwide targeting, Search and Display mixed in the same campaigns, no negative keywords, and neither form submissions nor calls tracked.",
   "pages": [
-   "google-ads-management.html"
+   "google-ads-management.html",
+   "google-ads-freelancer.html"
   ]
  },
  "40fb440319ab": {
   "en": "After: a Search-only account targeted to Islamabad, with a negative keyword list and Google Tag Manager tracking. For the first time the clinic could see which ads and keywords produced patient enquiries.",
   "pages": [
-   "google-ads-management.html"
+   "google-ads-management.html",
+   "google-ads-freelancer.html"
   ]
  },
  "c33a46f6b180": {
@@ -2698,13 +2738,15 @@
    "conversion-tracking-setup.html",
    "white-label-ppc-for-agencies.html",
    "google-ads-for-dentists.html",
-   "med-spa-marketing.html"
+   "med-spa-marketing.html",
+   "google-ads-freelancer.html"
   ]
  },
- "ecd8460ce64a": {
-  "en": "Google Search campaigns with Tag Manager conversion tracking, aimed at high-intent local searches, plus a plugin that sends booked-job values back to Google Ads. Between 3 July and 24 November 2026 the lead system logged 203 enquiries and 59 booked jobs worth £7,980, counting every source of enquiries, not only ads.",
+ "8a345ddd7a96": {
+  "en": "Google Search campaigns with Tag Manager conversion tracking, aimed at high-intent local searches, plus a plugin that sends booked-job values back to Google Ads. Between 3 July and 24 November 2026 the lead system recorded 202 enquiries and 59 completed and paid jobs worth £7,980. Phone and WhatsApp jobs are only partly recorded, so these figures are a minimum.",
   "pages": [
-   "google-ads-management.html"
+   "google-ads-management.html",
+   "google-ads-freelancer.html"
   ]
  },
  "d05913b5d024": {
@@ -2716,7 +2758,8 @@
    "white-label-ppc-for-agencies.html",
    "marketing-for-plumbers.html",
    "hvac-marketing.html",
-   "roofing-marketing.html"
+   "roofing-marketing.html",
+   "google-ads-freelancer.html"
   ]
  },
  "1dd6a17cb403": {
@@ -2730,8 +2773,8 @@
    "white-label-ppc-for-agencies.html"
   ]
  },
- "1e78f8910ab6": {
-  "en": "<t0>Audit first</t0>I review the ad account, the website and the tracking, and find what is costing you money. You get the findings in plain language.",
+ "04dcd93f36e0": {
+  "en": "<t0>Audit first</t0>I review the ad account, the website and the tracking against my <t1>Google Ads audit checklist</t1>, and find what is costing you money. You get the findings in plain language.",
   "pages": [
    "google-ads-management.html"
   ]
@@ -2746,7 +2789,8 @@
   "en": "<t0>Run and optimise</t0>I manage the campaigns ongoing, cut what is not working, and send a short update every week.",
   "pages": [
    "google-ads-management.html",
-   "meta-ads-management.html"
+   "meta-ads-management.html",
+   "google-ads-freelancer.html"
   ]
  },
  "f07ac22a9e93": {
@@ -2770,13 +2814,16 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "google-ads-freelancer.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "e0c3f9cc3e9e": {
   "en": "Want to know what your Google Ads account is wasting?",
   "pages": [
-   "google-ads-management.html"
+   "google-ads-management.html",
+   "google-ads-freelancer.html"
   ]
  },
  "42e8e486b2b4": {
@@ -2786,13 +2833,15 @@
    "ecommerce-ppc-management.html",
    "conversion-tracking-setup.html",
    "blog/google-ads-account-audit-lead-generation.html",
-   "blog/google-ads-offline-conversions-booked-jobs.html"
+   "blog/google-ads-offline-conversions-booked-jobs.html",
+   "google-ads-freelancer.html"
   ]
  },
  "c2256c97bafa": {
   "en": "<t0>Book my free Google Ads audit &rarr;</t0>",
   "pages": [
-   "google-ads-management.html"
+   "google-ads-management.html",
+   "google-ads-freelancer.html"
   ]
  },
  "917df91e1730": {
@@ -2812,11 +2861,12 @@
    "hvac-marketing.html",
    "roofing-marketing.html",
    "med-spa-marketing.html",
-   "meta-ads-for-shopify-brands.html"
+   "meta-ads-for-shopify-brands.html",
+   "google-ads-freelancer.html"
   ]
  },
- "fec1ff6de45c": {
-  "en": "<t0>Google Ads for dentists<t1>Campaigns by treatment, tracked to patient enquiries.</t1></t0> <t2>How much Google Ads cost a local service business<t3>Real bid data for local trades in the UK and US.</t3></t2> <t4>Smile Line Dental case study<t5>Google Ads rebuild and conversion tracking for a dental clinic.</t5></t4> <t6>Mr Expert Carpet Cleaning case study<t7>Full digital build for a UK service business in Slough. Ongoing.</t7></t6> <t8>Google Ads Account Audit Checklist for Lead Generation<t9>Six checks in order, from a dental clinic account rebuild.</t9></t8> <t10>Google Ads Offline Conversions for Lead-Gen Businesses<t11>Telling Google Ads which leads became booked jobs.</t11></t10> <t12>Google Ads Call Tracking for Local Service Businesses<t13>How to count the calls that turn into jobs.</t13></t12> <t14>Meta Ads management<t15>Another way I can help.</t15></t14> <t16>Ecommerce PPC management<t17>Another way I can help.</t17></t16> <t18>Local SEO services<t19>Another way I can help.</t19></t18> <t20>Conversion tracking setup<t21>Another way I can help.</t21></t20> <t22>PPC and tracking for agencies<t23>Another way I can help.</t23></t22>",
+ "af41e266ba45": {
+  "en": "<t0>Hire a Google Ads freelancer<t1>What you get when I run your account.</t1></t0> <t2>Google Ads for dentists<t3>Campaigns by treatment, tracked to patient enquiries.</t3></t2> <t4>How much Google Ads cost a local service business<t5>Real bid data for local trades in the UK and US.</t5></t4> <t6>Smile Line Dental case study<t7>Google Ads rebuild and conversion tracking for a dental clinic.</t7></t6> <t8>Mr Expert Carpet Cleaning case study<t9>Full digital build for a UK service business in Slough. Ongoing.</t9></t8> <t10>Google Ads Account Audit Checklist for Lead Generation<t11>Six checks in order, from a dental clinic account rebuild.</t11></t10> <t12>Google Ads Offline Conversions for Lead-Gen Businesses<t13>Telling Google Ads which leads became booked jobs.</t13></t12> <t14>Google Ads Call Tracking for Local Service Businesses<t15>How to count the calls that turn into jobs.</t15></t14> <t16>Meta Ads management<t17>Another way I can help.</t17></t16> <t18>Ecommerce PPC management<t19>Another way I can help.</t19></t18> <t20>Local SEO services<t21>Another way I can help.</t21></t20> <t22>Conversion tracking setup<t23>Another way I can help.</t23></t22> <t24>PPC and tracking for agencies<t25>Another way I can help.</t25></t24>",
   "pages": [
    "google-ads-management.html"
   ]
@@ -2835,7 +2885,8 @@
    "hvac-marketing.html",
    "roofing-marketing.html",
    "med-spa-marketing.html",
-   "meta-ads-for-shopify-brands.html"
+   "meta-ads-for-shopify-brands.html",
+   "google-ads-freelancer.html"
   ]
  },
  "2d20e0150078": {
@@ -2852,7 +2903,8 @@
    "hvac-marketing.html",
    "roofing-marketing.html",
    "med-spa-marketing.html",
-   "meta-ads-for-shopify-brands.html"
+   "meta-ads-for-shopify-brands.html",
+   "google-ads-freelancer.html"
   ]
  },
  "ec2bf318a2bd": {
@@ -3531,8 +3583,8 @@
    "local-seo-services.html"
   ]
  },
- "b8e01cd4b1b3": {
-  "en": "I also created a page for each service, from carpet and sofa cleaning to rugs and end of tenancy, and a carpet cleaning page for each of 31 towns around Slough. Between 3 July and 24 November 2026 the lead system logged 203 enquiries and 59 booked jobs worth £7,980, counting every source of enquiries, not only ads. I do not quote ranking positions, because they change from search to search and place to place.",
+ "9f6aa14825ec": {
+  "en": "I also created a page for each service, from carpet and sofa cleaning to rugs and end of tenancy, and a carpet cleaning page for each of 31 towns around Slough. Between 3 July and 24 November 2026 the lead system recorded 202 enquiries and 59 completed and paid jobs worth £7,980. Phone and WhatsApp jobs are only partly recorded, so these figures are a minimum. I do not quote ranking positions, because they change from search to search and place to place.",
   "pages": [
    "local-seo-services.html"
   ]
@@ -3737,8 +3789,8 @@
    "conversion-tracking-setup.html"
   ]
  },
- "85bed8fa5ce6": {
-  "en": "A standard Tag Manager container, a server-side container, the Conversions API routed through it, GA4 and Microsoft Clarity, plus a plugin I wrote that sends the real job value back to Google Ads. Between 3 July and 24 November 2026 the lead system logged 203 enquiries and 59 booked jobs worth £7,980, counting every source of enquiries, not only ads.",
+ "886878e6c533": {
+  "en": "A standard Tag Manager container, a server-side container, the Conversions API routed through it, GA4 and Microsoft Clarity, plus a plugin I wrote that sends the real job value back to Google Ads. Between 3 July and 24 November 2026 the lead system recorded 202 enquiries and 59 completed and paid jobs worth £7,980. Phone and WhatsApp jobs are only partly recorded, so these figures are a minimum.",
   "pages": [
    "conversion-tracking-setup.html"
   ]
@@ -4717,7 +4769,6 @@
    "alphamart.html",
    "the-body-essential.html",
    "smile-line-dental.html",
-   "mr-expert-carpet-cleaning.html",
    "brizaa.html"
   ]
  },
@@ -5208,8 +5259,8 @@
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "d04000c5495e": {
-  "en": "Full digital build for a carpet cleaner in Slough: website, Google Ads, Google Business Profile and tracking. 203 enquiries and 59 booked jobs logged in under five months.",
+ "327a7d807a52": {
+  "en": "Website, Google Ads, Google Business Profile and lead tracking for a Slough carpet cleaner: 202 enquiries and 59 completed and paid jobs recorded, 3 Jul to 24 Nov 2026.",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
@@ -5244,14 +5295,14 @@
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "44bdf9095bfc": {
-  "en": "Google rating, 50 reviews",
+ "4ee5e1ad6987": {
+  "en": "Google rating, 250+ reviews",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "b8bd36bfe09b": {
-  "en": "3 July to 24 November 2026. Every source of enquiries, not only ads.",
+ "2decc8bb227e": {
+  "en": "3 July to 24 November 2026, as recorded in the lead system. Phone and WhatsApp jobs are only partly recorded.",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
@@ -5280,8 +5331,8 @@
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "04b6ea635efe": {
-  "en": "<t0>Full website rebuild on WordPress + Elementor</t0>: mobile-first design, fast load times, clear CTAs on every page, trust signals (reviews, certifications, before/after photos), and a logical service structure",
+ "703bbfb955e1": {
+  "en": "<t0>WordPress website</t0>, first built with Elementor, then rebuilt in November 2026 as a lightweight theme without a page builder (112 pages): mobile-first, a clear call to action on every page, Google reviews shown on the page, and a logical service structure",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
@@ -5346,14 +5397,14 @@
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "3c75d0485107": {
-  "en": "59 booked jobs",
+ "f0b48e39ab87": {
+  "en": "59 completed and paid jobs",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "68f324cc7a97": {
-  "en": "Between 3 July and 24 November 2026 the lead system logged 203 enquiries, and 59 of them were booked in as jobs worth £7,980, an average of £135 a job. The figures cover every source of enquiries, not only ads. The Google Business Profile I look after holds a 5.0 rating from 50 reviews. This is an ongoing project.",
+ "fc6f873f5db4": {
+  "en": "Between 3 July and 24 November 2026, the lead system I built for Mr Expert Carpet Cleaning in Slough recorded 202 enquiries and 59 completed and paid jobs, worth £7,980 (an average of £135 a job). Website forms are recorded automatically. Phone and WhatsApp jobs are typed in by the business, so some enquiries and jobs are not included, and the figures do not show every source. The Google Business Profile I look after is rated 5.0 from 250+ Google reviews (December 2026). This is an ongoing project.",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
@@ -5472,26 +5523,8 @@
    "mr-expert-carpet-cleaning.html"
   ]
  },
- "3445ece2c7e9": {
-  "en": "<t0>LeadBridge (custom plugin)</t0> <t1>WordPress</t1> <t2>Elementor</t2> <t3>Google Tag Manager</t3> <t4>GTM Server-Side Container</t4> <t5>Facebook CAPI</t5> <t6>GA4</t6> <t7>Microsoft Clarity</t7> <t8>Google Business Profile</t8> <t9>Google Search Console</t9> <t10>Google Ads</t10> <t11>Local SEO</t11> <t12>Unified Client Dashboard</t12>",
-  "pages": [
-   "mr-expert-carpet-cleaning.html"
-  ]
- },
- "9eff394514fc": {
-  "en": "Mr Expert Website",
-  "pages": [
-   "mr-expert-carpet-cleaning.html"
-  ]
- },
- "2b9a9166fb6b": {
-  "en": "Mr Expert GA4",
-  "pages": [
-   "mr-expert-carpet-cleaning.html"
-  ]
- },
- "20a443baf398": {
-  "en": "Mr Expert SEO",
+ "a04bc70fba4e": {
+  "en": "<t0>LeadBridge (custom plugin)</t0> <t1>WordPress</t1> <t2>Google Tag Manager</t2> <t3>GTM Server-Side Container</t3> <t4>Facebook CAPI</t4> <t5>GA4</t5> <t6>Microsoft Clarity</t6> <t7>Google Business Profile</t7> <t8>Google Search Console</t8> <t9>Google Ads</t9> <t10>Local SEO</t10> <t11>Unified Client Dashboard</t11>",
   "pages": [
    "mr-expert-carpet-cleaning.html"
   ]
@@ -6604,7 +6637,8 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "3df51362a77e": {
@@ -6615,6 +6649,25 @@
  },
  "12899bd71a68": {
   "en": "Most articles about broken conversion tracking are written by software companies selling the fix. These are written from inside actual ad accounts, with the numbers, the dates, and the parts I couldn't explain.",
+  "pages": [
+   "blog/"
+  ]
+ },
+ "953943599e18": {
+  "en": "<t0>14 Dec 2026</t0><t1>Local Service</t1><t2>8 min read</t2>",
+  "pages": [
+   "blog/"
+  ]
+ },
+ "e703128d7624": {
+  "en": "Local Services Ads: What They Are, Costs and How They Work",
+  "pages": [
+   "blog/",
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "d914585bce9c": {
+  "en": "Pay per lead, Google Guaranteed and Screened badges, who is eligible, and how to set them up.",
   "pages": [
    "blog/"
   ]
@@ -6989,7 +7042,8 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "22df683a61ba": {
@@ -7054,7 +7108,8 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "8cd6ac24b1e8": {
@@ -7096,6 +7151,12 @@
  },
  "07c25361904b": {
   "en": "But &ldquo;running both&rdquo; means Meta now receives two reports of every purchase, and the only thing stopping it counting each one twice is a shared identifier. Get that identifier wrong in one direction and your revenue doubles on paper. Get it wrong in the other and your revenue quietly halves.",
+  "pages": [
+   "blog/capi-duplicate-purchase-events-deduplication.html"
+  ]
+ },
+ "50738eff7896": {
+  "en": "Inflated purchase counts are the costly kind of tracking error, because they pull budget toward campaigns that look better than they are. If yours look too good, check whether your <t0>Meta pixel is reporting purchases that never happened</t0>.",
   "pages": [
    "blog/capi-duplicate-purchase-events-deduplication.html"
   ]
@@ -7432,7 +7493,8 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "4a93f65922ac": {
@@ -7460,7 +7522,32 @@
    "blog/google-ads-cost-local-service-business.html",
    "blog/local-services-ads-vs-google-ads.html",
    "blog/how-to-get-more-plumbing-leads.html",
-   "blog/google-ads-freelancer-vs-agency.html"
+   "blog/google-ads-freelancer-vs-agency.html",
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "896e3610da1a": {
+  "en": "Google Ads Audit Checklist for Lead Gen: 6 Checks in Order",
+  "pages": [
+   "blog/google-ads-account-audit-lead-generation.html"
+  ]
+ },
+ "2cf316427430": {
+  "en": "A Google Ads audit checklist for accounts that run on calls and forms: six checks in order, from conversion tracking to search terms, from a real rebuild.",
+  "pages": [
+   "blog/google-ads-account-audit-lead-generation.html"
+  ]
+ },
+ "d0d2ce3d6586": {
+  "en": "What should a Google Ads audit checklist include?",
+  "pages": [
+   "blog/google-ads-account-audit-lead-generation.html"
+  ]
+ },
+ "02327ed64855": {
+  "en": "A Google Ads audit checklist should start upstream with verification, network settings, location targeting, negative keywords and conversion tracking, because bids and ad copy cannot fix an account that spends in the wrong places or records nothing. Only once those pass should it move on to bidding, ad copy and landing pages.",
+  "pages": [
+   "blog/google-ads-account-audit-lead-generation.html"
   ]
  },
  "27ae9bc21ad7": {
@@ -7537,6 +7624,48 @@
  },
  "6782b1b442e0": {
   "en": "Most Google Ads audit checklists start with bids and ad copy. For a lead-generation business I start further upstream, because bids and copy cannot repair an account that shows ads in the wrong place, to the wrong searches, with no record of what happened next.",
+  "pages": [
+   "blog/google-ads-account-audit-lead-generation.html"
+  ]
+ },
+ "aa2b5dbbc425": {
+  "en": "The checklist at a glance",
+  "pages": [
+   "blog/google-ads-account-audit-lead-generation.html"
+  ]
+ },
+ "ebf0c51854a2": {
+  "en": "<t0>Verification</t0>No advertiser verification notice is open in the account.",
+  "pages": [
+   "blog/google-ads-account-audit-lead-generation.html"
+  ]
+ },
+ "85f5dd83301b": {
+  "en": "<t0>Networks</t0>Every Search campaign has the Display Network switched off.",
+  "pages": [
+   "blog/google-ads-account-audit-lead-generation.html"
+  ]
+ },
+ "c601ba121bff": {
+  "en": "<t0>Locations</t0>Each campaign targets only the areas you serve, set to people in or regularly in those places.",
+  "pages": [
+   "blog/google-ads-account-audit-lead-generation.html"
+  ]
+ },
+ "3df76f6506df": {
+  "en": "<t0>Negative keywords</t0>The last 30 days of search terms are reviewed and irrelevant ones added as negatives.",
+  "pages": [
+   "blog/google-ads-account-audit-lead-generation.html"
+  ]
+ },
+ "49a6c695ba91": {
+  "en": "<t0>Conversions</t0>Form submissions and calls are primary conversion actions, and both fire when you test them.",
+  "pages": [
+   "blog/google-ads-account-audit-lead-generation.html"
+  ]
+ },
+ "5ed4350d8779": {
+  "en": "<t0>Structure</t0>Each ad group covers one service, and its ads and landing page match that service.",
   "pages": [
    "blog/google-ads-account-audit-lead-generation.html"
   ]
@@ -7758,7 +7887,8 @@
   "pages": [
    "blog/google-ads-call-tracking-local-business.html",
    "blog/local-services-ads-vs-google-ads.html",
-   "blog/how-to-get-more-plumbing-leads.html"
+   "blog/how-to-get-more-plumbing-leads.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "d1549a62e3df": {
@@ -8119,6 +8249,18 @@
  },
  "9b6b637a9780": {
   "en": "Google Ads conversion tracking",
+  "pages": [
+   "blog/google-ads-conversion-tracking-not-working.html"
+  ]
+ },
+ "fd1ee4880684": {
+  "en": "Why does Google Ads get clicks but no conversions?",
+  "pages": [
+   "blog/google-ads-conversion-tracking-not-working.html"
+  ]
+ },
+ "d1b406e1d0d7": {
+  "en": "When Google Ads shows clicks but no conversions, the tracking is usually at fault before the ads are: the tag is missing from the confirmation page, carries the wrong label, is blocked by consent settings, or records into an action excluded from the Conversions column. Recent days can also look empty because Google Ads credits each conversion to the date of the click.",
   "pages": [
    "blog/google-ads-conversion-tracking-not-working.html"
   ]
@@ -8547,8 +8689,8 @@
    "blog/local-seo-service-pages-service-business.html"
   ]
  },
- "3f819d46a966": {
-  "en": "Mr Expert is an ongoing project. Between 3 July and 24 November 2026 its lead system logged 203 enquiries and 59 booked jobs worth £7,980 from every source, but I am not quoting a change in cost per lead or bidding performance from offline conversions alone. This article describes how the method works and why I built it.",
+ "5e2fa390e1e1": {
+  "en": "Mr Expert is an ongoing project. Between 3 July and 24 November 2026 its lead system recorded 202 enquiries and 59 completed and paid jobs worth £7,980, but I am not quoting a change in cost per lead or bidding performance from offline conversions alone. This article describes how the method works and why I built it.",
   "pages": [
    "blog/google-ads-offline-conversions-booked-jobs.html"
   ]
@@ -8715,8 +8857,8 @@
    "blog/local-seo-service-pages-service-business.html"
   ]
  },
- "b6a5d19303e8": {
-  "en": "Mr Expert is an ongoing project. Between 3 July and 24 November 2026 its lead system logged 203 enquiries from every source, but I am not quoting ranking numbers, because they change from search to search and place to place. This article describes the structure I used and the reasoning behind it.",
+ "14eff1a96e15": {
+  "en": "Mr Expert is an ongoing project. Between 3 July and 24 November 2026 its lead system recorded 202 enquiries, but I am not quoting ranking numbers, because they change from search to search and place to place. This article describes the structure I used and the reasoning behind it.",
   "pages": [
    "blog/local-seo-service-pages-service-business.html"
   ]
@@ -14043,8 +14185,8 @@
    "blog/google-ads-freelancer-vs-agency.html"
   ]
  },
- "c5550288be38": {
-  "en": "<t0>Local Services Ads vs Google Ads<t1>Billing, control and when to use each.</t1></t0> <t2>Google Ads Account Audit Checklist for Lead Generation<t3>Six checks for an account that lives on calls and forms.</t3></t2> <t4>Google Ads Call Tracking for Local Service Businesses<t5>How to count the calls that turn into jobs.</t5></t4> <t6>Google Ads Freelancer vs Agency<t7>How to choose, and what to ask either one.</t7></t6>",
+ "1bc9b5e9b517": {
+  "en": "<t0>Google Ads for Contractors<t1>US click estimates for ten contractor trades (in English).</t1></t0> <t2>Local Services Ads explained<t3>Pay per lead, badges, eligibility and setup.</t3></t2> <t4>Local Services Ads vs Google Ads<t5>Billing, control and when to use each.</t5></t4> <t6>Google Ads Account Audit Checklist for Lead Generation<t7>Six checks for an account that lives on calls and forms.</t7></t6> <t8>Google Ads Call Tracking for Local Service Businesses<t9>How to count the calls that turn into jobs.</t9></t8> <t10>Google Ads Freelancer vs Agency<t11>How to choose, and what to ask either one.</t11></t10>",
   "pages": [
    "blog/google-ads-cost-local-service-business.html"
   ]
@@ -14057,6 +14199,18 @@
  },
  "cbaa9e030449": {
   "en": "Local Services Ads vs Google Ads",
+  "pages": [
+   "blog/local-services-ads-vs-google-ads.html"
+  ]
+ },
+ "0d117cdbfc08": {
+  "en": "How do you advertise locally on Google?",
+  "pages": [
+   "blog/local-services-ads-vs-google-ads.html"
+  ]
+ },
+ "307a66e87eb3": {
+  "en": "You can advertise locally on Google in two main ways: Local Services Ads, where you pay per lead and Google can show a verification badge, or Google Ads Search campaigns, where you pay per click and choose your own keywords, areas and landing pages. Which one suits you depends on your category, your budget and how much control you want.",
   "pages": [
    "blog/local-services-ads-vs-google-ads.html"
   ]
@@ -14076,13 +14230,15 @@
  "2be574a405e3": {
   "en": "Do I need a website for Local Services Ads?",
   "pages": [
-   "blog/local-services-ads-vs-google-ads.html"
+   "blog/local-services-ads-vs-google-ads.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "c10b0d132565": {
   "en": "No. Google says leads can be managed directly without a website. A website still helps, because many customers check a business before calling.",
   "pages": [
-   "blog/local-services-ads-vs-google-ads.html"
+   "blog/local-services-ads-vs-google-ads.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "926f605a666c": {
@@ -14100,7 +14256,8 @@
  "8e7c2a230b7a": {
   "en": "Are Local Services Ads available in my country?",
   "pages": [
-   "blog/local-services-ads-vs-google-ads.html"
+   "blog/local-services-ads-vs-google-ads.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "13ad33f6404c": {
@@ -14137,6 +14294,12 @@
  },
  "94aac907d112": {
   "en": "I've set up the account and I run Local Services Ads for a UK carpet cleaning company, alongside its Google Ads. The comparison below uses Google's own documentation for the facts and that hands-on work for the practical view.",
+  "pages": [
+   "blog/local-services-ads-vs-google-ads.html"
+  ]
+ },
+ "66c807549aa3": {
+  "en": "For a full explainer of the pay-per-lead format, read <t0>what Local Services Ads are and how they work</t0>.",
   "pages": [
    "blog/local-services-ads-vs-google-ads.html"
   ]
@@ -14348,13 +14511,15 @@
  "5d3ab9c4cf69": {
   "en": "<t0>Moving into Google Ads</t0>",
   "pages": [
-   "blog/local-services-ads-vs-google-ads.html"
+   "blog/local-services-ads-vs-google-ads.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "786f727ed857": {
   "en": "Google is moving Local Services Ads into Google Ads as Performance Max campaigns with pay-per-lead goals. The first phase began in August 2026 for select US advertisers, and accounts outside the US follow in 2027. Google says you still pay per valid lead and ads stay on Search and Maps, but past performance reports won't carry over, so save them before migrating.",
   "pages": [
-   "blog/local-services-ads-vs-google-ads.html"
+   "blog/local-services-ads-vs-google-ads.html",
+   "blog/what-are-local-services-ads.html"
   ]
  },
  "4d0e38224ed7": {
@@ -14681,6 +14846,18 @@
    "blog/google-ads-freelancer-vs-agency.html"
   ]
  },
+ "ec3f96268f9e": {
+  "en": "How do you find a good Google Ads freelancer?",
+  "pages": [
+   "blog/google-ads-freelancer-vs-agency.html"
+  ]
+ },
+ "7ea4d2b7b8a1": {
+  "en": "Look for a Google Ads freelancer who works inside an account you own, counts real calls and enquiries as conversions, and can show a similar account and what they changed. Ask for a short audit of your account before you hire, because it shows quickly whether they understand your business.",
+  "pages": [
+   "blog/google-ads-freelancer-vs-agency.html"
+  ]
+ },
  "5bb2500cf03a": {
   "en": "Is a Google Ads freelancer cheaper than an agency?",
   "pages": [
@@ -14993,8 +15170,8 @@
    "blog/google-ads-freelancer-vs-agency.html"
   ]
  },
- "12c4f6990550": {
-  "en": "On Google Ads, you keep ownership of the account. My experience covers <t0>a dental clinic</t0>, <t1>a UK carpet cleaning company</t1> and <t2>Shopify brands</t2>. If you need creative, video and ads produced under one roof, an agency may suit you better, and I'll tell you that.",
+ "f6d4333b0504": {
+  "en": "I work as a <t0>Google Ads freelancer</t0>, and you keep ownership of the account. My experience covers <t1>a dental clinic</t1>, <t2>a UK carpet cleaning company</t2> and <t3>Shopify brands</t3>. If you need creative, video and ads produced under one roof, an agency may suit you better, and I'll tell you that.",
   "pages": [
    "blog/google-ads-freelancer-vs-agency.html"
   ]
@@ -15011,10 +15188,610 @@
    "blog/google-ads-freelancer-vs-agency.html"
   ]
  },
- "11d5d1520b80": {
-  "en": "<t0>Google Ads management<t1>Search campaigns with call and form tracking.</t1></t0> <t2>Google Ads Account Audit Checklist for Lead Generation<t3>Six checks for an account that lives on calls and forms.</t3></t2> <t4>Local Services Ads vs Google Ads<t5>Billing, control and when to use each.</t5></t4> <t6>Google Ads Conversion Tracking Not Working<t7>Why a working tag can still report nothing for weeks.</t7></t6>",
+ "5a9b301fc4ba": {
+  "en": "<t0>Hire a Google Ads freelancer<t1>How I run accounts, with every lead tracked to the keyword.</t1></t0> <t2>Google Ads management<t3>Search campaigns with call and form tracking.</t3></t2> <t4>Google Ads Account Audit Checklist for Lead Generation<t5>Six checks for an account that lives on calls and forms.</t5></t4> <t6>Local Services Ads vs Google Ads<t7>Billing, control and when to use each.</t7></t6> <t8>Google Ads Conversion Tracking Not Working<t9>Why a working tag can still report nothing for weeks.</t9></t8>",
   "pages": [
    "blog/google-ads-freelancer-vs-agency.html"
+  ]
+ },
+ "8cb9838d22c6": {
+  "en": "Google Ads Freelancer for UK &amp; US Local Businesses | Kamran",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "4254f333dc73": {
+  "en": "Hire a Google Ads freelancer who tracks every call and form back to its keyword, so you see which clicks become booked jobs. Free 15-minute account audit.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "745eb10805bb": {
+  "en": "Google Ads Freelancer for UK & US Local Businesses | Kamran",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "db240ce2f722": {
+  "en": "Google Ads freelancer",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "b149627b3aab": {
+  "en": "Google Ads freelancer for small businesses in the UK, US, Canada and Australia: account builds and management with calls and forms tracked back to the keyword.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "5cbd58404686": {
+  "en": "Services",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "ac1a7583aa09": {
+  "en": "How much does a Google Ads freelancer cost?",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "8f4dea098b19": {
+  "en": "Do I keep ownership of my Google Ads account?",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "b826abce0090": {
+  "en": "Yes. The account stays in your name and under your control, and I work inside it with admin or analyst access. You can remove my access at any time.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "8d2f6463d0a8": {
+  "en": "How quickly can you start?",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "2bee646945b9": {
+  "en": "Usually within 24 to 48 hours once access to your ad accounts and website is in place, which I will guide you through.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "92aacf15700a": {
+  "en": "Are you Google certified?",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "2cb665a0e4f6": {
+  "en": "Yes. I am Google-certified in Search Ads and measurement.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "c3c8862d21f1": {
+  "en": "<t0>Home</t0> &nbsp;/&nbsp; <t1>Services</t1> &nbsp;/&nbsp; Google Ads freelancer",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "78c35b6dd092": {
+  "en": "A Google Ads freelancer who tracks every lead back to the keyword",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "25395992d603": {
+  "en": "<t0>Kamran Arshad</t0><t1>Updated <t2>14 Dec 2026</t2></t1>",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "59874cf25869": {
+  "en": "When you hire me as your Google Ads freelancer, I build and run your account with every phone call and form submission tracked back to the keyword that produced it. You speak to me directly over WhatsApp or email.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "f51b2c80cf30": {
+  "en": "Before you commit to anything, I run a free 15-minute audit of your account and tell you what is costing you money. If it makes sense to work together, I quote after that.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "a0548cc1268c": {
+  "en": "What a Google Ads freelancer should do for you",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "fa99846bced0": {
+  "en": "Most small businesses do not need more clicks. They need to know which clicks turn into enquiries and booked jobs. That is the standard I work to, and it comes down to five things.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "105d55d7954f": {
+  "en": "An account you own",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "e77aeda233fe": {
+  "en": "The Google Ads account stays in your name. I work inside it with admin or analyst access, so your campaigns, history and data remain yours if we ever stop working together.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "59c0d28936c2": {
+  "en": "I set up conversion tracking through Google Tag Manager for form submissions and click-to-call, then import those actions into Google Ads. Bidding can then optimise toward enquiries instead of clicks, and you can see which keyword produced each one.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "8cc0e0215519": {
+  "en": "Search term and negative keyword reviews",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "f22926bbbc92": {
+  "en": "I go through the search terms that actually triggered your ads and add negative keywords for searches with no buying intent, so your budget stays on people who are looking for what you sell.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "3d5ed53b0f72": {
+  "en": "A plain-language update every week",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "df3779db43a2": {
+  "en": "A short message on what changed, what the numbers say and what I will do next. No dashboards full of jargon to decode.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "e555af43b985": {
+  "en": "Booked jobs fed back to Google Ads",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "e5cee89779e2": {
+  "en": "Where it makes sense, I import booked jobs back into Google Ads as offline conversions, so the account learns from real work won rather than from enquiries alone.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "826cdca04945": {
+  "en": "This applies whether you run a clinic, a cleaning company, a trade or another local service. If people search Google when they need you, the account should show you exactly which of those searches turned into a call, a form or a job, and I build it so that it does.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "e171a879de11": {
+  "en": "Google Ads freelancer or agency?",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "bff32deeab0e": {
+  "en": "An agency can bring more people and more services under one roof. A freelancer gives you a direct line to the person who actually works in your account, with fewer hand-offs. If you want one person who knows your account in detail and answers you directly, a freelancer is usually the simpler fit. If you need many channels managed at once, an agency may suit you better. Which one suits you depends on your size and what you need, and I have set out both sides honestly in <t0>Google Ads freelancer vs agency</t0>.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "c882f2a7e154": {
+  "en": "For Mr Expert I also set up and run Local Services Ads alongside the Search campaigns.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "44c5f7de0406": {
+  "en": "How I work as your Google Ads freelancer",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "79f5c9c47686": {
+  "en": "<t0>Audit first</t0>I review the ad account, the website and the tracking against my <t1>Google Ads audit checklist</t1>, and find what is costing you money. You get the findings in plain language, free.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "996d820c844e": {
+  "en": "<t0>Build and fix</t0>I restructure the account, fix targeting and wire in tracking so every call and form is measurable and tied to a keyword.",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "15533a65252c": {
+  "en": "<t0>Google Ads management<t1>What the service covers, from tracking to weekly updates.</t1></t0> <t2>Google Ads freelancer vs agency<t3>An honest look at which suits a small business.</t3></t2> <t4>Google Ads Account Audit Checklist for Lead Generation<t5>Six checks in order, from a dental clinic account rebuild.</t5></t4> <t6>Local Services Ads vs Google Ads<t7>How the two compare for local service businesses.</t7></t6> <t8>Mr Expert Carpet Cleaning case study<t9>Full digital build for a UK service business in Slough. Ongoing.</t9></t8> <t10>Smile Line Dental case study<t11>Google Ads rebuild and conversion tracking for a dental clinic.</t11></t10>",
+  "pages": [
+   "google-ads-freelancer.html"
+  ]
+ },
+ "f2dd14b98d5d": {
+  "en": "Google Local Services Ads explained: pay per lead, Google Guaranteed and Screened badges, who is eligible, how leads are charged, and how to get started.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "be56c03de72d": {
+  "en": "What Are Local Services Ads",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "91b3f2e49be3": {
+  "en": "Are Local Services Ads worth it?",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "74cfd75d94bf": {
+  "en": "They can be, if you are in an eligible category and can answer calls and messages quickly. You pay per lead rather than per click, so the fair test is the cost per booked job, not the cost per lead. Track every lead to a job before you judge them.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "6c9510058f6d": {
+  "en": "How do I dispute a lead?",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "456b4c9ec936": {
+  "en": "Open the lead in your Local Services Ads account and use the option to dispute it, giving the reason, for example spam, the wrong service or a customer outside your area. Google reviews it and credits the lead if it agrees the lead was not valid. Check Google's help page for the current rules and time limits.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "bcd6b67a64c4": {
+  "en": "It depends on your country and category. Google offers them in the US, Canada and a group of European countries, mostly for home services, and the categories differ by country. Google's sign-up flow shows whether your business is eligible.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "bba2af8a8c18": {
+  "en": "What is the difference between Google Guaranteed and Google Screened?",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "6c584d845ddb": {
+  "en": "Google Guaranteed is the badge for home service businesses and Google Screened is the badge for professional services such as lawyers and financial planners. Both mean Google has run checks on the business. What the checks cover varies by country and category.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "3aab908cf5c2": {
+  "en": "Local Services Ads: what they are and how they work",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "47249f7efd1e": {
+  "en": "<t0>Kamran Arshad</t0><t1>14 Dec 2026</t1><t2>8 min read</t2>",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "946530f096a9": {
+  "en": "Local Services Ads are Google's pay-per-lead ad format for local service businesses. They appear at the top of Google Search and Maps, often with a Google verification badge, and you pay when a customer contacts you, not when someone clicks.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "adb84df7cea7": {
+  "en": "They suit businesses that win work from phone calls, messages and bookings, such as plumbers, electricians, cleaners and, in some countries, lawyers and financial planners.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "d5bfbdbc20d0": {
+  "en": "I've set up the account and I run Local Services Ads for a <t0>UK carpet cleaning company</t0>, alongside its Google Ads, since autumn 2026. This guide uses Google's own documentation for the facts and that hands-on work for the practical view. I'm not publishing that account's lead costs or results.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "568face5c9c3": {
+  "en": "How Local Services Ads work",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "99d44def28eb": {
+  "en": "A customer searches for a service near them, for example a carpet cleaner or a plumber. Google can show a block of Local Services Ads above the normal Google Ads and the organic results. Each listing shows the business name, its star rating, the number of reviews, its opening hours and, if it has passed Google's checks, a verification badge.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "d4fa51279e76": {
+  "en": "The customer can call, send a message or, where the category supports it, book a time. That contact is the lead. You are charged for valid leads, not for people who only look at the ad or click through to your profile.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "9894e280c44f": {
+  "en": "Google doesn't publish an exact formula, but it names the main factors that decide who is shown and in what order:",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "847308c7cecd": {
+  "en": "<t0>Proximity:</t0> how close your business or service area is to the customer.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "a8e96f7de5f9": {
+  "en": "<t0>Reviews and rating:</t0> the number of reviews and the average score.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "9cbb88e517ff": {
+  "en": "<t0>Responsiveness:</t0> how quickly and how often you answer leads.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "1655283a555e": {
+  "en": "<t0>Business hours:</t0> being open, and answering, when the customer searches.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "d7be868acde3": {
+  "en": "<t0>Complaints:</t0> problems reported about the business can lower its visibility.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "ed4e74017b72": {
+  "en": "Most of these are things you control after the ads are live. Missed calls and slow replies cost you ranking as well as the job in front of you.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "93917376ad99": {
+  "en": "Google Guaranteed vs Google Screened",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "77f8305eb203": {
+  "en": "The badge on a Local Services Ads listing depends on the type of business. Google uses two names, and the checks behind them vary by country and category.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "66379230e3a0": {
+  "en": "Google Guaranteed",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "19b6563952da": {
+  "en": "Google Screened",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "f33aa387cbdb": {
+  "en": "Badge shown on",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "da6af4816654": {
+  "en": "Home service businesses",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "725b8646f6ca": {
+  "en": "Professional service businesses",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "5658d5f6d01e": {
+  "en": "Typical categories",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "d34ad7a2e042": {
+  "en": "Plumbers, electricians, cleaners, locksmiths",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "8385e038fa4a": {
+  "en": "Lawyers, financial planners, estate agents",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "b4819e3aeaea": {
+  "en": "What the check covers",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "5e243cb67333": {
+  "en": "Business verification plus background, licence or insurance checks, depending on country and category",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "c9ad1fbc518e": {
+  "en": "Business verification plus checks for the profession, such as licences or credentials, depending on country and category",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "51ca158c1cb8": {
+  "en": "Customer protection",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "2ad91f1a63c2": {
+  "en": "Google Guarantee reimbursement, with limits set by country",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "7619f40ea947": {
+  "en": "Varies by country and category, so check Google&#x27;s help page",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "d7ab203a86b3": {
+  "en": "The Google Guarantee is a reimbursement offered to customers if they are unhappy with work done by a Guaranteed business. It has a lifetime limit per customer that differs by country: Google's help page lists, for example, €1,500 for France. Check your own country's limit on Google's help page rather than relying on a figure from a blog.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "bd0fe21beb2f": {
+  "en": "What Local Services Ads cost",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "4bc921120b86": {
+  "en": "You set a weekly budget, and you pay per lead instead of per click. The price of a lead isn't fixed: it depends on your service category, your area and the level of competition for that job. A lead in a crowded city for an urgent job will usually cost more than the same lead somewhere quieter.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "bc3d01df1f4e": {
+  "en": "You can dispute leads that aren't valid, for example spam, a request for a service you don't offer, or a customer outside your service area. Google reviews each dispute and credits the leads it agrees were not valid. It doesn't credit leads you simply didn't win as a job.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "b67423d07fbf": {
+  "en": "I'm not quoting lead prices here, because they vary too much by country, category and season to be useful. If you want a sense of the wider picture for paid search, I wrote about <t0>how much Google Ads cost a local service business</t0>.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "0bab04617435": {
+  "en": "Which countries and businesses can use Local Services Ads?",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "1637b45bcc11": {
+  "en": "Google offers Local Services Ads in the US and Canada and in a group of European countries that includes the UK, Ireland, France, Germany, Italy, Spain, the Netherlands, Belgium, Austria and Switzerland. It is not a complete list, and Google adds and changes markets over time.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "067c82edb2ad": {
+  "en": "The ads are mostly for home services such as plumbing, electrical work, cleaning and locksmith work. Professional services such as legal and financial advice are offered in fewer places. The categories differ by country, and sometimes by region within a country, so the only reliable check is Google's sign-up flow: enter your business, location and category, and it tells you whether you can advertise.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "e8cd23ad4c53": {
+  "en": "How to set up Local Services Ads",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "a415dd20b43b": {
+  "en": "<t0>Check eligibility</t0>Confirm that your country, service area and category are supported before you plan around the ads.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "0f5cda83cb7c": {
+  "en": "<t0>Create the business profile</t0>Add your business name, phone number, website if you have one, opening hours and the services you offer.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "b631b9017d3d": {
+  "en": "<t0>Complete verification</t0>Google runs business verification and, depending on country and category, background, licence or insurance checks. Some of these take days or weeks, so start early.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "c0a42072ec48": {
+  "en": "<t0>Set service areas and job types</t0>Choose where you work and which jobs you want. Selecting only the jobs you actually want avoids paying for leads you would turn down.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "0baa42fe8e8a": {
+  "en": "<t0>Set a weekly budget</t0>Start with an amount you are comfortable losing while you learn how many leads it produces.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "06dedbbdca8b": {
+  "en": "<t0>Respond fast and ask for reviews</t0>Answer calls and messages quickly, and ask every happy customer for a Google review. Both feed the ranking factors above.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "1a5c37e65787": {
+  "en": "<t0>Track leads by source</t0>Record which leads became booked jobs, so you can compare Local Services Ads with your other channels fairly.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "9ad7508e0466": {
+  "en": "The move into Google Ads",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "86c239734087": {
+  "en": "Local Services Ads or Google Ads?",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "11c07475bcfa": {
+  "en": "They aren't either-or, and many local businesses end up running both. Local Services Ads are simpler and aimed at people ready to call. Google Ads give you more control over searches, areas and landing pages. I compare them in detail in <t0>Local Services Ads vs Google Ads</t0>.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "2223ab5f671f": {
+  "en": "Want Local Services Ads set up and tracked properly?",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "01bf83b5a7c2": {
+  "en": "Send me your website and service area. I'll check your category and eligibility, and tell you how I'd set up the ads and track the leads that become jobs.",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "ebe47cca59d8": {
+  "en": "<t0>Get a free audit &rarr;</t0>",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
+  ]
+ },
+ "92e849b047e7": {
+  "en": "<t0>Local Services Ads vs Google Ads: Which Should You Use?<t1>Billing, control and setup compared.</t1></t0> <t2>How Much Google Ads Cost a Local Service Business<t3>What drives the price of paid search for local work.</t3></t2> <t4>How to Get More Plumbing Leads<t5>Buying leads or generating your own.</t5></t4> <t6>Google Ads freelancer<t7>Help with setup, tracking and management.</t7></t6> <t8>Mr Expert Carpet Cleaning<t9>The UK carpet cleaning company I run ads for.</t9></t8>",
+  "pages": [
+   "blog/what-are-local-services-ads.html"
   ]
  }
 }

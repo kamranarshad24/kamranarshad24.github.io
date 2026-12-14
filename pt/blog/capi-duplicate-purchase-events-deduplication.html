@@ -90,7 +90,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "headline": "Eventos de compra duplicados depois de adicionar a API de Conversões",
   "description": "Rodar o pixel da Meta e a API de Conversões juntos deveria resultar em um único evento desduplicado. Quando isso não acontece, você conta a receita em dobro ou perde metade dela sem perceber. Como a desduplicação realmente funciona e como provar que a sua está funcionando.",
   "datePublished": "2026-08-12",
-  "dateModified": "2026-08-12",
+  "dateModified": "2026-12-14",
   "author": {
     "@type": "Person",
     "name": "Kamran Arshad",
@@ -202,6 +202,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>Instalar a API de Conversões é a decisão certa. O rastreamento pelo navegador perde eventos para bloqueadores de anúncios, prevenção de rastreamento, sessões quebradas e carregamentos de página abandonados, e um envio pelo servidor recupera boa parte deles. Quase todo mundo deveria rodar os dois.</p>
 
     <p>Mas &ldquo;rodar os dois&rdquo; significa que a Meta agora recebe dois avisos de cada compra, e a única coisa que impede que cada uma seja contada duas vezes é um identificador em comum. Erre esse identificador num sentido e sua receita dobra no papel. Erre no outro e sua receita cai pela metade em silêncio.</p>
+
+    <p>Contagens de compras infladas são o erro de rastreamento mais caro, porque puxam o orçamento para campanhas que parecem melhores do que são. Se as suas parecem boas demais, verifique se o seu <a href="/pt/blog/meta-pixel-reporting-fake-purchases.html">pixel da Meta está registrando compras que nunca aconteceram</a>.</p>
 
     <h2>Como a desduplicação realmente funciona</h2>
 

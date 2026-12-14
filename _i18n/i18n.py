@@ -41,10 +41,11 @@ PAGES = [  # English path relative to site root ("" = homepage)
     "med-spa-marketing.html", "meta-ads-for-shopify-brands.html", "blog/google-ads-cost-local-service-business.html",
     "blog/local-services-ads-vs-google-ads.html", "blog/how-to-get-more-plumbing-leads.html",
     "blog/google-ads-freelancer-vs-agency.html",
+    "google-ads-freelancer.html", "blog/what-are-local-services-ads.html",
 ]
 NOINDEX = {"thankyou.html"}
 # English-only pages that are not translated but still belong in the sitemap.
-EXTRA_EN = {"carpet-cleaning-marketing.html": ("2026-10-30", "0.9")}
+EXTRA_EN = {"carpet-cleaning-marketing.html": ("2026-10-30", "0.9"), "blog/google-ads-for-contractors.html": ("2026-12-14", "0.7")}
 # Pages whose content changed: path -> lastmod for every language version.
 UPDATED = {p: "2026-10-30" for p in ("", "blog/", "alphamart.html", "ecommerce-ppc-management.html", "google-ads-management.html",
     "local-seo-services.html", "meta-ads-management.html", "privacy-policy.html", "google-ads-for-dentists.html",
@@ -53,6 +54,10 @@ UPDATED = {p: "2026-10-30" for p in ("", "blog/", "alphamart.html", "ecommerce-p
     "blog/local-services-ads-vs-google-ads.html", "blog/how-to-get-more-plumbing-leads.html",
     "blog/google-ads-freelancer-vs-agency.html")}
 UPDATED[""] = "2026-11-29"  # homepage audit fixes (order, focus, contrast)
+# 14 Dec 2026 SEO audit: direct-answer H2s, titles, internal links, new pages
+UPDATED.update({p: "2026-12-14" for p in ("blog/local-services-ads-vs-google-ads.html", "blog/google-ads-conversion-tracking-not-working.html",
+    "blog/google-ads-freelancer-vs-agency.html", "blog/google-ads-account-audit-lead-generation.html", "blog/capi-duplicate-purchase-events-deduplication.html",
+    "google-ads-management.html", "meta-ads-management.html", "google-ads-freelancer.html", "blog/what-are-local-services-ads.html", "blog/")})
 PAGE_SET = set(PAGES) | {"index.html", "blog/index.html"}
 
 def src_file(p):

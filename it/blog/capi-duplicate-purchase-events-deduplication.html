@@ -90,7 +90,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "headline": "Acquisti duplicati dopo aver aggiunto la Conversions API",
   "description": "Usare insieme pixel Meta e Conversions API dovrebbe portare a un unico evento dopo la deduplicazione. Se non succede, o conta il fatturato due volte o ne perde metà in silenzio. Come funziona davvero la deduplicazione e come dimostrare che la Sua funziona.",
   "datePublished": "2026-08-12",
-  "dateModified": "2026-08-12",
+  "dateModified": "2026-12-14",
   "author": {
     "@type": "Person",
     "name": "Kamran Arshad",
@@ -202,6 +202,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>Installare la Conversions API è la scelta giusta. Il tracciamento nel browser perde eventi per ad blocker, protezione dal tracciamento, sessioni interrotte e pagine abbandonate, e un flusso lato server ne recupera buona parte. Quasi tutti dovrebbero usarli entrambi.</p>
 
     <p>Ma «usarli entrambi» significa che Meta riceve due segnalazioni di ogni acquisto, e l'unica cosa che le impedisce di contarlo due volte è un identificatore condiviso. Se l'identificatore sbaglia in un senso, il fatturato raddoppia sulla carta. Se sbaglia nell'altro, il fatturato si dimezza in silenzio.</p>
+
+    <p>I conteggi di acquisti gonfiati sono l'errore di tracciamento più costoso, perché spostano il budget verso campagne che sembrano migliori di quello che sono. Se le Sue sembrano troppo belle, controlli se il <a href="/it/blog/meta-pixel-reporting-fake-purchases.html">pixel di Meta sta registrando acquisti mai avvenuti</a>.</p>
 
     <h2>Come funziona davvero la deduplicazione</h2>
 

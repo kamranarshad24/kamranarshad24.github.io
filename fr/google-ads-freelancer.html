@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Consent Mode v2 defaults + lead tracking - MUST run before GTM -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+(function(){
+  var c=null; try{c=JSON.parse(localStorage.getItem("ka_consent_v1"));}catch(e){}
+  function def(a,d,region){
+    var o={analytics_storage:a, ad_storage:d, ad_user_data:d, ad_personalization:d,
+      functionality_storage:"granted", security_storage:"granted", wait_for_update:500};
+    if(region) o.region=region;
+    gtag("consent","default",o);
+  }
+  if(c){ def(c.analytics?"granted":"denied", c.ads?"granted":"denied"); }
+  else {
+    // Opt-in only where the law requires it (UK, EEA, Switzerland); opt-out everywhere else.
+    def("denied","denied",["GB","AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","CH"]);
+    def("granted","granted");
+  }
+  // Own visits: open any page with ?internal=1 once per browser (?internal=0 undoes it).
+  try{
+    var m=location.search.match(/[?&]internal=([01])/);
+    if(m){ if(m[1]==="1") localStorage.setItem("ka_internal","1"); else localStorage.removeItem("ka_internal"); }
+    if(localStorage.getItem("ka_internal")==="1") dataLayer.push({traffic_type:"internal"});
+  }catch(e){}
+  // Lead = form accepted by /api/lead and visitor landed on the thank-you page.
+  document.addEventListener("submit",function(e){
+    var f=e.target; if(!f||!/\/api\/lead$/.test(f.action||"")) return;
+    try{sessionStorage.setItem("ka_lead",JSON.stringify({form_name:"free_audit",lead_page:location.pathname,lead_language:document.documentElement.lang||"",ts:Date.now()}));}catch(x){}
+  },true);
+  if(/\/thankyou\.html$/.test(location.pathname)){
+    document.addEventListener("DOMContentLoaded",function(){
+      var l=null; try{l=JSON.parse(sessionStorage.getItem("ka_lead")); sessionStorage.removeItem("ka_lead");}catch(x){}
+      if(l && Date.now()-l.ts < 1800000){
+        dataLayer.push({event:"generate_lead",form_name:l.form_name,lead_page:l.lead_page,lead_language:l.lead_language});
+      }
+    });
+  }
+})();
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5GXJPTNK');</script>
+<!-- End Google Tag Manager -->
+<title>Consultant Google Ads freelance pour TPE locales | Kamran</title>
+<meta name="description" content="Consultant Google Ads freelance : chaque appel et formulaire rattaché à son mot clé, pour savoir quels clics font des clients. Audit gratuit de 15 min.">
+<link rel="canonical" href="https://marketingkamran.com/fr/google-ads-freelancer.html">
+<link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-freelancer.html">
+<link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/google-ads-freelancer.html">
+<link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/google-ads-freelancer.html">
+<link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/google-ads-freelancer.html">
+<link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/google-ads-freelancer.html">
+<link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/google-ads-freelancer.html">
+<link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/google-ads-freelancer.html">
+<link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/google-ads-freelancer.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kamran Arshad">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://marketingkamran.com/fr/google-ads-freelancer.html">
+<meta property="og:title" content="Consultant Google Ads freelance pour TPE locales | Kamran">
+<meta property="og:description" content="Consultant Google Ads freelance : chaque appel et formulaire rattaché à son mot clé, pour savoir quels clics font des clients. Audit gratuit de 15 min.">
+<meta property="og:image" content="https://marketingkamran.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Consultant Google Ads freelance pour TPE locales | Kamran">
+<meta name="twitter:description" content="Consultant Google Ads freelance : chaque appel et formulaire rattaché à son mot clé, pour savoir quels clics font des clients. Audit gratuit de 15 min.">
+<meta name="twitter:image" content="https://marketingkamran.com/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/KA_favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/service.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Consultant Google Ads freelance",
+  "serviceType": "Gestion Google Ads",
+  "description": "Consultant Google Ads freelance pour petites entreprises en France, Belgique, Suisse et au Canada : appels et formulaires rattachés au mot clé.",
+  "url": "https://marketingkamran.com/fr/google-ads-freelancer.html",
+  "provider": {
+    "@type": "ProfessionalService",
+    "name": "Kamran Arshad",
+    "url": "https://marketingkamran.com/fr/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Islamabad",
+      "addressCountry": "PK"
+    }
+  },
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "France"
+    },
+    {
+      "@type": "Country",
+      "name": "Belgium"
+    },
+    {
+      "@type": "Country",
+      "name": "Switzerland"
+    },
+    {
+      "@type": "Country",
+      "name": "Canada"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://marketingkamran.com/fr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Services",
+      "item": "https://marketingkamran.com/fr/#services"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Consultant Google Ads freelance",
+      "item": "https://marketingkamran.com/fr/google-ads-freelancer.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Combien coûte un consultant Google Ads freelance ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Je fais un devis après l'audit gratuit, car le travail dépend de l'état de votre compte. Vous restez propriétaire de votre compte Google Ads et j'y travaille avec un accès administrateur ou analyste."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Est-ce que je reste propriétaire de mon compte Google Ads ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Le compte reste à votre nom et sous votre contrôle, et je travaille dedans avec un accès administrateur ou analyste. Vous pouvez retirer mon accès à tout moment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Travaillez-vous avec des entreprises en France, en Belgique, en Suisse et au Canada ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Je suis basé à Islamabad, au Pakistan, et je travaille à distance. J'accompagne actuellement un client au Royaume-Uni. Je communique par WhatsApp et par e-mail, à l'écrit en français si vous le souhaitez, les appels en anglais, et je réponds en quelques heures pendant mes heures de travail."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "En combien de temps pouvez-vous démarrer ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En général sous 24 à 48 heures, une fois l'accès à vos comptes publicitaires et à votre site en place, et je vous guide pour cela."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Êtes-vous certifié Google ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Je suis certifié Google en publicité sur le Réseau de Recherche et en mesure."
+      }
+    }
+  ]
+}
+</script>
+<style id="lang-sw-css">.lang-sw{position:relative;display:inline-block;font:500 13.5px/1 "Instrument Sans",system-ui,sans-serif;margin-left:14px}.lang-sw summary{list-style:none;cursor:pointer;padding:8px 10px;border:1px solid rgba(11,33,67,.18);border-radius:8px;color:inherit;white-space:nowrap}.lang-sw summary::-webkit-details-marker{display:none}.lang-sw summary:after{content:" \25BE";font-size:11px}.lang-sw ul{position:absolute;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:#fff;border:1px solid #DDE5F0;border-radius:10px;box-shadow:0 12px 32px -12px rgba(8,26,54,.3);z-index:1000;min-width:140px}.lang-sw li a{display:block;padding:8px 10px;border-radius:6px;color:#0B2143;text-decoration:none;font-size:14px}.lang-sw li a:hover,.lang-sw li a[aria-current]{background:#F4F7FB}.nav-links a.nav-item,.topnav a{white-space:nowrap}@media(max-width:860px){.nav-logo img{min-width:110px}.nav-links{gap:10px}.lang-sw{margin-left:0}.lang-sw summary{padding:7px 8px}}@media(max-width:400px){.nav-cta{padding:9px 14px;font-size:13px}.topnav .btn{padding:8px 12px;font-size:13px}}.topbar .brand{white-space:nowrap}@media(max-width:620px){.topnav{gap:8px}}@media(max-width:400px){.topbar .brand{font-size:16px}}@media(max-width:480px){.nav-inner>.nav-back{display:none}}@media(max-width:900px){.results-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}.result-l,.result-n{overflow-wrap:break-word;hyphens:auto}html:not([lang=en]) :is(h1,h2,h3){overflow-wrap:break-word}@media(max-width:480px){html:not([lang=en]) :is(h1,h2,h3){hyphens:auto}}html:not([lang=en]) .cta .btn{white-space:normal;max-width:100%}</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5GXJPTNK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="topbar">
+  <div class="container">
+    <a class="brand" href="/fr/">Kamran Arshad</a>
+    <nav class="topnav" aria-label="Menu principal">
+      <a href="/fr/#services">Services</a> <a href="/fr/#work">Études de cas</a> <a href="/fr/blog/">Guides</a> <a class="btn" href="/fr/#contact">Audit gratuit</a>
+    <details class="lang-sw"><summary aria-label="Language">FR</summary><ul><li><a href="/google-ads-freelancer.html" hreflang="en" lang="en">English</a></li><li><a href="/de/google-ads-freelancer.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/google-ads-freelancer.html" hreflang="fr" lang="fr" aria-current="true">Français</a></li><li><a href="/es/google-ads-freelancer.html" hreflang="es" lang="es">Español</a></li><li><a href="/it/google-ads-freelancer.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/nl/google-ads-freelancer.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pt/google-ads-freelancer.html" hreflang="pt" lang="pt">Português</a></li></ul></details></nav>
+  </div>
+</div>
+<header class="post-head">
+  <div class="container narrow">
+    <div class="crumb"><a href="/fr/">Accueil</a> &nbsp;/&nbsp; <a href="/fr/#services">Services</a> &nbsp;/&nbsp; Consultant Google Ads freelance</div>
+    <h1>Un consultant Google Ads freelance qui rattache chaque lead à son mot clé</h1>
+    <div class="byline"><span>Kamran Arshad</span><span>Mis à jour le <time datetime="2026-12-14">14 déc. 2026</time></span></div>
+    <div class="mkts" aria-label="Marchés desservis"><span>France</span><span>Belgique</span><span>Suisse</span><span>Canada</span></div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <div class="container narrow">
+    <div class="answer">
+      <p>Quand vous faites appel à moi comme consultant Google Ads freelance, je construis et je gère votre compte en rattachant chaque appel téléphonique et chaque envoi de formulaire au mot clé qui l'a généré. Vous me parlez directement, par WhatsApp ou par e-mail.</p>
+      <p>Avant tout engagement, je réalise un audit gratuit de 15 minutes de votre compte et je vous dis ce qui vous fait perdre de l'argent. Si une collaboration a du sens, je vous fais un devis ensuite.</p>
+    </div>
+    <h2>Ce qu'un consultant Google Ads freelance doit faire pour vous</h2>
+    <p>La plupart des petites entreprises n'ont pas besoin de plus de clics. Elles ont besoin de savoir quels clics se transforment en demandes et en interventions réservées. C'est le critère auquel je travaille, et il tient en cinq points.</p>
+    <div class="cause">
+      <div class="cause-h"><span class="rank">01</span><h3>Un compte dont vous êtes propriétaire</h3></div>
+      <p>Le compte Google Ads reste à votre nom. Je travaille dedans avec un accès administrateur ou analyste, si bien que vos campagnes, votre historique et vos données restent à vous si nous cessons un jour de travailler ensemble.</p>
+    </div>
+    <div class="cause">
+      <div class="cause-h"><span class="rank">02</span><h3>Appels et formulaires comptés comme conversions</h3></div>
+      <p>Je mets en place le suivi des conversions via Google Tag Manager pour les envois de formulaires et les clics d'appel, puis j'importe ces actions dans Google Ads. Les enchères peuvent alors optimiser vers les demandes plutôt que vers les clics, et vous voyez quel mot clé a produit chacune d'elles.</p>
+    </div>
+    <div class="cause">
+      <div class="cause-h"><span class="rank">03</span><h3>Revue des termes de recherche et des mots clés à exclure</h3></div>
+      <p>J'examine les termes de recherche qui ont réellement déclenché vos annonces et j'ajoute en mots clés à exclure les recherches sans intention d'achat, pour que votre budget reste concentré sur les personnes qui cherchent ce que vous vendez.</p>
+    </div>
+    <div class="cause">
+      <div class="cause-h"><span class="rank">04</span><h3>Un point en langage clair chaque semaine</h3></div>
+      <p>Un court message sur ce qui a changé, ce que disent les chiffres et ce que je ferai ensuite. Pas de tableaux de bord remplis de jargon à décoder.</p>
+    </div>
+    <div class="cause">
+      <div class="cause-h"><span class="rank">05</span><h3>Les interventions réservées renvoyées à Google Ads</h3></div>
+      <p>Lorsque c'est pertinent, j'importe les interventions réservées dans Google Ads sous forme de conversions hors ligne, pour que le compte apprenne du travail réellement obtenu et pas seulement des demandes.</p>
+    </div>
+    <p>Cela vaut que vous dirigiez un cabinet, une entreprise de nettoyage, un métier du bâtiment ou un autre service local. Si les gens cherchent sur Google quand ils ont besoin de vous, le compte doit vous montrer exactement lesquelles de ces recherches ont donné un appel, un formulaire ou une intervention, et je le construis pour que ce soit le cas.</p>
+    <h2>Freelance Google Ads ou agence ?</h2>
+    <p>Une agence peut réunir plus de personnes et plus de services au même endroit. Un freelance vous donne une ligne directe avec la personne qui travaille réellement dans votre compte, avec moins d'intermédiaires. Si vous voulez une seule personne qui connaît votre compte en détail et vous répond directement, un freelance est généralement la solution la plus simple. Si vous avez besoin de gérer de nombreux canaux à la fois, une agence vous conviendra peut-être mieux. Le bon choix dépend de votre taille et de vos besoins, et j'ai présenté honnêtement les deux côtés dans <a href="/fr/blog/google-ads-freelancer-vs-agency.html">Freelance Google Ads ou agence</a>.</p>
+    <h2>Des preuves issues de vrais comptes</h2>
+    <div class="proof">
+      <span class="tag">Étude de cas</span>
+      <h3>Smile Line Dental, Islamabad</h3>
+      <p>Avant : ciblage mondial, Réseau de Recherche et Display mélangés dans les mêmes campagnes, aucun mot clé à exclure, et ni les formulaires ni les appels n'étaient suivis.</p>
+      <p>Après : un compte en Recherche uniquement ciblé sur Islamabad, avec une liste de mots clés à exclure et un suivi via Google Tag Manager. Pour la première fois, le cabinet pouvait voir quelles annonces et quels mots clés apportaient des demandes de patients.</p>
+      <p><a href="/fr/smile-line-dental.html">Lire l'étude de cas Smile Line Dental &rarr;</a></p>
+    </div>
+    <div class="proof">
+      <span class="tag">Étude de cas</span>
+      <h3>Mr Expert Carpet Cleaning, Slough (R.-U.)</h3>
+      <p>Des campagnes sur le Réseau de Recherche Google avec suivi des conversions via Tag Manager, ciblant des recherches locales à forte intention, et un plugin qui renvoie à Google Ads la valeur des interventions réservées. Entre le 3 juillet et le 24 novembre 2026, le système de leads a enregistré 202 demandes et 59 interventions terminées et payées, d'une valeur de 7 980 £. Les interventions obtenues par téléphone et WhatsApp ne sont enregistrées que partiellement : ces chiffres sont donc un minimum.</p>
+      <p><a href="/fr/mr-expert-carpet-cleaning.html">Lire l'étude de cas Mr Expert Carpet Cleaning &rarr;</a></p>
+    </div>
+    <p>Pour Mr Expert, je mets aussi en place et je gère des Local Services Ads en parallèle des campagnes sur le Réseau de Recherche.</p>
+    <h2>Comment je travaille en tant que consultant Google Ads freelance</h2>
+    <ol class="steps">
+      <li><b>D'abord un audit</b>J'examine le compte publicitaire, le site et le suivi à l'aide de ma <a href="/fr/blog/google-ads-account-audit-lead-generation.html">checklist d'audit Google Ads</a>, et je repère ce qui vous fait perdre de l'argent. Vous recevez les résultats en langage clair, gratuitement.</li>
+      <li><b>Construire et corriger</b>Je restructure le compte, je corrige le ciblage et je mets en place le suivi pour que chaque appel et chaque formulaire soit mesurable et rattaché à un mot clé.</li>
+      <li><b>Piloter et optimiser</b>Je gère les campagnes en continu, coupe ce qui ne fonctionne pas et envoie un court point chaque semaine.</li>
+    </ol>
+    <h2>Questions fréquentes</h2>
+    <div class="faq">
+      <details><summary>Combien coûte un consultant Google Ads freelance ?</summary><p>Je fais un devis après l'audit gratuit, car le travail dépend de l'état de votre compte. Vous restez propriétaire de votre compte Google Ads et j'y travaille avec un accès administrateur ou analyste.</p></details>
+      <details><summary>Est-ce que je reste propriétaire de mon compte Google Ads ?</summary><p>Oui. Le compte reste à votre nom et sous votre contrôle, et je travaille dedans avec un accès administrateur ou analyste. Vous pouvez retirer mon accès à tout moment.</p></details>
+      <details><summary>Travaillez-vous avec des entreprises en France, en Belgique, en Suisse et au Canada ?</summary><p>Oui. Je suis basé à Islamabad, au Pakistan, et je travaille à distance. J'accompagne actuellement un client au Royaume-Uni. Je communique par WhatsApp et par e-mail, à l'écrit en français si vous le souhaitez, les appels en anglais, et je réponds en quelques heures pendant mes heures de travail.</p></details>
+      <details><summary>En combien de temps pouvez-vous démarrer ?</summary><p>En général sous 24 à 48 heures, une fois l'accès à vos comptes publicitaires et à votre site en place, et je vous guide pour cela.</p></details>
+      <details><summary>Êtes-vous certifié Google ?</summary><p>Oui. Je suis certifié Google en publicité sur le Réseau de Recherche et en mesure.</p></details>
+    </div>
+    <div class="cta">
+      <h2>Vous voulez savoir ce que votre compte Google Ads gaspille ?</h2>
+      <p>Réservez un audit gratuit de 15 minutes et je vous indiquerai une chose à corriger cette semaine.</p>
+      <a class="btn" href="/fr/#contact">Réserver mon audit Google Ads gratuit &rarr;</a>
+    </div>
+    <div class="related">
+      <h2>À lire aussi</h2>
+      <a href="/fr/google-ads-management.html">Gestion Google Ads<span>Ce que couvre le service, du suivi aux points hebdomadaires.</span></a> <a href="/fr/blog/google-ads-freelancer-vs-agency.html">Freelance Google Ads ou agence<span>Un regard honnête sur ce qui convient à une petite entreprise.</span></a> <a href="/fr/blog/google-ads-account-audit-lead-generation.html">Checklist d'audit de compte Google Ads pour la génération de leads<span>Six contrôles dans l'ordre, issus de la refonte du compte d'un cabinet dentaire.</span></a> <a href="/fr/blog/local-services-ads-vs-google-ads.html">Local Services Ads ou Google Ads<span>Comment les deux se comparent pour les entreprises de services locales.</span></a> <a href="/fr/mr-expert-carpet-cleaning.html">Étude de cas Mr Expert Carpet Cleaning<span>Mise en place numérique complète pour une entreprise de services britannique à Slough. En cours.</span></a> <a href="/fr/smile-line-dental.html">Étude de cas Smile Line Dental<span>Refonte Google Ads et suivi des conversions pour un cabinet dentaire.</span></a>
+    </div>
+  </div>
+</article>
+</main>
+<a class="float-cta" href="/fr/#contact">Audit gratuit</a>
+<footer>
+  <div class="container">
+    <span>&copy; 2026 Kamran Arshad. Publicité payante, SEO et suivi. Islamabad, Pakistan, en télétravail.</span> <span><a href="/fr/">Accueil</a> &middot; <a href="/fr/blog/">Guides</a> &middot; <a href="/fr/alphamart.html">AlphaMart</a> &middot; <a href="/fr/the-body-essential.html">The Body Essential</a> &middot; <a href="/fr/smile-line-dental.html">Smile Line Dental</a> &middot; <a href="/fr/mr-expert-carpet-cleaning.html">Mr Expert</a> &middot; <a href="/fr/brizaa.html">Brizaa</a> &middot; <a href="/fr/privacy-policy.html">Confidentialité</a></span>
+  </div>
+</footer>
+<script src="/consent-fr.js" defer></script>
+<script src="/lead-form.js" defer></script>
+</body>
+</html>

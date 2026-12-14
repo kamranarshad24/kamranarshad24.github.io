@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Consent Mode v2 defaults + lead tracking - MUST run before GTM -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+(function(){
+  var c=null; try{c=JSON.parse(localStorage.getItem("ka_consent_v1"));}catch(e){}
+  function def(a,d,region){
+    var o={analytics_storage:a, ad_storage:d, ad_user_data:d, ad_personalization:d,
+      functionality_storage:"granted", security_storage:"granted", wait_for_update:500};
+    if(region) o.region=region;
+    gtag("consent","default",o);
+  }
+  if(c){ def(c.analytics?"granted":"denied", c.ads?"granted":"denied"); }
+  else {
+    // Opt-in only where the law requires it (UK, EEA, Switzerland); opt-out everywhere else.
+    def("denied","denied",["GB","AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","CH"]);
+    def("granted","granted");
+  }
+  // Own visits: open any page with ?internal=1 once per browser (?internal=0 undoes it).
+  try{
+    var m=location.search.match(/[?&]internal=([01])/);
+    if(m){ if(m[1]==="1") localStorage.setItem("ka_internal","1"); else localStorage.removeItem("ka_internal"); }
+    if(localStorage.getItem("ka_internal")==="1") dataLayer.push({traffic_type:"internal"});
+  }catch(e){}
+  // Lead = form accepted by /api/lead and visitor landed on the thank-you page.
+  document.addEventListener("submit",function(e){
+    var f=e.target; if(!f||!/\/api\/lead$/.test(f.action||"")) return;
+    try{sessionStorage.setItem("ka_lead",JSON.stringify({form_name:"free_audit",lead_page:location.pathname,lead_language:document.documentElement.lang||"",ts:Date.now()}));}catch(x){}
+  },true);
+  if(/\/thankyou\.html$/.test(location.pathname)){
+    document.addEventListener("DOMContentLoaded",function(){
+      var l=null; try{l=JSON.parse(sessionStorage.getItem("ka_lead")); sessionStorage.removeItem("ka_lead");}catch(x){}
+      if(l && Date.now()-l.ts < 1800000){
+        dataLayer.push({event:"generate_lead",form_name:l.form_name,lead_page:l.lead_page,lead_language:l.lead_language});
+      }
+    });
+  }
+})();
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5GXJPTNK');</script>
+<!-- End Google Tag Manager -->
+
+<title>Local Services Ads: wat ze zijn, kosten en werking</title>
+<meta name="description" content="Google Local Services Ads uitgelegd: betalen per lead, Guaranteed- en Screened-badges, wie in aanmerking komt, hoe leads worden gefactureerd, hoe u begint.">
+<link rel="canonical" href="https://marketingkamran.com/nl/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/what-are-local-services-ads.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Kamran Arshad">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:url" content="https://marketingkamran.com/nl/blog/what-are-local-services-ads.html">
+<meta property="og:title" content="Local Services Ads: wat ze zijn, kosten en werking">
+<meta property="og:description" content="Google Local Services Ads uitgelegd: betalen per lead, Guaranteed- en Screened-badges, wie in aanmerking komt, hoe leads worden gefactureerd, hoe u begint.">
+<meta property="og:image" content="https://marketingkamran.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Local Services Ads: wat ze zijn, kosten en werking">
+<meta name="twitter:description" content="Google Local Services Ads uitgelegd: betalen per lead, Guaranteed- en Screened-badges, wie in aanmerking komt, hoe leads worden gefactureerd, hoe u begint.">
+<meta name="twitter:image" content="https://marketingkamran.com/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/KA_favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/post.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Local Services Ads: wat ze zijn, kosten en werking",
+  "description": "Google Local Services Ads uitgelegd: betalen per lead, Guaranteed- en Screened-badges, wie in aanmerking komt, hoe leads worden gefactureerd, hoe u begint.",
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "author": {
+    "@type": "Person",
+    "name": "Kamran Arshad",
+    "url": "https://marketingkamran.com/nl/",
+    "jobTitle": "Specialist in online advertenties & conversietracking"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Kamran Arshad"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://marketingkamran.com/blog/what-are-local-services-ads.html",
+    "inLanguage": "nl"
+  },
+  "image": "https://marketingkamran.com/og-image.png",
+  "inLanguage": "nl"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://marketingkamran.com/nl/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Gidsen",
+      "item": "https://marketingkamran.com/nl/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Wat zijn Local Services Ads"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Zijn Local Services Ads de moeite waard?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dat kan, als u in een in aanmerking komende categorie zit en telefoontjes en berichten snel kunt beantwoorden. U betaalt per lead in plaats van per klik, dus de eerlijke toets is de prijs per geboekte klus, niet de prijs per lead. Volg elke lead tot een klus voordat u een oordeel velt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Heb ik een website nodig voor Local Services Ads?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nee. Google zegt dat leads direct zonder website kunnen worden beheerd. Een website helpt toch, want veel klanten controleren een bedrijf voordat ze bellen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hoe betwist ik een lead?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open de lead in uw Local Services Ads-account en gebruik de optie om hem te betwisten, met de reden, bijvoorbeeld spam, de verkeerde dienst of een klant buiten uw gebied. Google beoordeelt het en crediteert de lead als het erkent dat die niet geldig was. Bekijk de helppagina van Google voor de actuele regels en termijnen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Zijn Local Services Ads beschikbaar in mijn land?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dat hangt af van uw land en categorie. Google biedt ze aan in de VS, Canada en een aantal Europese landen, vooral voor huisdiensten, en de categorieën verschillen per land. In het aanmeldproces van Google ziet u of uw bedrijf in aanmerking komt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wat is het verschil tussen Google Guaranteed en Google Screened?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Google Guaranteed is de badge voor bedrijven in huisdiensten en Google Screened is de badge voor professionele dienstverlening zoals advocaten en financiële planners. Beide betekenen dat Google controles op het bedrijf heeft uitgevoerd. Wat die controles omvatten, verschilt per land en categorie."
+      }
+    }
+  ]
+}
+</script>
+<style id="lang-sw-css">.lang-sw{position:relative;display:inline-block;font:500 13.5px/1 "Instrument Sans",system-ui,sans-serif;margin-left:14px}.lang-sw summary{list-style:none;cursor:pointer;padding:8px 10px;border:1px solid rgba(11,33,67,.18);border-radius:8px;color:inherit;white-space:nowrap}.lang-sw summary::-webkit-details-marker{display:none}.lang-sw summary:after{content:" \25BE";font-size:11px}.lang-sw ul{position:absolute;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:#fff;border:1px solid #DDE5F0;border-radius:10px;box-shadow:0 12px 32px -12px rgba(8,26,54,.3);z-index:1000;min-width:140px}.lang-sw li a{display:block;padding:8px 10px;border-radius:6px;color:#0B2143;text-decoration:none;font-size:14px}.lang-sw li a:hover,.lang-sw li a[aria-current]{background:#F4F7FB}.nav-links a.nav-item,.topnav a{white-space:nowrap}@media(max-width:860px){.nav-logo img{min-width:110px}.nav-links{gap:10px}.lang-sw{margin-left:0}.lang-sw summary{padding:7px 8px}}@media(max-width:400px){.nav-cta{padding:9px 14px;font-size:13px}.topnav .btn{padding:8px 12px;font-size:13px}}.topbar .brand{white-space:nowrap}@media(max-width:620px){.topnav{gap:8px}}@media(max-width:400px){.topbar .brand{font-size:16px}}@media(max-width:480px){.nav-inner>.nav-back{display:none}}@media(max-width:900px){.results-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}.result-l,.result-n{overflow-wrap:break-word;hyphens:auto}html:not([lang=en]) :is(h1,h2,h3){overflow-wrap:break-word}@media(max-width:480px){html:not([lang=en]) :is(h1,h2,h3){hyphens:auto}}html:not([lang=en]) .cta .btn{white-space:normal;max-width:100%}</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5GXJPTNK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<div class="topbar">
+  <div class="container">
+    <a class="brand" href="/nl/">Kamran Arshad</a>
+    <nav class="topnav">
+      <a href="/nl/blog/">Gidsen</a> <a href="/nl/#work">Cases</a> <a href="/nl/#services">Diensten</a> <a class="btn" href="/nl/#contact">Gratis audit</a>
+    <details class="lang-sw"><summary aria-label="Language">NL</summary><ul><li><a href="/blog/what-are-local-services-ads.html" hreflang="en" lang="en">English</a></li><li><a href="/de/blog/what-are-local-services-ads.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/blog/what-are-local-services-ads.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/blog/what-are-local-services-ads.html" hreflang="es" lang="es">Español</a></li><li><a href="/it/blog/what-are-local-services-ads.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/nl/blog/what-are-local-services-ads.html" hreflang="nl" lang="nl" aria-current="true">Nederlands</a></li><li><a href="/pt/blog/what-are-local-services-ads.html" hreflang="pt" lang="pt">Português</a></li></ul></details></nav>
+  </div>
+</div>
+<header class="post-head">
+  <div class="container narrow">
+    <div class="crumb"><a href="/nl/blog/">Gidsen</a> &nbsp;/&nbsp; Lokale dienstverlening</div>
+    <h1>Local Services Ads: wat ze zijn en hoe ze werken</h1>
+    <div class="byline"><span>Kamran Arshad</span><span>14 dec 2026</span><span>8 min leestijd</span></div>
+  </div>
+</header>
+<main>
+<article>
+  <div class="container narrow">
+    <div class="answer">
+      <p>Local Services Ads zijn het pay-per-lead-advertentieformaat van Google voor lokale dienstverleners. Ze verschijnen bovenaan Google Zoeken en Maps, vaak met een Google-verificatiebadge, en u betaalt wanneer een klant contact met u opneemt, niet wanneer iemand klikt.</p>
+      <p>Ze passen bij bedrijven die opdrachten binnenhalen via telefoontjes, berichten en boekingen, zoals loodgieters, elektriciens, schoonmaakbedrijven en, in sommige landen, advocaten en financiële planners.</p>
+    </div>
+    <p>Ik heb het account ingericht en beheer sinds de herfst van 2026 Local Services Ads voor een <a href="/nl/mr-expert-carpet-cleaning.html">Brits tapijtreinigingsbedrijf</a>, naast de Google Ads. Deze gids gebruikt de eigen documentatie van Google voor de feiten en dat praktijkwerk voor de kijk vanuit de praktijk. De leadkosten en resultaten van dat account publiceer ik niet.</p>
+    <h2>Hoe Local Services Ads werken</h2>
+    <p>Een klant zoekt een dienst in de buurt, bijvoorbeeld een tapijtreiniger of een loodgieter. Google kan een blok Local Services Ads tonen boven de gewone Google Ads en de organische resultaten. Elke vermelding toont de bedrijfsnaam, de sterrenbeoordeling, het aantal reviews, de openingstijden en, als het de controles van Google heeft doorstaan, een verificatiebadge.</p>
+    <p>De klant kan bellen, een bericht sturen of, waar de categorie dat ondersteunt, een afspraak boeken. Dat contact is de lead. U betaalt voor geldige leads, niet voor mensen die alleen naar de advertentie kijken of doorklikken naar uw profiel.</p>
+    <p>Google publiceert geen exacte formule, maar noemt wel de belangrijkste factoren die bepalen wie wordt getoond en in welke volgorde:</p>
+    <ul>
+      <li><b>Nabijheid:</b> hoe dicht uw bedrijf of werkgebied bij de klant ligt.</li>
+      <li><b>Reviews en beoordeling:</b> het aantal reviews en het gemiddelde cijfer.</li>
+      <li><b>Reactiesnelheid:</b> hoe snel en hoe vaak u op leads reageert.</li>
+      <li><b>Openingstijden:</b> open zijn en antwoorden wanneer de klant zoekt.</li>
+      <li><b>Klachten:</b> gemelde problemen met het bedrijf kunnen de zichtbaarheid verlagen.</li>
+    </ul>
+    <p>Het meeste hiervan kunt u beïnvloeden zodra de advertenties live zijn. Gemiste telefoontjes en trage reacties kosten u naast de klus die voor u ligt ook positie.</p>
+    <h2>Google Guaranteed versus Google Screened</h2>
+    <p>De badge bij een Local Services Ads-vermelding hangt af van het type bedrijf. Google gebruikt twee namen, en de controles erachter verschillen per land en categorie.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>&nbsp;</th><th>Google Guaranteed</th><th>Google Screened</th></tr></thead>
+        <tbody>
+          <tr><td>Badge getoond bij</td><td>Bedrijven in huisdiensten</td><td>Bedrijven in professionele dienstverlening</td></tr>
+          <tr><td>Typische categorieën</td><td>Loodgieters, elektriciens, schoonmaakbedrijven, slotenmakers</td><td>Advocaten, financiële planners, makelaars</td></tr>
+          <tr><td>Wat de controle omvat</td><td>Bedrijfsverificatie plus achtergrond-, licentie- of verzekeringscontroles, afhankelijk van land en categorie</td><td>Bedrijfsverificatie plus controles voor het beroep, zoals licenties of kwalificaties, afhankelijk van land en categorie</td></tr>
+          <tr><td>Klantbescherming</td><td>Vergoeding via de Google Guarantee, met limieten die per land zijn vastgesteld</td><td>Verschilt per land en categorie, dus bekijk de helppagina van Google</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>De Google Guarantee is een vergoeding die klanten wordt aangeboden als ze niet tevreden zijn over werk van een Guaranteed-bedrijf. Er geldt een levenslange limiet per klant die per land verschilt: de helppagina van Google noemt bijvoorbeeld €1.500 voor Frankrijk. Controleer de limiet voor uw land op de helppagina van Google in plaats van te vertrouwen op een cijfer uit een blog.</p>
+    <h2>Wat Local Services Ads kosten</h2>
+    <p>U stelt een weekbudget in en betaalt per lead in plaats van per klik. De prijs van een lead ligt niet vast: hij hangt af van uw dienstcategorie, uw gebied en de concurrentie om die klus. Een lead in een drukke stad voor een dringende klus kost meestal meer dan dezelfde lead op een rustigere plek.</p>
+    <p>U kunt leads betwisten die niet geldig zijn, bijvoorbeeld spam, een verzoek voor een dienst die u niet aanbiedt, of een klant buiten uw werkgebied. Google beoordeelt elke betwisting en crediteert de leads waarvan het erkent dat ze niet geldig waren. Leads die u alleen niet als klus heeft binnengehaald, worden niet gecrediteerd.</p>
+    <p>Leadprijzen noem ik hier niet, omdat ze per land, categorie en seizoen te veel verschillen om bruikbaar te zijn. Wilt u een beeld van het grotere plaatje bij betaald zoeken, lees dan wat ik schreef over <a href="/nl/blog/google-ads-cost-local-service-business.html">wat Google Ads kost voor een lokale dienstverlener</a>.</p>
+    <h2>Welke landen en bedrijven kunnen Local Services Ads gebruiken?</h2>
+    <p>Google biedt Local Services Ads aan in de VS en Canada en in een groep Europese landen waartoe het Verenigd Koninkrijk, Ierland, Frankrijk, Duitsland, Italië, Spanje, Nederland, België, Oostenrijk en Zwitserland behoren. Het is geen volledige lijst, en Google voegt markten toe en wijzigt ze in de loop van de tijd.</p>
+    <p>De advertenties zijn vooral bedoeld voor huisdiensten zoals loodgieterswerk, elektrawerk, schoonmaak en slotenmakerswerk. Professionele dienstverlening zoals juridisch en financieel advies wordt op minder plekken aangeboden. De categorieën verschillen per land en soms per regio binnen een land, dus de enige betrouwbare controle is het aanmeldproces van Google: voer uw bedrijf, locatie en categorie in en het vertelt u of u kunt adverteren.</p>
+    <h2>Zo richt u Local Services Ads in</h2>
+    <ol class="steps">
+      <li><b>Controleer of u in aanmerking komt</b>Controleer of uw land, werkgebied en categorie worden ondersteund voordat u rond de advertenties gaat plannen.</li>
+      <li><b>Het bedrijfsprofiel aanmaken</b>Voeg uw bedrijfsnaam, telefoonnummer, website (als u die heeft), openingstijden en de diensten die u aanbiedt toe.</li>
+      <li><b>De verificatie afronden</b>Google voert een bedrijfsverificatie uit en, afhankelijk van land en categorie, achtergrond-, licentie- of verzekeringscontroles. Sommige duren dagen of weken, dus begin op tijd.</li>
+      <li><b>Werkgebieden en soorten klussen instellen</b>Kies waar u werkt en welke klussen u wilt. Door alleen de klussen te selecteren die u echt wilt, betaalt u niet voor leads die u zou afwijzen.</li>
+      <li><b>Een weekbudget instellen</b>Begin met een bedrag dat u kunt missen terwijl u leert hoeveel leads het oplevert.</li>
+      <li><b>Snel reageren en om reviews vragen</b>Beantwoord telefoontjes en berichten snel en vraag elke tevreden klant om een Google-review. Beide werken door in de rankingfactoren hierboven.</li>
+      <li><b>Leads per bron volgen</b>Leg vast welke leads geboekte klussen werden, zodat u Local Services Ads eerlijk kunt vergelijken met uw andere kanalen.</li>
+    </ol>
+    <h2>De overstap naar Google Ads</h2>
+    <div class="note">
+      <b class="l">De verhuizing naar Google Ads</b>
+      <p>Google verplaatst Local Services Ads naar Google Ads als Performance Max-campagnes met doelen per lead. De eerste fase begon in augustus 2026 voor geselecteerde Amerikaanse adverteerders, en accounts buiten de VS volgen in 2027. Google zegt dat u blijft betalen per geldige lead en dat advertenties op Zoeken en Maps blijven, maar eerdere prestatierapporten gaan niet mee, dus bewaar ze voor de migratie.</p>
+    </div>
+    <h2>Local Services Ads of Google Ads?</h2>
+    <p>Het is geen kwestie van het een of het ander, en veel lokale bedrijven gebruiken uiteindelijk allebei. Local Services Ads zijn eenvoudiger en gericht op mensen die klaar zijn om te bellen. Google Ads geeft u meer controle over zoekopdrachten, gebieden en landingspagina's. Ik vergelijk ze uitgebreid in <a href="/nl/blog/local-services-ads-vs-google-ads.html">Local Services Ads versus Google Ads</a>.</p>
+    <h2>Veelgestelde vragen</h2>
+    <h3>Zijn Local Services Ads de moeite waard?</h3>
+    <p>Dat kan, als u in een in aanmerking komende categorie zit en telefoontjes en berichten snel kunt beantwoorden. U betaalt per lead in plaats van per klik, dus de eerlijke toets is de prijs per geboekte klus, niet de prijs per lead. Volg elke lead tot een klus voordat u een oordeel velt.</p>
+    <h3>Heb ik een website nodig voor Local Services Ads?</h3>
+    <p>Nee. Google zegt dat leads direct zonder website kunnen worden beheerd. Een website helpt toch, want veel klanten controleren een bedrijf voordat ze bellen.</p>
+    <h3>Hoe betwist ik een lead?</h3>
+    <p>Open de lead in uw Local Services Ads-account en gebruik de optie om hem te betwisten, met de reden, bijvoorbeeld spam, de verkeerde dienst of een klant buiten uw gebied. Google beoordeelt het en crediteert de lead als het erkent dat die niet geldig was. Bekijk de helppagina van Google voor de actuele regels en termijnen.</p>
+    <h3>Zijn Local Services Ads beschikbaar in mijn land?</h3>
+    <p>Dat hangt af van uw land en categorie. Google biedt ze aan in de VS, Canada en een aantal Europese landen, vooral voor huisdiensten, en de categorieën verschillen per land. In het aanmeldproces van Google ziet u of uw bedrijf in aanmerking komt.</p>
+    <h3>Wat is het verschil tussen Google Guaranteed en Google Screened?</h3>
+    <p>Google Guaranteed is de badge voor bedrijven in huisdiensten en Google Screened is de badge voor professionele dienstverlening zoals advocaten en financiële planners. Beide betekenen dat Google controles op het bedrijf heeft uitgevoerd. Wat die controles omvatten, verschilt per land en categorie.</p>
+    <div class="cta">
+      <h2>Wilt u Local Services Ads goed laten inrichten en volgen?</h2>
+      <p>Stuur me uw website en werkgebied. Ik controleer uw categorie en of u in aanmerking komt, en vertel u hoe ik de advertenties zou inrichten en de leads zou volgen die klussen worden.</p>
+      <a class="btn" href="/nl/#contact">Vraag een gratis audit aan &rarr;</a>
+    </div>
+    <div class="related">
+      <h2>Gerelateerde gidsen</h2>
+      <a href="/nl/blog/local-services-ads-vs-google-ads.html">Local Services Ads versus Google Ads: wat past bij u?<span>Facturering, controle en inrichting vergeleken.</span></a> <a href="/nl/blog/google-ads-cost-local-service-business.html">Wat Google Ads kost voor een lokale dienstverlener<span>Wat de prijs van betaald zoeken voor lokaal werk bepaalt.</span></a> <a href="/nl/blog/how-to-get-more-plumbing-leads.html">Hoe u meer leads krijgt als loodgieter<span>Leads kopen of er zelf genereren.</span></a> <a href="/nl/google-ads-freelancer.html">Google Ads freelancer<span>Hulp bij inrichting, tracking en beheer.</span></a> <a href="/nl/mr-expert-carpet-cleaning.html">Mr Expert Carpet Cleaning<span>Het Britse tapijtreinigingsbedrijf waarvoor ik advertenties beheer.</span></a>
+    </div>
+  </div>
+</article>
+</main>
+<footer>
+  <div class="container">
+    <span>&copy; 2026 Kamran Arshad. Specialist in online advertenties &amp; tracking</span> <span><a href="/nl/">Home</a> &middot; <a href="/nl/blog/">Gidsen</a> &middot; <a href="/nl/privacy-policy.html">Privacy</a></span>
+  </div>
+</footer>
+<script src="/consent-nl.js" defer></script>
+<script src="/lead-form.js" defer></script>
+</body>
+</html>

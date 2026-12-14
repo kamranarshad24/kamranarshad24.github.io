@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Consent Mode v2 defaults + lead tracking - MUST run before GTM -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+(function(){
+  var c=null; try{c=JSON.parse(localStorage.getItem("ka_consent_v1"));}catch(e){}
+  function def(a,d,region){
+    var o={analytics_storage:a, ad_storage:d, ad_user_data:d, ad_personalization:d,
+      functionality_storage:"granted", security_storage:"granted", wait_for_update:500};
+    if(region) o.region=region;
+    gtag("consent","default",o);
+  }
+  if(c){ def(c.analytics?"granted":"denied", c.ads?"granted":"denied"); }
+  else {
+    // Opt-in only where the law requires it (UK, EEA, Switzerland); opt-out everywhere else.
+    def("denied","denied",["GB","AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","CH"]);
+    def("granted","granted");
+  }
+  // Own visits: open any page with ?internal=1 once per browser (?internal=0 undoes it).
+  try{
+    var m=location.search.match(/[?&]internal=([01])/);
+    if(m){ if(m[1]==="1") localStorage.setItem("ka_internal","1"); else localStorage.removeItem("ka_internal"); }
+    if(localStorage.getItem("ka_internal")==="1") dataLayer.push({traffic_type:"internal"});
+  }catch(e){}
+  // Lead = form accepted by /api/lead and visitor landed on the thank-you page.
+  document.addEventListener("submit",function(e){
+    var f=e.target; if(!f||!/\/api\/lead$/.test(f.action||"")) return;
+    try{sessionStorage.setItem("ka_lead",JSON.stringify({form_name:"free_audit",lead_page:location.pathname,lead_language:document.documentElement.lang||"",ts:Date.now()}));}catch(x){}
+  },true);
+  if(/\/thankyou\.html$/.test(location.pathname)){
+    document.addEventListener("DOMContentLoaded",function(){
+      var l=null; try{l=JSON.parse(sessionStorage.getItem("ka_lead")); sessionStorage.removeItem("ka_lead");}catch(x){}
+      if(l && Date.now()-l.ts < 1800000){
+        dataLayer.push({event:"generate_lead",form_name:l.form_name,lead_page:l.lead_page,lead_language:l.lead_language});
+      }
+    });
+  }
+})();
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5GXJPTNK');</script>
+<!-- End Google Tag Manager -->
+
+<title>Google Local Services Ads : définition, coûts et usage</title>
+<meta name="description" content="Google Local Services Ads : paiement au lead, badges Google Guaranteed et Screened, éligibilité, facturation des leads et comment démarrer.">
+<link rel="canonical" href="https://marketingkamran.com/fr/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="en" href="https://marketingkamran.com/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/blog/what-are-local-services-ads.html">
+<link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/blog/what-are-local-services-ads.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Kamran Arshad">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://marketingkamran.com/fr/blog/what-are-local-services-ads.html">
+<meta property="og:title" content="Google Local Services Ads : définition, coûts et usage">
+<meta property="og:description" content="Google Local Services Ads : paiement au lead, badges Google Guaranteed et Screened, éligibilité, facturation des leads et comment démarrer.">
+<meta property="og:image" content="https://marketingkamran.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Google Local Services Ads : définition, coûts et usage">
+<meta name="twitter:description" content="Google Local Services Ads : paiement au lead, badges Google Guaranteed et Screened, éligibilité, facturation des leads et comment démarrer.">
+<meta name="twitter:image" content="https://marketingkamran.com/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/KA_favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/post.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Google Local Services Ads : définition, coûts et usage",
+  "description": "Google Local Services Ads : paiement au lead, badges Google Guaranteed et Screened, éligibilité, facturation des leads et comment démarrer.",
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "author": {
+    "@type": "Person",
+    "name": "Kamran Arshad",
+    "url": "https://marketingkamran.com/fr/",
+    "jobTitle": "Spécialiste publicité payante & suivi des conversions"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Kamran Arshad"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://marketingkamran.com/blog/what-are-local-services-ads.html",
+    "inLanguage": "fr"
+  },
+  "image": "https://marketingkamran.com/og-image.png",
+  "inLanguage": "fr"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://marketingkamran.com/fr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://marketingkamran.com/fr/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Que sont les Local Services Ads"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Les Local Services Ads valent-ils le coup ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ils peuvent, si vous êtes dans une catégorie éligible et pouvez répondre rapidement aux appels et aux messages. Vous payez au lead plutôt qu'au clic : le bon critère est donc le coût par intervention réservée, pas le coût par lead. Rattachez chaque lead à une intervention avant de les juger."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ai-je besoin d'un site pour les Local Services Ads ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Google indique que les leads peuvent être gérés directement sans site. Un site reste utile, car beaucoup de clients vérifient une entreprise avant d'appeler."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment contester un lead ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ouvrez le lead dans votre compte Local Services Ads et utilisez l'option pour le contester, en indiquant le motif, par exemple spam, mauvais service ou client hors de votre zone. Google l'examine et crédite le lead s'il juge qu'il n'était pas valide. Consultez la page d'aide de Google pour connaître les règles et les délais en vigueur."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les Local Services Ads sont-ils disponibles dans mon pays ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cela dépend de votre pays et de votre catégorie. Google les propose aux États-Unis, au Canada et dans un groupe de pays européens, surtout pour les services à domicile, et les catégories varient selon les pays. Le parcours d'inscription de Google indique si votre entreprise est éligible."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle est la différence entre Google Guaranteed et Google Screened ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Google Guaranteed est le badge des entreprises de services à domicile et Google Screened est le badge des services professionnels, comme les avocats et les conseillers financiers. Les deux signifient que Google a effectué des vérifications sur l'entreprise. Ce que couvrent ces vérifications varie selon le pays et la catégorie."
+      }
+    }
+  ]
+}
+</script>
+<style id="lang-sw-css">.lang-sw{position:relative;display:inline-block;font:500 13.5px/1 "Instrument Sans",system-ui,sans-serif;margin-left:14px}.lang-sw summary{list-style:none;cursor:pointer;padding:8px 10px;border:1px solid rgba(11,33,67,.18);border-radius:8px;color:inherit;white-space:nowrap}.lang-sw summary::-webkit-details-marker{display:none}.lang-sw summary:after{content:" \25BE";font-size:11px}.lang-sw ul{position:absolute;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:#fff;border:1px solid #DDE5F0;border-radius:10px;box-shadow:0 12px 32px -12px rgba(8,26,54,.3);z-index:1000;min-width:140px}.lang-sw li a{display:block;padding:8px 10px;border-radius:6px;color:#0B2143;text-decoration:none;font-size:14px}.lang-sw li a:hover,.lang-sw li a[aria-current]{background:#F4F7FB}.nav-links a.nav-item,.topnav a{white-space:nowrap}@media(max-width:860px){.nav-logo img{min-width:110px}.nav-links{gap:10px}.lang-sw{margin-left:0}.lang-sw summary{padding:7px 8px}}@media(max-width:400px){.nav-cta{padding:9px 14px;font-size:13px}.topnav .btn{padding:8px 12px;font-size:13px}}.topbar .brand{white-space:nowrap}@media(max-width:620px){.topnav{gap:8px}}@media(max-width:400px){.topbar .brand{font-size:16px}}@media(max-width:480px){.nav-inner>.nav-back{display:none}}@media(max-width:900px){.results-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}.result-l,.result-n{overflow-wrap:break-word;hyphens:auto}html:not([lang=en]) :is(h1,h2,h3){overflow-wrap:break-word}@media(max-width:480px){html:not([lang=en]) :is(h1,h2,h3){hyphens:auto}}html:not([lang=en]) .cta .btn{white-space:normal;max-width:100%}</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5GXJPTNK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<div class="topbar">
+  <div class="container">
+    <a class="brand" href="/fr/">Kamran Arshad</a>
+    <nav class="topnav">
+      <a href="/fr/blog/">Guides</a> <a href="/fr/#work">Études de cas</a> <a href="/fr/#services">Services</a> <a class="btn" href="/fr/#contact">Audit gratuit</a>
+    <details class="lang-sw"><summary aria-label="Language">FR</summary><ul><li><a href="/blog/what-are-local-services-ads.html" hreflang="en" lang="en">English</a></li><li><a href="/de/blog/what-are-local-services-ads.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/blog/what-are-local-services-ads.html" hreflang="fr" lang="fr" aria-current="true">Français</a></li><li><a href="/es/blog/what-are-local-services-ads.html" hreflang="es" lang="es">Español</a></li><li><a href="/it/blog/what-are-local-services-ads.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/nl/blog/what-are-local-services-ads.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pt/blog/what-are-local-services-ads.html" hreflang="pt" lang="pt">Português</a></li></ul></details></nav>
+  </div>
+</div>
+<header class="post-head">
+  <div class="container narrow">
+    <div class="crumb"><a href="/fr/blog/">Guides</a> &nbsp;/&nbsp; Services locaux</div>
+    <h1>Google Local Services Ads : ce que c'est et comment ça marche</h1>
+    <div class="byline"><span>Kamran Arshad</span><span>14 déc. 2026</span><span>8 min de lecture</span></div>
+  </div>
+</header>
+<main>
+<article>
+  <div class="container narrow">
+    <div class="answer">
+      <p>Les Local Services Ads sont le format publicitaire de Google à paiement au lead pour les entreprises de services locales. Ils apparaissent en haut de Google Recherche et de Maps, souvent avec un badge de vérification Google, et vous payez quand un client vous contacte, pas quand quelqu'un clique.</p>
+      <p>Ils conviennent aux entreprises qui obtiennent du travail par téléphone, par messages et par réservations, comme les plombiers, les électriciens, les entreprises de nettoyage et, dans certains pays, les avocats et les conseillers financiers.</p>
+    </div>
+    <p>J'ai mis en place le compte et je gère les Local Services Ads d'une <a href="/fr/mr-expert-carpet-cleaning.html">entreprise britannique de nettoyage de moquettes</a>, en parallèle de ses campagnes Google Ads, depuis l'automne 2026. Ce guide s'appuie sur la documentation de Google pour les faits et sur ce travail concret pour le point de vue pratique. Je ne publie ni les coûts par lead ni les résultats de ce compte.</p>
+    <h2>Comment fonctionnent les Local Services Ads</h2>
+    <p>Un client recherche un service près de chez lui, par exemple un nettoyeur de moquettes ou un plombier. Google peut afficher un bloc de Local Services Ads au-dessus des Google Ads classiques et des résultats naturels. Chaque annonce indique le nom de l'entreprise, sa note en étoiles, son nombre d'avis, ses horaires d'ouverture et, si elle a passé les vérifications de Google, un badge de vérification.</p>
+    <p>Le client peut appeler, envoyer un message ou, lorsque la catégorie le permet, réserver un créneau. Ce contact est le lead. Vous êtes facturé pour les leads valides, pas pour les personnes qui regardent simplement l'annonce ou cliquent vers votre fiche.</p>
+    <p>Google ne publie pas de formule exacte, mais il nomme les principaux facteurs qui déterminent qui est affiché et dans quel ordre :</p>
+    <ul>
+      <li><b>Proximité :</b> la distance entre votre entreprise ou votre zone d'intervention et le client.</li>
+      <li><b>Avis et note :</b> le nombre d'avis et la note moyenne.</li>
+      <li><b>Réactivité :</b> la rapidité et la fréquence avec lesquelles vous répondez aux leads.</li>
+      <li><b>Horaires d'ouverture :</b> être ouvert, et répondre, au moment où le client fait sa recherche.</li>
+      <li><b>Réclamations :</b> les problèmes signalés à propos de l'entreprise peuvent réduire sa visibilité.</li>
+    </ul>
+    <p>Vous contrôlez la plupart de ces éléments une fois les annonces en ligne. Les appels manqués et les réponses tardives vous coûtent du classement en plus de l'intervention qui se présente.</p>
+    <h2>Google Guaranteed ou Google Screened</h2>
+    <p>Le badge d'une annonce Local Services Ads dépend du type d'entreprise. Google utilise deux noms, et les vérifications qui les sous-tendent varient selon le pays et la catégorie.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>&nbsp;</th><th>Google Guaranteed</th><th>Google Screened</th></tr></thead>
+        <tbody>
+          <tr><td>Badge affiché pour</td><td>Entreprises de services à domicile</td><td>Entreprises de services professionnels</td></tr>
+          <tr><td>Catégories typiques</td><td>Plombiers, électriciens, entreprises de nettoyage, serruriers</td><td>Avocats, conseillers financiers, agents immobiliers</td></tr>
+          <tr><td>Ce que couvre la vérification</td><td>Vérification de l'entreprise, plus contrôles d'antécédents, de licence ou d'assurance, selon le pays et la catégorie</td><td>Vérification de l'entreprise, plus contrôles liés à la profession, comme les licences ou les diplômes, selon le pays et la catégorie</td></tr>
+          <tr><td>Protection du client</td><td>Remboursement au titre de la garantie Google, avec des plafonds fixés par pays</td><td>Varie selon le pays et la catégorie : consultez la page d&#x27;aide de Google</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>La garantie Google est un remboursement proposé aux clients s'ils ne sont pas satisfaits d'un travail réalisé par une entreprise Guaranteed. Elle comporte un plafond à vie par client qui diffère selon le pays : la page d'aide de Google indique par exemple 1 500 € pour la France. Vérifiez le plafond de votre pays sur la page d'aide de Google plutôt que de vous fier à un chiffre lu sur un blog.</p>
+    <h2>Combien coûtent les Local Services Ads</h2>
+    <p>Vous fixez un budget hebdomadaire et vous payez au lead plutôt qu'au clic. Le prix d'un lead n'est pas fixe : il dépend de votre catégorie de service, de votre zone et du niveau de concurrence pour ce type de travail. Un lead dans une grande ville très concurrentielle pour une urgence coûtera en général plus cher que le même lead dans un endroit plus calme.</p>
+    <p>Vous pouvez contester les leads qui ne sont pas valides, par exemple un spam, une demande pour un service que vous ne proposez pas ou un client hors de votre zone d'intervention. Google examine chaque contestation et crédite les leads qu'il juge non valides. Il ne crédite pas les leads que vous n'avez simplement pas transformés en intervention.</p>
+    <p>Je ne communique pas de prix de leads ici, car ils varient trop selon le pays, la catégorie et la saison pour être utiles. Si vous voulez une idée du paysage plus large de la recherche payante, j'ai écrit sur <a href="/fr/blog/google-ads-cost-local-service-business.html">le coût de Google Ads pour une entreprise de services locale</a>.</p>
+    <h2>Quels pays et quelles entreprises peuvent utiliser les Local Services Ads ?</h2>
+    <p>Google propose les Local Services Ads aux États-Unis, au Canada et dans un groupe de pays européens qui comprend le Royaume-Uni, l'Irlande, la France, l'Allemagne, l'Italie, l'Espagne, les Pays-Bas, la Belgique, l'Autriche et la Suisse. La liste n'est pas exhaustive, et Google ajoute et modifie des marchés au fil du temps.</p>
+    <p>Les annonces concernent surtout les services à domicile comme la plomberie, l'électricité, le nettoyage et la serrurerie. Les services professionnels comme le droit et le conseil financier sont proposés dans moins d'endroits. Les catégories diffèrent selon le pays, et parfois selon la région au sein d'un pays, donc la seule vérification fiable est le parcours d'inscription de Google : saisissez votre entreprise, votre lieu et votre catégorie, et il vous indique si vous pouvez faire de la publicité.</p>
+    <h2>Comment mettre en place les Local Services Ads</h2>
+    <ol class="steps">
+      <li><b>Vérifier l'éligibilité</b>Vérifiez que votre pays, votre zone d'intervention et votre catégorie sont pris en charge avant de bâtir votre plan autour de ces annonces.</li>
+      <li><b>Créer le profil de l'entreprise</b>Ajoutez le nom de votre entreprise, votre numéro de téléphone, votre site web si vous en avez un, vos horaires d'ouverture et les services que vous proposez.</li>
+      <li><b>Terminer la vérification</b>Google effectue une vérification de l'entreprise et, selon le pays et la catégorie, des contrôles d'antécédents, de licence ou d'assurance. Certains prennent des jours ou des semaines, alors commencez tôt.</li>
+      <li><b>Définir les zones d'intervention et les types de travaux</b>Choisissez où vous travaillez et quels travaux vous voulez. Ne sélectionner que ceux que vous voulez vraiment évite de payer des leads que vous refuseriez.</li>
+      <li><b>Fixer un budget hebdomadaire</b>Commencez par un montant que vous acceptez de perdre le temps de voir combien de leads il produit.</li>
+      <li><b>Répondre vite et demander des avis</b>Répondez rapidement aux appels et aux messages, et demandez un avis Google à chaque client satisfait. Les deux alimentent les facteurs de classement ci-dessus.</li>
+      <li><b>Suivre les leads par source</b>Notez quels leads sont devenus des interventions réservées, pour comparer équitablement les Local Services Ads à vos autres canaux.</li>
+    </ol>
+    <h2>Passer à Google Ads</h2>
+    <div class="note">
+      <b class="l">Le passage dans Google Ads</b>
+      <p>Google déplace Local Services Ads dans Google Ads sous forme de campagnes Performance Max avec des objectifs au lead. La première phase a commencé en août 2026 pour certains annonceurs américains, et les comptes hors des États-Unis suivront en 2027. Google indique que vous payez toujours par lead valide et que les annonces restent sur la recherche et Maps, mais les anciens rapports de performance ne seront pas repris, enregistrez-les donc avant la migration.</p>
+    </div>
+    <h2>Local Services Ads ou Google Ads ?</h2>
+    <p>Ce n'est pas l'un ou l'autre, et beaucoup d'entreprises locales finissent par utiliser les deux. Les Local Services Ads sont plus simples et s'adressent aux personnes prêtes à appeler. Google Ads vous donne plus de contrôle sur les recherches, les zones et les pages de destination. Je les compare en détail dans <a href="/fr/blog/local-services-ads-vs-google-ads.html">Local Services Ads ou Google Ads</a>.</p>
+    <h2>Questions fréquentes</h2>
+    <h3>Les Local Services Ads valent-ils le coup ?</h3>
+    <p>Ils peuvent, si vous êtes dans une catégorie éligible et pouvez répondre rapidement aux appels et aux messages. Vous payez au lead plutôt qu'au clic : le bon critère est donc le coût par intervention réservée, pas le coût par lead. Rattachez chaque lead à une intervention avant de les juger.</p>
+    <h3>Ai-je besoin d'un site pour les Local Services Ads ?</h3>
+    <p>Non. Google indique que les leads peuvent être gérés directement sans site. Un site reste utile, car beaucoup de clients vérifient une entreprise avant d'appeler.</p>
+    <h3>Comment contester un lead ?</h3>
+    <p>Ouvrez le lead dans votre compte Local Services Ads et utilisez l'option pour le contester, en indiquant le motif, par exemple spam, mauvais service ou client hors de votre zone. Google l'examine et crédite le lead s'il juge qu'il n'était pas valide. Consultez la page d'aide de Google pour connaître les règles et les délais en vigueur.</p>
+    <h3>Les Local Services Ads sont-ils disponibles dans mon pays ?</h3>
+    <p>Cela dépend de votre pays et de votre catégorie. Google les propose aux États-Unis, au Canada et dans un groupe de pays européens, surtout pour les services à domicile, et les catégories varient selon les pays. Le parcours d'inscription de Google indique si votre entreprise est éligible.</p>
+    <h3>Quelle est la différence entre Google Guaranteed et Google Screened ?</h3>
+    <p>Google Guaranteed est le badge des entreprises de services à domicile et Google Screened est le badge des services professionnels, comme les avocats et les conseillers financiers. Les deux signifient que Google a effectué des vérifications sur l'entreprise. Ce que couvrent ces vérifications varie selon le pays et la catégorie.</p>
+    <div class="cta">
+      <h2>Vous voulez des Local Services Ads bien configurés et bien suivis ?</h2>
+      <p>Envoyez-moi votre site et votre zone d'intervention. Je vérifie votre catégorie et votre éligibilité, et je vous dis comment je mettrais en place les annonces et suivrais les leads qui deviennent des interventions.</p>
+      <a class="btn" href="/fr/#contact">Obtenir un audit gratuit &rarr;</a>
+    </div>
+    <div class="related">
+      <h2>Guides associés</h2>
+      <a href="/fr/blog/local-services-ads-vs-google-ads.html">Local Services Ads ou Google Ads : lequel choisir ?<span>Facturation, contrôle et mise en place comparés.</span></a> <a href="/fr/blog/google-ads-cost-local-service-business.html">Combien coûte Google Ads pour une entreprise de services locale<span>Ce qui détermine le prix de la recherche payante pour le travail local.</span></a> <a href="/fr/blog/how-to-get-more-plumbing-leads.html">Comment obtenir plus de leads en plomberie<span>Acheter des leads ou générer les vôtres.</span></a> <a href="/fr/google-ads-freelancer.html">Consultant Google Ads freelance<span>Aide pour la mise en place, le suivi et la gestion.</span></a> <a href="/fr/mr-expert-carpet-cleaning.html">Mr Expert Carpet Cleaning<span>L'entreprise britannique de nettoyage de moquettes pour laquelle je gère les annonces.</span></a>
+    </div>
+  </div>
+</article>
+</main>
+<footer>
+  <div class="container">
+    <span>&copy; 2026 Kamran Arshad. Spécialiste publicité payante &amp; tracking</span> <span><a href="/fr/">Accueil</a> &middot; <a href="/fr/blog/">Guides</a> &middot; <a href="/fr/privacy-policy.html">Confidentialité</a></span>
+  </div>
+</footer>
+<script src="/consent-fr.js" defer></script>
+<script src="/lead-form.js" defer></script>
+</body>
+</html>

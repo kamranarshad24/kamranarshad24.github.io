@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Consent Mode v2 defaults + lead tracking - MUST run before GTM -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+(function(){
+  var c=null; try{c=JSON.parse(localStorage.getItem("ka_consent_v1"));}catch(e){}
+  function def(a,d,region){
+    var o={analytics_storage:a, ad_storage:d, ad_user_data:d, ad_personalization:d,
+      functionality_storage:"granted", security_storage:"granted", wait_for_update:500};
+    if(region) o.region=region;
+    gtag("consent","default",o);
+  }
+  if(c){ def(c.analytics?"granted":"denied", c.ads?"granted":"denied"); }
+  else {
+    // Opt-in only where the law requires it (UK, EEA, Switzerland); opt-out everywhere else.
+    def("denied","denied",["GB","AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","CH"]);
+    def("granted","granted");
+  }
+  // Own visits: open any page with ?internal=1 once per browser (?internal=0 undoes it).
+  try{
+    var m=location.search.match(/[?&]internal=([01])/);
+    if(m){ if(m[1]==="1") localStorage.setItem("ka_internal","1"); else localStorage.removeItem("ka_internal"); }
+    if(localStorage.getItem("ka_internal")==="1") dataLayer.push({traffic_type:"internal"});
+  }catch(e){}
+  // Lead = form accepted by /api/lead and visitor landed on the thank-you page.
+  document.addEventListener("submit",function(e){
+    var f=e.target; if(!f||!/\/api\/lead$/.test(f.action||"")) return;
+    try{sessionStorage.setItem("ka_lead",JSON.stringify({form_name:"free_audit",lead_page:location.pathname,lead_language:document.documentElement.lang||"",ts:Date.now()}));}catch(x){}
+  },true);
+  if(/\/thankyou\.html$/.test(location.pathname)){
+    document.addEventListener("DOMContentLoaded",function(){
+      var l=null; try{l=JSON.parse(sessionStorage.getItem("ka_lead")); sessionStorage.removeItem("ka_lead");}catch(x){}
+      if(l && Date.now()-l.ts < 1800000){
+        dataLayer.push({event:"generate_lead",form_name:l.form_name,lead_page:l.lead_page,lead_language:l.lead_language});
+      }
+    });
+  }
+})();
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5GXJPTNK');</script>
+<!-- End Google Tag Manager -->
+<title>Google Ads specialist voor lokale bedrijven | Kamran</title>
+<meta name="description" content="Huur een Google Ads specialist in die elk telefoontje en formulier tot het zoekwoord volgt. Zie welke kliks klussen worden. Gratis audit van 15 minuten.">
+<link rel="canonical" href="https://marketingkamran.com/nl/google-ads-freelancer.html">
+<link rel="alternate" hreflang="en" href="https://marketingkamran.com/google-ads-freelancer.html">
+<link rel="alternate" hreflang="de" href="https://marketingkamran.com/de/google-ads-freelancer.html">
+<link rel="alternate" hreflang="fr" href="https://marketingkamran.com/fr/google-ads-freelancer.html">
+<link rel="alternate" hreflang="es" href="https://marketingkamran.com/es/google-ads-freelancer.html">
+<link rel="alternate" hreflang="it" href="https://marketingkamran.com/it/google-ads-freelancer.html">
+<link rel="alternate" hreflang="nl" href="https://marketingkamran.com/nl/google-ads-freelancer.html">
+<link rel="alternate" hreflang="pt" href="https://marketingkamran.com/pt/google-ads-freelancer.html">
+<link rel="alternate" hreflang="x-default" href="https://marketingkamran.com/google-ads-freelancer.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kamran Arshad">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:url" content="https://marketingkamran.com/nl/google-ads-freelancer.html">
+<meta property="og:title" content="Google Ads specialist voor lokale bedrijven | Kamran">
+<meta property="og:description" content="Huur een Google Ads specialist in die elk telefoontje en formulier tot het zoekwoord volgt. Zie welke kliks klussen worden. Gratis audit van 15 minuten.">
+<meta property="og:image" content="https://marketingkamran.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Google Ads specialist voor lokale bedrijven | Kamran">
+<meta name="twitter:description" content="Huur een Google Ads specialist in die elk telefoontje en formulier tot het zoekwoord volgt. Zie welke kliks klussen worden. Gratis audit van 15 minuten.">
+<meta name="twitter:image" content="https://marketingkamran.com/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/KA_favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/service.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Google Ads specialist",
+  "serviceType": "Google Ads-beheer",
+  "description": "Google Ads specialist (freelancer) voor kleine bedrijven in VK, VS, Canada en Australië: accountopzet en beheer, met tracking tot het zoekwoord.",
+  "url": "https://marketingkamran.com/nl/google-ads-freelancer.html",
+  "provider": {
+    "@type": "ProfessionalService",
+    "name": "Kamran Arshad",
+    "url": "https://marketingkamran.com/nl/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Islamabad",
+      "addressCountry": "PK"
+    }
+  },
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "Netherlands"
+    },
+    {
+      "@type": "Country",
+      "name": "Belgium"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://marketingkamran.com/nl/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Diensten",
+      "item": "https://marketingkamran.com/nl/#services"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Google Ads specialist",
+      "item": "https://marketingkamran.com/nl/google-ads-freelancer.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wat kost een Google Ads specialist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ik maak een offerte na de gratis audit, omdat het werk afhangt van de staat van uw account. U blijft eigenaar van uw Google Ads-account en ik werk erin met beheerders- of analistentoegang."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Blijft het Google Ads-account van mij?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Het account blijft op uw naam en onder uw controle, en ik werk erin met beheerders- of analistentoegang. U kunt mijn toegang op elk moment intrekken."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Werkt u met bedrijven in Nederland en België?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Ik ben gevestigd in Islamabad, Pakistan, en werk op afstand. Op dit moment heb ik een doorlopende klant in het VK. Ik communiceer via WhatsApp en e-mail, schriftelijk ook in het Nederlands, met gesprekken in het Engels, en reageer tijdens mijn werktijd binnen enkele uren."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hoe snel kunt u beginnen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meestal binnen 24 tot 48 uur zodra de toegang tot uw advertentieaccounts en website is geregeld, waarbij ik u begeleid."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bent u Google-gecertificeerd?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Ik ben Google-gecertificeerd in zoekadvertenties en meting."
+      }
+    }
+  ]
+}
+</script>
+<style id="lang-sw-css">.lang-sw{position:relative;display:inline-block;font:500 13.5px/1 "Instrument Sans",system-ui,sans-serif;margin-left:14px}.lang-sw summary{list-style:none;cursor:pointer;padding:8px 10px;border:1px solid rgba(11,33,67,.18);border-radius:8px;color:inherit;white-space:nowrap}.lang-sw summary::-webkit-details-marker{display:none}.lang-sw summary:after{content:" \25BE";font-size:11px}.lang-sw ul{position:absolute;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:#fff;border:1px solid #DDE5F0;border-radius:10px;box-shadow:0 12px 32px -12px rgba(8,26,54,.3);z-index:1000;min-width:140px}.lang-sw li a{display:block;padding:8px 10px;border-radius:6px;color:#0B2143;text-decoration:none;font-size:14px}.lang-sw li a:hover,.lang-sw li a[aria-current]{background:#F4F7FB}.nav-links a.nav-item,.topnav a{white-space:nowrap}@media(max-width:860px){.nav-logo img{min-width:110px}.nav-links{gap:10px}.lang-sw{margin-left:0}.lang-sw summary{padding:7px 8px}}@media(max-width:400px){.nav-cta{padding:9px 14px;font-size:13px}.topnav .btn{padding:8px 12px;font-size:13px}}.topbar .brand{white-space:nowrap}@media(max-width:620px){.topnav{gap:8px}}@media(max-width:400px){.topbar .brand{font-size:16px}}@media(max-width:480px){.nav-inner>.nav-back{display:none}}@media(max-width:900px){.results-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}.result-l,.result-n{overflow-wrap:break-word;hyphens:auto}html:not([lang=en]) :is(h1,h2,h3){overflow-wrap:break-word}@media(max-width:480px){html:not([lang=en]) :is(h1,h2,h3){hyphens:auto}}html:not([lang=en]) .cta .btn{white-space:normal;max-width:100%}</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5GXJPTNK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<a class="skip" href="#main">Naar de inhoud</a>
+<div class="topbar">
+  <div class="container">
+    <a class="brand" href="/nl/">Kamran Arshad</a>
+    <nav class="topnav" aria-label="Hoofdmenu">
+      <a href="/nl/#services">Diensten</a> <a href="/nl/#work">Cases</a> <a href="/nl/blog/">Gidsen</a> <a class="btn" href="/nl/#contact">Gratis audit</a>
+    <details class="lang-sw"><summary aria-label="Language">NL</summary><ul><li><a href="/google-ads-freelancer.html" hreflang="en" lang="en">English</a></li><li><a href="/de/google-ads-freelancer.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/google-ads-freelancer.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/google-ads-freelancer.html" hreflang="es" lang="es">Español</a></li><li><a href="/it/google-ads-freelancer.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/nl/google-ads-freelancer.html" hreflang="nl" lang="nl" aria-current="true">Nederlands</a></li><li><a href="/pt/google-ads-freelancer.html" hreflang="pt" lang="pt">Português</a></li></ul></details></nav>
+  </div>
+</div>
+<header class="post-head">
+  <div class="container narrow">
+    <div class="crumb"><a href="/nl/">Home</a> &nbsp;/&nbsp; <a href="/nl/#services">Diensten</a> &nbsp;/&nbsp; Google Ads specialist</div>
+    <h1>Een Google Ads specialist die elke lead terugvolgt tot het zoekwoord</h1>
+    <div class="byline"><span>Kamran Arshad</span><span>Bijgewerkt op <time datetime="2026-12-14">14 dec 2026</time></span></div>
+    <div class="mkts" aria-label="Markten"><span>Nederland</span><span>België</span><span>Vlaanderen</span><span>Andere landen op afstand</span></div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <div class="container narrow">
+    <div class="answer">
+      <p>Als u mij inhuurt als uw Google Ads specialist, bouw en beheer ik uw account zo dat elk telefoontje en elke formulierverzending wordt teruggevolgd tot het zoekwoord dat het opleverde. U spreekt rechtstreeks met mij, via WhatsApp of e-mail.</p>
+      <p>Voordat u zich ergens aan verbindt, doe ik een gratis audit van 15 minuten van uw account en vertel ik u wat u geld kost. Als samenwerken zinvol is, maak ik daarna een offerte.</p>
+    </div>
+    <h2>Wat een Google Ads specialist voor u moet doen</h2>
+    <p>De meeste kleine bedrijven hebben niet meer kliks nodig. Ze moeten weten welke kliks aanvragen en geboekte klussen worden. Dat is de maatstaf waarmee ik werk, en die komt neer op vijf dingen.</p>
+    <div class="cause">
+      <div class="cause-h"><span class="rank">01</span><h3>Een account dat van u is</h3></div>
+      <p>Het Google Ads-account blijft op uw naam. Ik werk erin met beheerders- of analistentoegang, zodat uw campagnes, geschiedenis en data van u blijven als we ooit stoppen met samenwerken.</p>
+    </div>
+    <div class="cause">
+      <div class="cause-h"><span class="rank">02</span><h3>Telefoontjes en formulieren geteld als conversies</h3></div>
+      <p>Ik zet conversietracking op via Google Tag Manager voor formulierverzendingen en klik-om-te-bellen en importeer die acties in Google Ads. Biedingen kunnen dan optimaliseren op aanvragen in plaats van kliks, en u ziet welk zoekwoord elke aanvraag opleverde.</p>
+    </div>
+    <div class="cause">
+      <div class="cause-h"><span class="rank">03</span><h3>Beoordeling van zoektermen en uitsluitingszoekwoorden</h3></div>
+      <p>Ik loop de zoektermen door die uw advertenties echt hebben getriggerd en voeg uitsluitingszoekwoorden toe voor zoekopdrachten zonder koopintentie, zodat uw budget blijft bij mensen die zoeken naar wat u verkoopt.</p>
+    </div>
+    <div class="cause">
+      <div class="cause-h"><span class="rank">04</span><h3>Elke week een update in gewone taal</h3></div>
+      <p>Een kort bericht over wat er veranderd is, wat de cijfers zeggen en wat ik hierna ga doen. Geen dashboards vol jargon die u eerst moet ontcijferen.</p>
+    </div>
+    <div class="cause">
+      <div class="cause-h"><span class="rank">05</span><h3>Geboekte opdrachten teruggestuurd naar Google Ads</h3></div>
+      <p>Waar het zinvol is, importeer ik geboekte opdrachten als offline conversies terug in Google Ads, zodat het account leert van daadwerkelijk binnengehaald werk en niet alleen van aanvragen.</p>
+    </div>
+    <p>Dit geldt of u nu een praktijk, een schoonmaakbedrijf, een vakbedrijf of een andere lokale dienst runt. Als mensen op Google zoeken wanneer ze u nodig hebben, moet het account precies laten zien welke van die zoekopdrachten een telefoontje, een formulier of een klus opleverden, en zo bouw ik het op.</p>
+    <h2>Google Ads specialist of bureau?</h2>
+    <p>Een bureau kan meer mensen en meer diensten onder één dak bieden. Een freelancer geeft u een directe lijn met de persoon die echt in uw account werkt, met minder overdrachten. Wilt u één persoon die uw account tot in detail kent en u rechtstreeks antwoordt, dan is een freelancer meestal de eenvoudigste keuze. Moet u veel kanalen tegelijk laten beheren, dan past een bureau misschien beter. Wat bij u past, hangt af van uw omvang en wat u nodig heeft, en ik heb beide kanten eerlijk beschreven in <a href="/nl/blog/google-ads-freelancer-vs-agency.html">Google Ads freelancer versus bureau</a>.</p>
+    <h2>Bewijs uit echte accounts</h2>
+    <div class="proof">
+      <span class="tag">Case</span>
+      <h3>Smile Line Dental, Islamabad</h3>
+      <p>Vooraf: wereldwijde targeting, Zoeken en Display door elkaar in dezelfde campagnes, geen uitsluitingszoekwoorden, en formulieren noch telefoontjes werden gemeten.</p>
+      <p>Achteraf: een account met alleen Zoeken, gericht op Islamabad, met een lijst uitsluitingszoekwoorden en tracking via Google Tag Manager. Voor het eerst kon de praktijk zien welke advertenties en zoekwoorden patiëntaanvragen opleverden.</p>
+      <p><a href="/nl/smile-line-dental.html">Lees de case van Smile Line Dental &rarr;</a></p>
+    </div>
+    <div class="proof">
+      <span class="tag">Case</span>
+      <h3>Mr Expert Carpet Cleaning, Slough (VK)</h3>
+      <p>Google Zoekcampagnes met conversietracking via Tag Manager, gericht op lokale zoekopdrachten met hoge koopintentie, plus een plugin die de waarden van geboekte opdrachten terugstuurt naar Google Ads. Tussen 3 juli en 24 november 2026 registreerde het leadsysteem 202 aanvragen en 59 afgeronde en betaalde opdrachten ter waarde van £7.980. Opdrachten via telefoon en WhatsApp worden maar gedeeltelijk geregistreerd, dus deze cijfers zijn een minimum.</p>
+      <p><a href="/nl/mr-expert-carpet-cleaning.html">Lees de case van Mr Expert Carpet Cleaning &rarr;</a></p>
+    </div>
+    <p>Voor Mr Expert heb ik naast de zoekcampagnes ook Local Services Ads ingericht en beheer ik die.</p>
+    <h2>Zo werk ik als uw Google Ads specialist</h2>
+    <ol class="steps">
+      <li><b>Eerst een audit</b>Ik bekijk het advertentieaccount, de website en de tracking aan de hand van mijn <a href="/nl/blog/google-ads-account-audit-lead-generation.html">Google Ads-auditchecklist</a> en ontdek wat u geld kost. U krijgt de bevindingen in gewone taal, gratis.</li>
+      <li><b>Opbouwen en repareren</b>Ik herstructureer het account, repareer de targeting en bouw tracking in, zodat elk telefoontje en elk formulier meetbaar is en aan een zoekwoord gekoppeld.</li>
+      <li><b>Beheren en optimaliseren</b>Ik beheer de campagnes doorlopend, schrap wat niet werkt en stuur elke week een korte update.</li>
+    </ol>
+    <h2>Veelgestelde vragen</h2>
+    <div class="faq">
+      <details><summary>Wat kost een Google Ads specialist?</summary><p>Ik maak een offerte na de gratis audit, omdat het werk afhangt van de staat van uw account. U blijft eigenaar van uw Google Ads-account en ik werk erin met beheerders- of analistentoegang.</p></details>
+      <details><summary>Blijft het Google Ads-account van mij?</summary><p>Ja. Het account blijft op uw naam en onder uw controle, en ik werk erin met beheerders- of analistentoegang. U kunt mijn toegang op elk moment intrekken.</p></details>
+      <details><summary>Werkt u met bedrijven in Nederland en België?</summary><p>Ja. Ik ben gevestigd in Islamabad, Pakistan, en werk op afstand. Op dit moment heb ik een doorlopende klant in het VK. Ik communiceer via WhatsApp en e-mail, schriftelijk ook in het Nederlands, met gesprekken in het Engels, en reageer tijdens mijn werktijd binnen enkele uren.</p></details>
+      <details><summary>Hoe snel kunt u beginnen?</summary><p>Meestal binnen 24 tot 48 uur zodra de toegang tot uw advertentieaccounts en website is geregeld, waarbij ik u begeleid.</p></details>
+      <details><summary>Bent u Google-gecertificeerd?</summary><p>Ja. Ik ben Google-gecertificeerd in zoekadvertenties en meting.</p></details>
+    </div>
+    <div class="cta">
+      <h2>Wilt u weten wat uw Google Ads-account verspilt?</h2>
+      <p>Plan een gratis audit van 15 minuten en ik vertel u één ding dat u deze week kunt verbeteren.</p>
+      <a class="btn" href="/nl/#contact">Plan mijn gratis Google Ads-audit &rarr;</a>
+    </div>
+    <div class="related">
+      <h2>Gerelateerd</h2>
+      <a href="/nl/google-ads-management.html">Google Ads-beheer<span>Wat de dienst omvat, van tracking tot wekelijkse updates.</span></a> <a href="/nl/blog/google-ads-freelancer-vs-agency.html">Google Ads freelancer versus bureau<span>Een eerlijke blik op wat bij een klein bedrijf past.</span></a> <a href="/nl/blog/google-ads-account-audit-lead-generation.html">Google Ads-accountauditchecklist voor leadgeneratie<span>Zes controles op volgorde, uit de herbouw van een tandartsaccount.</span></a> <a href="/nl/blog/local-services-ads-vs-google-ads.html">Local Services Ads versus Google Ads<span>Hoe de twee zich verhouden voor lokale dienstverleners.</span></a> <a href="/nl/mr-expert-carpet-cleaning.html">Case Mr Expert Carpet Cleaning<span>Volledige digitale opbouw voor een dienstverlener in Slough, VK. Doorlopend.</span></a> <a href="/nl/smile-line-dental.html">Case Smile Line Dental<span>Google Ads opnieuw opgebouwd en conversietracking voor een tandartspraktijk.</span></a>
+    </div>
+  </div>
+</article>
+</main>
+<a class="float-cta" href="/nl/#contact">Gratis audit</a>
+<footer>
+  <div class="container">
+    <span>&copy; 2026 Kamran Arshad. Online advertenties, SEO en tracking. Islamabad, Pakistan, werkt op afstand.</span> <span><a href="/nl/">Home</a> &middot; <a href="/nl/blog/">Gidsen</a> &middot; <a href="/nl/alphamart.html">AlphaMart</a> &middot; <a href="/nl/the-body-essential.html">The Body Essential</a> &middot; <a href="/nl/smile-line-dental.html">Smile Line Dental</a> &middot; <a href="/nl/mr-expert-carpet-cleaning.html">Mr Expert</a> &middot; <a href="/nl/brizaa.html">Brizaa</a> &middot; <a href="/nl/privacy-policy.html">Privacy</a></span>
+  </div>
+</footer>
+<script src="/consent-nl.js" defer></script>
+<script src="/lead-form.js" defer></script>
+</body>
+</html>

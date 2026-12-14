@@ -90,7 +90,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "headline": "Compras duplicadas tras añadir la API de Conversiones",
   "description": "Usar el píxel de Meta y la API de Conversiones a la vez debería deduplicarse en un solo evento. Si no ocurre, o cuentas los ingresos dos veces o pierdes la mitad en silencio. Cómo funciona realmente la deduplicación y cómo demostrar que la tuya funciona.",
   "datePublished": "2026-08-12",
-  "dateModified": "2026-08-12",
+  "dateModified": "2026-12-14",
   "author": {
     "@type": "Person",
     "name": "Kamran Arshad",
@@ -202,6 +202,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>Instalar la API de Conversiones es la decisión correcta. El seguimiento en el navegador pierde eventos por bloqueadores de anuncios, prevención de seguimiento, sesiones rotas y páginas que no terminan de cargar, y un flujo desde el servidor recupera buena parte de ellos. Casi todo el mundo debería usar ambos.</p>
 
     <p>Pero «usar ambos» significa que ahora Meta recibe dos avisos de cada compra, y lo único que le impide contar cada una dos veces es un identificador compartido. Si ese identificador falla en un sentido, tus ingresos se duplican sobre el papel. Si falla en el otro, tus ingresos se reducen a la mitad sin que nadie lo note.</p>
+
+    <p>Los recuentos de compras inflados son el error de seguimiento más caro, porque desvían presupuesto hacia campañas que parecen mejores de lo que son. Si las tuyas parecen demasiado buenas, comprueba si tu <a href="/es/blog/meta-pixel-reporting-fake-purchases.html">píxel de Meta está registrando compras que nunca ocurrieron</a>.</p>
 
     <h2>Cómo funciona realmente la deduplicación</h2>
 

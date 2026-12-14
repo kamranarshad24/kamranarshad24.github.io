@@ -90,7 +90,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "headline": "Achats en double après l'ajout de l'API Conversions",
   "description": "Faire tourner le pixel Meta et l'API Conversions ensemble doit aboutir à un seul événement après déduplication. Sinon, soit vous comptez le chiffre d'affaires deux fois, soit vous en perdez discrètement la moitié. Comment fonctionne réellement la déduplication et comment prouver que la vôtre marche.",
   "datePublished": "2026-08-12",
-  "dateModified": "2026-08-12",
+  "dateModified": "2026-12-14",
   "author": {
     "@type": "Person",
     "name": "Kamran Arshad",
@@ -202,6 +202,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>Installer l'API Conversions est la bonne décision. Le suivi navigateur perd des événements à cause des bloqueurs de publicité, de la protection contre le pistage, des sessions interrompues et des pages abandonnées, et un flux côté serveur en récupère une bonne partie. Presque tout le monde devrait faire tourner les deux.</p>
 
     <p>Mais « faire tourner les deux » signifie que Meta reçoit désormais deux signalements de chaque achat, et la seule chose qui l'empêche de les compter deux fois est un identifiant commun. Si cet identifiant est faux dans un sens, votre chiffre d'affaires double sur le papier. S'il est faux dans l'autre, votre chiffre d'affaires est discrètement divisé par deux.</p>
+
+    <p>Des chiffres d'achats gonflés sont l'erreur de suivi la plus coûteuse, car ils attirent le budget vers des campagnes qui paraissent meilleures qu'elles ne le sont. Si les vôtres semblent trop belles, vérifiez si votre <a href="/fr/blog/meta-pixel-reporting-fake-purchases.html">pixel Meta déclare des achats qui n'ont jamais eu lieu</a>.</p>
 
     <h2>Comment fonctionne réellement la déduplication</h2>
 

@@ -90,7 +90,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "headline": "Google Ads Conversion Tracking Not Working: Diagnostic Order",
   "description": "Google Ads reporting no conversions has a short list of causes, and they are not equally likely. Here they are in diagnostic order, with the check for each, plus the reason a working tag can still report nothing for weeks.",
   "datePublished": "2026-08-12",
-  "dateModified": "2026-08-12",
+  "dateModified": "2026-12-14",
   "author": {"@type":"Person","name":"Kamran Arshad","url":"https://marketingkamran.com/","jobTitle":"Paid Ads & Conversion Tracking Specialist"},
   "publisher": {"@type":"Person","name":"Kamran Arshad"},
   "mainEntityOfPage": {"@type":"WebPage","@id":"https://marketingkamran.com/blog/google-ads-conversion-tracking-not-working.html"},
@@ -113,6 +113,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does Google Ads get clicks but no conversions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When Google Ads shows clicks but no conversions, the tracking is usually at fault before the ads are: the tag is missing from the confirmation page, carries the wrong label, is blocked by consent settings, or records into an action excluded from the Conversions column. Recent days can also look empty because Google Ads credits each conversion to the date of the click."
+      }
+    },
     {"@type":"Question","name":"Why is my Google Ads conversion tracking not working?","acceptedAnswer":{"@type":"Answer","text":"The most frequent causes are the tag not being present on the page that confirms the action, the conversion action being set to a category or count setting that hides it, the tag firing but not being linked to the right conversion action, consent settings blocking the tag, and attribution windows meaning the conversion has not been reported yet."}},
     {"@type":"Question","name":"How long does Google Ads take to show conversions?","acceptedAnswer":{"@type":"Answer","text":"Conversions can take up to 24 hours to appear in reporting, and conversions are credited to the date of the click rather than the date of the conversion. That means recent days always look worse than they eventually will, which is a normal reporting artefact rather than a fault."}},
     {"@type":"Question","name":"How do I test if my Google Ads conversion tag is firing?","acceptedAnswer":{"@type":"Answer","text":"Use Google Tag Assistant in debug mode, complete the conversion action yourself, and confirm the conversion tag fires with the correct conversion ID and label. Then check the conversion action status in Google Ads, which should move from Unverified to Recording conversions."}}
@@ -157,6 +165,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>This is one of the most-searched tracking problems there is, and the search results are dominated by forum threads where nobody arrived at an answer. That tells you something: the symptom is generic, and the cause is usually specific to how one account was wired.</p>
 
     <p>So rather than listing every possibility, here is the order I actually work through, which resolves most cases in the first three steps.</p>
+
+    <h2>Why does Google Ads get clicks but no conversions?</h2>
+
+    <p>When Google Ads shows clicks but no conversions, the tracking is usually at fault before the ads are: the tag is missing from the confirmation page, carries the wrong label, is blocked by consent settings, or records into an action excluded from the Conversions column. Recent days can also look empty because Google Ads credits each conversion to the date of the click.</p>
 
     <h2>Before you change anything: is it actually broken?</h2>
 

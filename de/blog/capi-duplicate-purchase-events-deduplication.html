@@ -90,7 +90,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "headline": "Doppelte Purchase-Events nach dem Hinzufügen der Conversions API",
   "description": "Wenn Meta Pixel und Conversions API zusammen laufen, sollten sie zu einem Event dedupliziert werden. Wenn das nicht passiert, zählen Sie Umsatz entweder doppelt oder verlieren still und leise die Hälfte. Wie Deduplizierung tatsächlich funktioniert und wie Sie beweisen, dass Ihre funktioniert.",
   "datePublished": "2026-08-12",
-  "dateModified": "2026-08-12",
+  "dateModified": "2026-12-14",
   "author": {
     "@type": "Person",
     "name": "Kamran Arshad",
@@ -202,6 +202,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>Die Conversions API zu installieren ist die richtige Entscheidung. Browser-Tracking verliert Events durch Werbeblocker, Tracking-Schutz, abgebrochene Sitzungen und nicht fertig geladene Seiten, und ein serverseitiger Datenstrom holt einen guten Teil davon zurück. Fast jeder sollte beides betreiben.</p>
 
     <p>Aber „beides betreiben“ heißt, dass Meta jeden Kauf zweimal gemeldet bekommt, und das Einzige, was eine doppelte Zählung verhindert, ist eine gemeinsame Kennung. Liegt diese Kennung in die eine Richtung falsch, verdoppelt sich Ihr Umsatz auf dem Papier. Liegt sie in die andere Richtung falsch, halbiert sich Ihr Umsatz still und leise.</p>
+
+    <p>Aufgeblähte Kaufzahlen sind die teure Art von Tracking-Fehler, weil sie Budget zu Kampagnen ziehen, die besser aussehen, als sie sind. Wenn Ihre zu gut aussehen, prüfen Sie, ob Ihr <a href="/de/blog/meta-pixel-reporting-fake-purchases.html">Meta-Pixel Käufe meldet, die nie stattgefunden haben</a>.</p>
 
     <h2>Wie Deduplizierung tatsächlich funktioniert</h2>
 

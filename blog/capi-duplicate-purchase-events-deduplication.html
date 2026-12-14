@@ -90,7 +90,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "headline": "Duplicate Purchase Events After Adding the Conversions API",
   "description": "Running the Meta pixel and Conversions API together should deduplicate to one event. When it does not, you either double-count revenue or silently lose half of it. How deduplication actually works and how to prove yours is functioning.",
   "datePublished": "2026-08-12",
-  "dateModified": "2026-08-12",
+  "dateModified": "2026-12-14",
   "author": {"@type":"Person","name":"Kamran Arshad","url":"https://marketingkamran.com/","jobTitle":"Paid Ads & Conversion Tracking Specialist"},
   "publisher": {"@type":"Person","name":"Kamran Arshad"},
   "mainEntityOfPage": {"@type":"WebPage","@id":"https://marketingkamran.com/blog/capi-duplicate-purchase-events-deduplication.html"},
@@ -157,6 +157,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>Installing the Conversions API is the right decision. Browser tracking loses events to ad blockers, tracking prevention, broken sessions and abandoned page loads, and a server-side feed recovers a good share of them. Almost everyone should be running both.</p>
 
     <p>But &ldquo;running both&rdquo; means Meta now receives two reports of every purchase, and the only thing stopping it counting each one twice is a shared identifier. Get that identifier wrong in one direction and your revenue doubles on paper. Get it wrong in the other and your revenue quietly halves.</p>
+
+    <p>Inflated purchase counts are the costly kind of tracking error, because they pull budget toward campaigns that look better than they are. If yours look too good, check whether your <a href="meta-pixel-reporting-fake-purchases.html">Meta pixel is reporting purchases that never happened</a>.</p>
 
     <h2>How deduplication actually works</h2>
 

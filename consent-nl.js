@@ -218,3 +218,6 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
+
+// Language hint (offers the visitor's own language when a translation exists; never redirects).
+(function(){var s=document.createElement('script');s.src='/lang-hint.js';s.defer=true;document.head.appendChild(s);})();
