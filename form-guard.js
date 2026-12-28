@@ -30,6 +30,11 @@
     if (!h) { h = document.createElement('input'); h.type = 'hidden'; h.name = '_js'; f.appendChild(h); }
     var now = Date.now();
     h.value = (now - (f._kaT || loaded)) + ',' + (now - loaded);
+    if (window.kaFilm) { // share of the home page film this visitor played before writing (see index.html)
+      var w = f.querySelector('input[name="film"]');
+      if (!w) { w = document.createElement('input'); w.type = 'hidden'; w.name = 'film'; f.appendChild(w); }
+      w.value = window.kaFilm;
+    }
   }
 
   // Start the fill clock when the visitor first touches the form.

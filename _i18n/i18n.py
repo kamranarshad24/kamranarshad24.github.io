@@ -53,7 +53,7 @@ UPDATED = {p: "2026-10-30" for p in ("", "blog/", "alphamart.html", "ecommerce-p
     "meta-ads-for-shopify-brands.html", "blog/google-ads-cost-local-service-business.html",
     "blog/local-services-ads-vs-google-ads.html", "blog/how-to-get-more-plumbing-leads.html",
     "blog/google-ads-freelancer-vs-agency.html")}
-UPDATED[""] = "2026-11-29"  # homepage audit fixes (order, focus, contrast)
+UPDATED[""] = UPDATED["privacy-policy.html"] = "2026-12-28"  # the film, social links
 # 14 Dec 2026 SEO audit: direct-answer H2s, titles, internal links, new pages
 UPDATED.update({p: "2026-12-14" for p in ("blog/local-services-ads-vs-google-ads.html", "blog/google-ads-conversion-tracking-not-working.html",
     "blog/google-ads-freelancer-vs-agency.html", "blog/google-ads-account-audit-lead-generation.html", "blog/capi-duplicate-purchase-events-deduplication.html",
