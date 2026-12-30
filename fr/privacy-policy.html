@@ -16,11 +16,18 @@ function gtag(){dataLayer.push(arguments);}
     gtag("consent","default",o);
   }
   if(c){ def(c.analytics?"granted":"denied", c.ads?"granted":"denied"); }
-  else {
-    // Opt-in only where the law requires it (UK, EEA, Switzerland); opt-out everywhere else.
-    def("denied","denied",["GB","AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","CH"]);
-    def("granted","granted");
-  }
+  // Owner decision 30 Dec 2026: analytics is on by default in every country (Reject all turns it off);
+  // advertising is off everywhere until accepted.
+  else def("granted","denied");
+  // Clarity runs without cookies until Accept in the UK/Europe (by time zone; unknown = cookieless).
+  // Until then the GA client ID that the GTM tag passes to Clarity is dropped as well.
+  var tz=""; try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+  var ok=c?!!c.analytics:/^(America|Asia|Australia|Pacific|Africa|Indian)\//.test(tz)&&!/Nicosia|Famagusta/.test(tz);
+  window.clarity=window.clarity||function(){
+    if(arguments[0]==="identify"&&!ok) return;
+    (window.clarity.q=window.clarity.q||[]).push(arguments);
+  };
+  window.clarity("consentv2",{ad_Storage:c&&c.ads?"granted":"denied",analytics_Storage:ok?"granted":"denied"});
   // Own visits: open any page with ?internal=1 once per browser (?internal=0 undoes it).
   try{
     var m=location.search.match(/[?&]internal=([01])/);
@@ -439,7 +446,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="kicker">Mentions juridiques</div>
       <h1>Politique de confidentialité</h1>
       <p class="lede">Le suivi est mon métier, il est donc important pour moi que vous sachiez exactement ce qu'il advient de vos informations lorsque vous visitez ce site ou prenez contact.</p>
-      <div class="policy-meta"><span class="dot"></span>Dernière mise à jour : 28 décembre 2026</div>
+      <div class="policy-meta"><span class="dot"></span>Dernière mise à jour : 30 décembre 2026</div>
     </div>
   </div>
 </header>
@@ -504,7 +511,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <div class="policy-block" id="cookies">
           <h2><span class="nb">04</span> Cookies &amp; suivi</h2>
-          <p>Ce site utilise des cookies et des technologies similaires via <strong>Google Tag Manager</strong>, qui peut charger des outils comme Google Analytics (GA4), Microsoft Clarity et des pixels publicitaires. Ils m'aident à comprendre le trafic et à mesurer les performances et, si vous autorisez les cookies publicitaires, peuvent servir à vous montrer mes publicités plus tard, par exemple parce que vous avez regardé le film. Vous pouvez modifier votre choix à tout moment via les Paramètres des cookies en bas de la page d'accueil.</p>
+          <p>Ce site utilise des cookies et des technologies similaires via <strong>Google Tag Manager</strong>, qui peut charger des outils comme Google Analytics (GA4), Microsoft Clarity et des pixels publicitaires. Ils m'aident à comprendre le trafic et à mesurer les performances et, si vous autorisez les cookies publicitaires, peuvent servir à vous montrer mes publicités plus tard, par exemple parce que vous avez regardé le film. La mesure d'audience (GA4 et Clarity) est active par défaut lors de votre visite et me sert à améliorer ce site. Au Royaume-Uni et en Europe, Clarity fonctionne sans cookies tant que vous n'avez pas accepté. Les cookies publicitaires sont désactivés tant que vous ne les acceptez pas. Pour désactiver la mesure d'audience, choisissez « Tout refuser » dans le bandeau ou ouvrez à tout moment les Paramètres des cookies en bas de n'importe quelle page.</p>
           <p>Vous pouvez contrôler ou bloquer les cookies à tout moment dans les paramètres de votre navigateur. Les bloquer n'empêche pas le site de fonctionner, même si certaines données d'analyse anonymes pourraient ne plus être enregistrées. La plupart des navigateurs proposent aussi une navigation privée qui limite le suivi.</p>
         </div>
 

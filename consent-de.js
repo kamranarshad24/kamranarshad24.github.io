@@ -14,7 +14,7 @@
     {
       id: 'analytics',
       name: 'Analyse',
-      desc: 'Google Analytics 4 und Microsoft Clarity. Zeigt mir, welche Seiten gelesen werden und wo Besucher hängen bleiben. Clarity zeichnet außerdem anonymisierte Sitzungen auf.',
+      desc: 'Google Analytics 4 und Microsoft Clarity. Zeigt mir, welche Seiten gelesen werden und wo Besucher hängen bleiben. Clarity zeichnet außerdem anonymisierte Sitzungen auf. Aktiv, solange Sie sie nicht ausschalten. In Großbritannien und Europa arbeitet Clarity ohne Cookies, bis Sie zustimmen.',
       signals: ['analytics_storage']
     },
     {
@@ -43,6 +43,18 @@
     return payload;
   }
 
+  // Refusing analytics also removes the GA4 and Clarity cookies already set.
+  function clearAnalyticsCookies() {
+    var host = location.hostname.replace(/^www\./, '');
+    document.cookie.split(';').forEach(function (p) {
+      var n = p.split('=')[0].trim();
+      if (!/^(_ga|_clck|_clsk)/.test(n)) return;
+      ['', ';domain=' + host, ';domain=.' + host].forEach(function (d) {
+        document.cookie = n + '=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/' + d;
+      });
+    });
+  }
+
   function apply(c) {
     var state = {
       analytics_storage:  c.analytics ? 'granted' : 'denied',
@@ -51,6 +63,11 @@
       ad_personalization: c.ads ? 'granted' : 'denied'
     };
     gtag('consent', 'update', state);
+    if (window.clarity) window.clarity('consentv2', { ad_Storage: state.ad_storage, analytics_Storage: state.analytics_storage });
+    if (!c.analytics) {
+      if (window.clarity) { window.clarity('consent', false); window.clarity('stop'); }
+      clearAnalyticsCookies();
+    }
     // Custom tags (Clarity, Meta) are NOT governed by Consent Mode automatically.
     // Gate them in GTM on this event / these variables.
     window.dataLayer.push({
@@ -129,7 +146,7 @@
     });
 
     var rows = CATS.map(function (c) {
-      var on = existing ? !!existing[c.id] : false;
+      var on = existing ? !!existing[c.id] : c.id === 'analytics'; // analytics runs until refused
       return ''
         + '<div class="kac-row">'
         + '<label class="kac-sw"><input type="checkbox" data-cat="' + c.id + '"'
@@ -142,8 +159,8 @@
       + '<div class="kac-in">'
       +   '<div class="kac-txt">'
       +     '<h2 id="kac-h">Cookies auf dieser Website</h2>'
-      +     '<p id="kac-p">Ich nutze Analyse- und Werbe-Cookies, um zu sehen, was gelesen wird und '
-      +       'ob meine eigenen Anzeigen funktionieren. Nichts wird geladen, bevor Sie wählen. '
+      +     '<p id="kac-p">Die Analyse ist aktiv, damit ich sehe, was gelesen wird, und die Website verbessern kann. Sie können sie hier jederzeit ausschalten. '
+      +       'Werbe-Cookies werden nur verwendet, wenn Sie zustimmen. '
       +       '<a href="/de/privacy-policy.html">Datenschutzerklärung</a>.</p>'
       +   '</div>'
       +   '<div class="kac-btns">'
@@ -209,7 +226,16 @@
     if (!document.querySelector('.kac')) build(read());
   });
 
+  // Every page needs a way back to the settings; add the link where the footer has none.
+  function footerLink() {
+    if (document.querySelector('[data-consent-open]')) return;
+    var box = el('div', { style: 'text-align:center;padding:14px 16px;font-size:13px' },
+      '<a href="#" data-consent-open style="color:inherit;text-decoration:underline">Cookie-Einstellungen</a>');
+    (document.querySelector('footer') || document.body).appendChild(box);
+  }
+
   function init() {
+    footerLink();
     var stored = read();
     if (stored) { apply(stored); return; }   // choice already made
     build(null);                              // first visit

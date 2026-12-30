@@ -16,11 +16,18 @@ function gtag(){dataLayer.push(arguments);}
     gtag("consent","default",o);
   }
   if(c){ def(c.analytics?"granted":"denied", c.ads?"granted":"denied"); }
-  else {
-    // Opt-in only where the law requires it (UK, EEA, Switzerland); opt-out everywhere else.
-    def("denied","denied",["GB","AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","CH"]);
-    def("granted","granted");
-  }
+  // Owner decision 30 Dec 2026: analytics is on by default in every country (Reject all turns it off);
+  // advertising is off everywhere until accepted.
+  else def("granted","denied");
+  // Clarity runs without cookies until Accept in the UK/Europe (by time zone; unknown = cookieless).
+  // Until then the GA client ID that the GTM tag passes to Clarity is dropped as well.
+  var tz=""; try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+  var ok=c?!!c.analytics:/^(America|Asia|Australia|Pacific|Africa|Indian)\//.test(tz)&&!/Nicosia|Famagusta/.test(tz);
+  window.clarity=window.clarity||function(){
+    if(arguments[0]==="identify"&&!ok) return;
+    (window.clarity.q=window.clarity.q||[]).push(arguments);
+  };
+  window.clarity("consentv2",{ad_Storage:c&&c.ads?"granted":"denied",analytics_Storage:ok?"granted":"denied"});
   // Own visits: open any page with ?internal=1 once per browser (?internal=0 undoes it).
   try{
     var m=location.search.match(/[?&]internal=([01])/);
@@ -440,7 +447,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="kicker">Legal</div>
       <h1>Privacy Policy</h1>
       <p class="lede">Tracking is what I do for a living, so it matters to me that you know exactly what happens with your information when you visit this site or get in touch.</p>
-      <div class="policy-meta"><span class="dot"></span>Last updated: 28 December 2026</div>
+      <div class="policy-meta"><span class="dot"></span>Last updated: 30 December 2026</div>
     </div>
   </div>
 </header>
@@ -505,7 +512,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <div class="policy-block" id="cookies">
           <h2><span class="nb">04</span> Cookies &amp; Tracking</h2>
-          <p>This site uses cookies and similar technologies through <strong>Google Tag Manager</strong>, which can load tools such as Google Analytics (GA4), Microsoft Clarity and advertising pixels. These help me understand traffic, measure performance and, if you allow advertising cookies, may be used to show you my ads later, for example because you watched the film. You can change your choice at any time through Cookie Settings at the bottom of the home page.</p>
+          <p>This site uses cookies and similar technologies through <strong>Google Tag Manager</strong>, which can load tools such as Google Analytics (GA4), Microsoft Clarity and advertising pixels. These help me understand traffic, measure performance and, if you allow advertising cookies, may be used to show you my ads later, for example because you watched the film. Analytics (GA4 and Clarity) is on by default when you visit, and I use it to improve this site. In the UK and Europe, Clarity works without cookies until you accept. Advertising cookies are off until you accept them. To turn analytics off, choose Reject all in the cookie banner, or open Cookie Settings at the bottom of any page at any time.</p>
           <p>You can control or block cookies through your browser settings at any time. Blocking them won't break the site, though some anonymous analytics may no longer be recorded. Most browsers also let you browse in a private/incognito mode that limits tracking.</p>
         </div>
 

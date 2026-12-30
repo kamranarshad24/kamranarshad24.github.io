@@ -9,14 +9,6 @@
       "nl": "'Analytics'",
       "pt": "'Análise'"
     },
-    "'Google Analytics 4 and Microsoft Clarity. Tells me which pages get read and where people get stuck. Clarity also records anonymised session replays.'": {
-      "de": "'Google Analytics 4 und Microsoft Clarity. Zeigt mir, welche Seiten gelesen werden und wo Besucher hängen bleiben. Clarity zeichnet außerdem anonymisierte Sitzungen auf.'",
-      "fr": "'Google Analytics 4 et Microsoft Clarity. M’indique quelles pages sont lues et où les visiteurs bloquent. Clarity enregistre aussi des sessions anonymisées.'",
-      "es": "'Google Analytics 4 y Microsoft Clarity. Me muestra qué páginas se leen y dónde se atasca la gente. Clarity también graba sesiones anonimizadas.'",
-      "it": "'Google Analytics 4 e Microsoft Clarity. Mi mostrano quali pagine vengono lette e dove le persone si bloccano. Clarity registra anche sessioni anonimizzate.'",
-      "nl": "'Google Analytics 4 en Microsoft Clarity. Laat mij zien welke pagina’s gelezen worden en waar bezoekers vastlopen. Clarity neemt ook geanonimiseerde sessies op.'",
-      "pt": "'Google Analytics 4 e Microsoft Clarity. Mostram quais páginas são lidas e onde as pessoas travam. O Clarity também grava sessões anonimizadas.'"
-    },
     "'Advertising'": {
       "de": "'Werbung'",
       "fr": "'Publicité'",
@@ -40,22 +32,6 @@
       "it": "'<h2 id=\"kac-h\">Cookie su questo sito</h2>'",
       "nl": "'<h2 id=\"kac-h\">Cookies op deze website</h2>'",
       "pt": "'<h2 id=\"kac-h\">Cookies neste site</h2>'"
-    },
-    "'<p id=\"kac-p\">I use analytics and advertising cookies to see what people read and '": {
-      "de": "'<p id=\"kac-p\">Ich nutze Analyse- und Werbe-Cookies, um zu sehen, was gelesen wird und '",
-      "fr": "'<p id=\"kac-p\">J’utilise des cookies de mesure d’audience et de publicité pour voir ce qui est lu et '",
-      "es": "'<p id=\"kac-p\">Uso cookies de analítica y publicidad para ver qué se lee y '",
-      "it": "'<p id=\"kac-p\">Uso cookie statistici e pubblicitari per vedere cosa viene letto e '",
-      "nl": "'<p id=\"kac-p\">Ik gebruik analytische en advertentiecookies om te zien wat er gelezen wordt en '",
-      "pt": "'<p id=\"kac-p\">Uso cookies de análise e publicidade para ver o que é lido e '"
-    },
-    "'whether my own ads work. Nothing loads until you choose. '": {
-      "de": "'ob meine eigenen Anzeigen funktionieren. Nichts wird geladen, bevor Sie wählen. '",
-      "fr": "'si mes propres publicités fonctionnent. Rien ne se charge avant votre choix. '",
-      "es": "'si mis propios anuncios funcionan. Nada se carga hasta que elijas. '",
-      "it": "'se i miei annunci funzionano. Nulla viene caricato finché non sceglie. '",
-      "nl": "'of mijn eigen advertenties werken. Er wordt niets geladen totdat u kiest. '",
-      "pt": "'se meus próprios anúncios funcionam. Nada é carregado até você escolher. '"
     },
     "'<a href=\"/privacy-policy.html\">Privacy policy</a>.</p>'": {
       "de": "'<a href=\"/de/privacy-policy.html\">Datenschutzerklärung</a>.</p>'",
@@ -128,6 +104,38 @@
       "it": "'Nascondi opzioni' : 'Personalizza'",
       "nl": "'Opties verbergen' : 'Instellingen'",
       "pt": "'Ocultar opções' : 'Configurar'"
+    },
+    "'Google Analytics 4 and Microsoft Clarity. Tells me which pages get read and where people get stuck. Clarity also records anonymised session replays. On unless you turn it off. In the UK and Europe, Clarity works without cookies until you accept.'": {
+      "de": "'Google Analytics 4 und Microsoft Clarity. Zeigt mir, welche Seiten gelesen werden und wo Besucher hängen bleiben. Clarity zeichnet außerdem anonymisierte Sitzungen auf. Aktiv, solange Sie sie nicht ausschalten. In Großbritannien und Europa arbeitet Clarity ohne Cookies, bis Sie zustimmen.'",
+      "es": "'Google Analytics 4 y Microsoft Clarity. Me muestra qué páginas se leen y dónde se atasca la gente. Clarity también graba sesiones anonimizadas. Activa salvo que la desactives. En el Reino Unido y Europa, Clarity funciona sin cookies hasta que aceptes.'",
+      "fr": "'Google Analytics 4 et Microsoft Clarity. M’indique quelles pages sont lues et où les visiteurs bloquent. Clarity enregistre aussi des sessions anonymisées. Active sauf si vous la désactivez. Au Royaume-Uni et en Europe, Clarity fonctionne sans cookies tant que vous n’avez pas accepté.'",
+      "it": "'Google Analytics 4 e Microsoft Clarity. Mi mostrano quali pagine vengono lette e dove le persone si bloccano. Clarity registra anche sessioni anonimizzate. Attive salvo che Lei le disattivi. Nel Regno Unito e in Europa, Clarity funziona senza cookie finché non accetta.'",
+      "nl": "'Google Analytics 4 en Microsoft Clarity. Laat mij zien welke pagina’s gelezen worden en waar bezoekers vastlopen. Clarity neemt ook geanonimiseerde sessies op. Staat aan tenzij u het uitzet. In het VK en Europa werkt Clarity zonder cookies totdat u accepteert.'",
+      "pt": "'Google Analytics 4 e Microsoft Clarity. Mostram quais páginas são lidas e onde as pessoas travam. O Clarity também grava sessões anonimizadas. Ativa, a menos que você a desative. No Reino Unido e na Europa, o Clarity funciona sem cookies até você aceitar.'"
+    },
+    "'<p id=\"kac-p\">Analytics is on so I can see what people read and improve the site. You can turn it off here at any time. '": {
+      "de": "'<p id=\"kac-p\">Die Analyse ist aktiv, damit ich sehe, was gelesen wird, und die Website verbessern kann. Sie können sie hier jederzeit ausschalten. '",
+      "es": "'<p id=\"kac-p\">La analítica está activa para ver qué se lee y mejorar la web. Puedes desactivarla aquí en cualquier momento. '",
+      "fr": "'<p id=\"kac-p\">La mesure d’audience est active pour voir ce qui est lu et améliorer le site. Vous pouvez la désactiver ici à tout moment. '",
+      "it": "'<p id=\"kac-p\">Le statistiche sono attive per vedere cosa viene letto e migliorare il sito. Può disattivarle qui in qualsiasi momento. '",
+      "nl": "'<p id=\"kac-p\">Analytics staat aan zodat ik zie wat er gelezen wordt en de site kan verbeteren. U kunt dit hier op elk moment uitzetten. '",
+      "pt": "'<p id=\"kac-p\">A análise fica ativa para eu ver o que é lido e melhorar o site. Você pode desativá-la aqui a qualquer momento. '"
+    },
+    "'Advertising cookies are only used if you accept them. '": {
+      "de": "'Werbe-Cookies werden nur verwendet, wenn Sie zustimmen. '",
+      "es": "'Las cookies publicitarias solo se usan si las aceptas. '",
+      "fr": "'Les cookies publicitaires ne sont utilisés que si vous les acceptez. '",
+      "it": "'I cookie pubblicitari vengono usati solo se li accetta. '",
+      "nl": "'Advertentiecookies worden alleen gebruikt als u ze accepteert. '",
+      "pt": "'Os cookies de publicidade só são usados se você aceitar. '"
+    },
+    "'<a href=\"#\" data-consent-open style=\"color:inherit;text-decoration:underline\">Cookie Settings</a>'": {
+      "de": "'<a href=\"#\" data-consent-open style=\"color:inherit;text-decoration:underline\">Cookie-Einstellungen</a>'",
+      "es": "'<a href=\"#\" data-consent-open style=\"color:inherit;text-decoration:underline\">Configuración de cookies</a>'",
+      "fr": "'<a href=\"#\" data-consent-open style=\"color:inherit;text-decoration:underline\">Paramètres des cookies</a>'",
+      "it": "'<a href=\"#\" data-consent-open style=\"color:inherit;text-decoration:underline\">Impostazioni dei cookie</a>'",
+      "nl": "'<a href=\"#\" data-consent-open style=\"color:inherit;text-decoration:underline\">Cookie-instellingen</a>'",
+      "pt": "'<a href=\"#\" data-consent-open style=\"color:inherit;text-decoration:underline\">Configurações de cookies</a>'"
     }
   },
   "page": {

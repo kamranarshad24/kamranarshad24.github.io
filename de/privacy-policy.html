@@ -16,11 +16,18 @@ function gtag(){dataLayer.push(arguments);}
     gtag("consent","default",o);
   }
   if(c){ def(c.analytics?"granted":"denied", c.ads?"granted":"denied"); }
-  else {
-    // Opt-in only where the law requires it (UK, EEA, Switzerland); opt-out everywhere else.
-    def("denied","denied",["GB","AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","CH"]);
-    def("granted","granted");
-  }
+  // Owner decision 30 Dec 2026: analytics is on by default in every country (Reject all turns it off);
+  // advertising is off everywhere until accepted.
+  else def("granted","denied");
+  // Clarity runs without cookies until Accept in the UK/Europe (by time zone; unknown = cookieless).
+  // Until then the GA client ID that the GTM tag passes to Clarity is dropped as well.
+  var tz=""; try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+  var ok=c?!!c.analytics:/^(America|Asia|Australia|Pacific|Africa|Indian)\//.test(tz)&&!/Nicosia|Famagusta/.test(tz);
+  window.clarity=window.clarity||function(){
+    if(arguments[0]==="identify"&&!ok) return;
+    (window.clarity.q=window.clarity.q||[]).push(arguments);
+  };
+  window.clarity("consentv2",{ad_Storage:c&&c.ads?"granted":"denied",analytics_Storage:ok?"granted":"denied"});
   // Own visits: open any page with ?internal=1 once per browser (?internal=0 undoes it).
   try{
     var m=location.search.match(/[?&]internal=([01])/);
@@ -439,7 +446,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="kicker">Rechtliches</div>
       <h1>Datenschutzerklärung</h1>
       <p class="lede">Tracking ist mein Beruf, deshalb ist es mir wichtig, dass Sie genau wissen, was mit Ihren Daten passiert, wenn Sie diese Website besuchen oder Kontakt aufnehmen.</p>
-      <div class="policy-meta"><span class="dot"></span>Zuletzt aktualisiert: 28. Dezember 2026</div>
+      <div class="policy-meta"><span class="dot"></span>Zuletzt aktualisiert: 30. Dezember 2026</div>
     </div>
   </div>
 </header>
@@ -504,7 +511,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <div class="policy-block" id="cookies">
           <h2><span class="nb">04</span> Cookies &amp; Tracking</h2>
-          <p>Diese Website verwendet Cookies und ähnliche Technologien über den <strong>Google Tag Manager</strong>, der Tools wie Google Analytics (GA4), Microsoft Clarity und Werbepixel laden kann. Sie helfen mir, den Traffic zu verstehen und die Leistung zu messen, und wenn Sie Werbe-Cookies zulassen, können sie genutzt werden, um Ihnen später meine Anzeigen zu zeigen, zum Beispiel weil Sie den Film angesehen haben. Sie können Ihre Auswahl jederzeit über die Cookie-Einstellungen unten auf der Startseite ändern.</p>
+          <p>Diese Website verwendet Cookies und ähnliche Technologien über den <strong>Google Tag Manager</strong>, der Tools wie Google Analytics (GA4), Microsoft Clarity und Werbepixel laden kann. Sie helfen mir, den Traffic zu verstehen und die Leistung zu messen, und wenn Sie Werbe-Cookies zulassen, können sie genutzt werden, um Ihnen später meine Anzeigen zu zeigen, zum Beispiel weil Sie den Film angesehen haben. Die Analyse (GA4 und Clarity) ist bei Ihrem Besuch standardmäßig aktiv, und ich nutze sie, um diese Website zu verbessern. In Großbritannien und Europa arbeitet Clarity ohne Cookies, bis Sie zustimmen. Werbe-Cookies sind ausgeschaltet, bis Sie zustimmen. Um die Analyse auszuschalten, wählen Sie im Cookie-Banner „Alle ablehnen“ oder öffnen Sie jederzeit die Cookie-Einstellungen unten auf jeder Seite.</p>
           <p>Sie können Cookies jederzeit über Ihre Browsereinstellungen steuern oder blockieren. Das Blockieren beeinträchtigt die Website nicht, allerdings werden dann einige anonyme Analysedaten möglicherweise nicht mehr erfasst. Die meisten Browser bieten außerdem einen privaten bzw. Inkognito-Modus, der das Tracking einschränkt.</p>
         </div>
 

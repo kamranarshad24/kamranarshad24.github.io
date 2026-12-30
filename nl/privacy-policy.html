@@ -16,11 +16,18 @@ function gtag(){dataLayer.push(arguments);}
     gtag("consent","default",o);
   }
   if(c){ def(c.analytics?"granted":"denied", c.ads?"granted":"denied"); }
-  else {
-    // Opt-in only where the law requires it (UK, EEA, Switzerland); opt-out everywhere else.
-    def("denied","denied",["GB","AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","CH"]);
-    def("granted","granted");
-  }
+  // Owner decision 30 Dec 2026: analytics is on by default in every country (Reject all turns it off);
+  // advertising is off everywhere until accepted.
+  else def("granted","denied");
+  // Clarity runs without cookies until Accept in the UK/Europe (by time zone; unknown = cookieless).
+  // Until then the GA client ID that the GTM tag passes to Clarity is dropped as well.
+  var tz=""; try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+  var ok=c?!!c.analytics:/^(America|Asia|Australia|Pacific|Africa|Indian)\//.test(tz)&&!/Nicosia|Famagusta/.test(tz);
+  window.clarity=window.clarity||function(){
+    if(arguments[0]==="identify"&&!ok) return;
+    (window.clarity.q=window.clarity.q||[]).push(arguments);
+  };
+  window.clarity("consentv2",{ad_Storage:c&&c.ads?"granted":"denied",analytics_Storage:ok?"granted":"denied"});
   // Own visits: open any page with ?internal=1 once per browser (?internal=0 undoes it).
   try{
     var m=location.search.match(/[?&]internal=([01])/);
@@ -439,7 +446,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="kicker">Juridisch</div>
       <h1>Privacybeleid</h1>
       <p class="lede">Tracking is mijn vak, dus ik vind het belangrijk dat u precies weet wat er met uw gegevens gebeurt als u deze site bezoekt of contact opneemt.</p>
-      <div class="policy-meta"><span class="dot"></span>Laatst bijgewerkt: 28 december 2026</div>
+      <div class="policy-meta"><span class="dot"></span>Laatst bijgewerkt: 30 december 2026</div>
     </div>
   </div>
 </header>
@@ -504,7 +511,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <div class="policy-block" id="cookies">
           <h2><span class="nb">04</span> Cookies &amp; tracking</h2>
-          <p>Deze site gebruikt cookies en vergelijkbare technieken via <strong>Google Tag Manager</strong>, dat tools kan laden zoals Google Analytics (GA4), Microsoft Clarity en advertentiepixels. Die helpen me het verkeer te begrijpen en prestaties te meten en kunnen, als u advertentiecookies toestaat, worden gebruikt om u later mijn advertenties te tonen, bijvoorbeeld omdat u de film hebt bekeken. U kunt uw keuze op elk moment wijzigen via Cookie-instellingen onderaan de homepage.</p>
+          <p>Deze site gebruikt cookies en vergelijkbare technieken via <strong>Google Tag Manager</strong>, dat tools kan laden zoals Google Analytics (GA4), Microsoft Clarity en advertentiepixels. Die helpen me het verkeer te begrijpen en prestaties te meten en kunnen, als u advertentiecookies toestaat, worden gebruikt om u later mijn advertenties te tonen, bijvoorbeeld omdat u de film hebt bekeken. Analytics (GA4 en Clarity) staat standaard aan tijdens uw bezoek en ik gebruik het om deze site te verbeteren. In het VK en Europa werkt Clarity zonder cookies totdat u accepteert. Advertentiecookies staan uit totdat u ze accepteert. Om analytics uit te zetten, kiest u 'Alles weigeren' in de cookiebanner of opent u op elk moment Cookie-instellingen onderaan elke pagina.</p>
           <p>U kunt cookies op elk moment beheren of blokkeren via uw browserinstellingen. Blokkeren maakt de site niet kapot, al worden sommige anonieme statistieken dan misschien niet meer geregistreerd. De meeste browsers laten u ook surfen in een privé- of incognitomodus die tracking beperkt.</p>
         </div>
 
